@@ -35,3 +35,13 @@
 验收要点　指出哪一问更能得到具体经历。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md) · MIT
+
+### [简历项目深挖提问](../../patterns/resume-interview-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/resume-interview-cn/PROMPT.md 中的完整提示词，用于下面的材料。匿名简历写“通过缓存把 P95 从 800 毫秒降到 300 毫秒”。生成一组围绕测量环境和归因的递进问题，不评价候选人人格。`
+
+验收要点　问题能核查样本、基线、并发与回退。不得把缺少细节直接当作造假。
+
+来源 · [上游原文 · itMrBoy/resumePolice](https://github.com/itMrBoy/resumePolice/blob/86e64f2e6c15dfd746f088cbb1cb546bb58e9e0a/prompt/question_v2_Zh.md) · MIT

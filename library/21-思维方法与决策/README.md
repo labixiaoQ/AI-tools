@@ -111,3 +111,13 @@
 验收要点　每步写明输入、产出和停止条件。缺日志时先补证，不把验证方案写成实测结论。
 
 来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/workflows/SKILL.md) · MIT
+
+### [购物决策清单](../../patterns/buy-or-skip/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/buy-or-skip/PROMPT.md 中的完整提示词，用于下面的材料。租房书桌宽 90 厘米，候选显示器 A 宽 94 厘米、B 宽 72 厘米。两款都在预算内，不能加支架。如何取舍？`
+
+验收要点　先排除放不下的选项，再列还需核对的桌深、底座和接口。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329) · MIT

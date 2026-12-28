@@ -2,6 +2,16 @@
 
 ## 旅行与日常规划
 
+### [带老人和孩子的慢旅行](../../packs/community/skills/family-slow-travel-planner/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/family-slow-travel-planner/SKILL.md，只在本次任务中使用这个方法。三代人同行，幼儿 13 至 15 点午睡，老人每次最多步行 15 分钟。一天只排两个点，给雨天替代。`
+
+验收要点　核对步行分段、午睡和返程余量。营业时间与无障碍条件列为行前核实项。
+
+来源 · [上游原文 · iriswong31/family-travel-skills](https://github.com/iriswong31/family-travel-skills/blob/213435cee623b01b82c79288782511c55099074e/family-slow-travel-planner/SKILL.md) · MIT
+
 ### [下雨也能走的半日行程](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -29,3 +39,13 @@
 验收要点　不重复带设备，指出转接头和文件兼容性需要核实。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L335-L337)
+
+### [旅行规划输入模板](../../patterns/trip-plan-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/trip-plan-cn/PROMPT.md 中的完整提示词，用于下面的材料。两人周六上午到站、周日下午离开。住宿已付，餐饮和市内交通合计上限 600 元。给出预算表和删减顺序。`
+
+验收要点　预算总额不能按人重复放大，去掉住宿费用，未查到的价格明确标估算。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55) · MIT

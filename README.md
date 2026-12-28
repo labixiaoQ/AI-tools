@@ -2,9 +2,9 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、11 个按需 Skill、72 条提示词和 238 个外部资源条目。** 部分外部条目也有本地副本。
+**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、17 个按需 Skill、90 条提示词和 284 个外部资源条目。** 部分外部条目也有本地副本。
 
-[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
+[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [中文社区 70 个案例](COMMUNITY.md) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
 每条卡片都能点「来源」回到原文。中文用法、试用任务和验收要点由本库编写。第三方原文、项目推荐与本库原创分别标注。
 
@@ -76,15 +76,15 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 
 ## 这次补充了什么
 
-[本轮新增](https://labixiaoq.github.io/AI-tools/?recent=1) 17 个项目和 [求是 Skill 的 11 个原版入口](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill)。打开 [选用指南与补查记录](reports/qiushi.md)，可以查看各方法的用途、固定版本和上轮漏检原因。
+[查看本轮新增](https://labixiaoq.github.io/AI-tools/?recent=1) · [只看中文社区推荐与收录](https://labixiaoq.github.io/AI-tools/?via=cn) · [补查记录](reports/discovery.md)
 
-求是放在 `packs/qiushi-skill/skills/`，只在指定时读取。打开本库根目录，在 Codex 中输入下面这句话。
+本轮为 21 个领域补了 70 项，每个领域至少 3 个案例。6 个按需 Skill 和 18 条原版 Prompt 已随库收录，另有 46 项链接到上游，点击「用法与案例」可查看输入和检查方法。推荐记录对应仓库，具体文件看每张卡片的「来源」。
 
-```text
-读取 packs/qiushi-skill/skills/investigation-first/SKILL.md。我的复现结果比论文低了 8 个百分点，现有训练日志和原论文，先核对哪些信息？
-```
+- [论文润色](https://labixiaoq.github.io/AI-tools/?recent=1&group=1) 可试「说人话」和 Humanizer 中文版。[文献综述](https://labixiaoq.github.io/AI-tools/?recent=1&group=2) 可试批判性整合综述。
+- [科研图](https://labixiaoq.github.io/AI-tools/?recent=1&group=4)、[流程图](https://labixiaoq.github.io/AI-tools/?recent=1&group=5) 和 [PPT](https://labixiaoq.github.io/AI-tools/?recent=1&group=6) 分开选，先看交付物需要改字、改数据还是仅用于投影。
+- [求是的 11 个入口](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill) 仍可单独查看。所有按需 Skill 都在 `packs/` 下，复制网页案例即可从项目根目录读取。
 
-公开版的 32 个 Skill 中有 5 个原创工作流，72 条提示词中有 57 条中文原创模板。其余 42 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+公开版的 38 个 Skill 中有 5 个原创工作流，90 条提示词中有 57 条中文原创模板。其余 66 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 
@@ -104,6 +104,7 @@ python3 .agents/skills/paired-run-audit/scripts/audit.py .agents/skills/paired-r
 - [原创技能](data/skills.tsv) 对应 `.agents/skills/<名称>/SKILL.md`。保留现有元数据格式，在表中填写示例和验收要点。
 - [第三方原文清单](data/curated.json) 记录来源版本、文件摘要、用法和案例。更新原文时请同步检查许可和配套文件，更新 [署名表](THIRD_PARTY.md)。
 - [GitHub 星标快照与推荐来源](data/github.json) 以仓库为单位。维护者登录 GitHub CLI 后，可运行 `python3 scripts/github_stats.py` 更新星标和归档状态，再重新生成页面。推荐记录需人工核实。普通浏览不请求 GitHub API。
+- [中文社区案例](data/community.json) 用条目名称关联外部用法、验收项与作者原帖。本库收录的原文案例仍在第三方登记表中维护。
 - [本轮更新清单](data/latest.json) 用技能目录名、上游提示词编号、原创模板标题和外部条目名称标记新增内容。新一轮可替换此清单，历史条目仍可搜索。
 - 生成器要求 Python 3.9 或更高版本，仅用标准库。修改数据后在根目录运行下面的命令。请直接修改源文件，生成的目录和页面会被覆盖。
 

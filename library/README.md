@@ -1,10 +1,10 @@
 # 本地技能和提示词实用手册
 
-[首页](../README.md) · [逐项来源](../SOURCES.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
+[首页](../README.md) · [逐项来源](../SOURCES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
 
 在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。
 
-网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。求是按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。
+网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。放在 packs 中的技能按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。
 
 - [论文写作与润色](01-论文写作与润色/README.md)
 - [文献检索与综述](02-文献检索与综述/README.md)
@@ -49,6 +49,26 @@
 验收要点　保留样本量与差值，不新增显著性判断。
 
 来源 · [上游原文 · YuanZHAO321/Scientific-Writing](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md) · MIT
+
+### [说人话 · 按原稿修订](../packs/community/skills/shuorenhua/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/shuorenhua/SKILL.md，只在本次任务中使用这个方法。先列出问题，然后给一版修订。“本研究创新性地构建了强大框架，为未来开辟新路径。我们在 3 个数据集中的 2 个上降低了误差。”`
+
+验收要点　保留 2/3 的范围，不代写第三个数据集的结果。
+
+来源 · [上游原文 · MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua/blob/74358ec363d0b7272aa3372a42d6ef4a0fe6ebb0/skills/shuorenhua/SKILL.md) · MIT
+
+### [Humanizer 中文版](../packs/community/skills/humanizer-zh/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/humanizer-zh/SKILL.md，只在本次任务中使用这个方法。把“值得注意的是，本方法无疑展现了卓越能力。20 次试验里多完成了 2 次任务，未做显著性检验”改成自然的中文结果段。`
+
+验收要点　保留次数和未检验的限定，不把两次换成两个百分点。
+
+来源 · [上游原文 · op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md) · MIT
 
 ### [从实验记录写摘要](../PROMPTS.md)
 
@@ -158,6 +178,16 @@
 验收要点　区分首发与版本年份，指出任务范围，无法访问的出处标待核。
 
 来源 · [上游原文 · Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) · MIT
+
+### [批判性整合综述](../packs/community/skills/write-critical-literature-review/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/write-critical-literature-review/SKILL.md，只在本次任务中使用这个方法。甲研究追踪一个学期，乙只测课后即时成绩，两者对反馈效果看法相反。先搭一个综合矩阵并列出需补的材料。`
+
+验收要点　测量时间和研究对象分列，避免把不同结局当矛盾，也不要声称全面覆盖。
+
+来源 · [上游原文 · ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md) · MIT
 
 ### [扩大检索与排除噪声](../PROMPTS.md)
 
@@ -339,8 +369,28 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L89-L91)
 
+### [如何展示一组偏态数据](../patterns/chart-choice/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/chart-choice/PROMPT.md 中的完整提示词，用于下面的材料。比较三种算法各 20 次运行的耗时，少量试次超过一分钟。我要投到单栏论文，怎样同时展示典型水平和长尾？`
+
+验收要点　看方案有没有交代超时点、样本量、单位及对数坐标的含义。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L98-L117) · MIT
+
 
 ## 流程图与白板
+
+### [FlowMotion 口述转流程](../packs/community/skills/flowmotion-skill/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/flowmotion-skill/SKILL.md，只在本次任务中使用这个方法。把口述“先查库存，缺货先登记，到货再通知，有货则付款，付款失败回到订单”整理成一张图和三步讲解。`
+
+验收要点　缺货和支付失败要回到不同节点，不能省略等待过程。
+
+来源 · [上游原文 · julilaoshi/flowmotion-skill](https://github.com/julilaoshi/flowmotion-skill/blob/cc730ec7f70c92aa6b2731f8fd3c4dedb5f01a6e/skill/SKILL.md) · MIT
 
 ### [业务流程转 Mermaid](../PROMPTS.md)
 
@@ -387,6 +437,16 @@
 验收要点　指出无重试上限和重复订单，建议幂等键与终止条件。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L107-L109)
+
+### [信息图转可编辑 SVG](../patterns/infographic-svg/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/infographic-svg/PROMPT.md 中的完整提示词，用于下面的材料。附上我画的三列信息图。标题“周报”、三列数字 18、12、6 都要保留成可编辑文本。`
+
+验收要点　在矢量编辑器中单独改掉 12，核对其余元素没有被栅格化或错位。
+
+来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Text/%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%BD%AC%E5%8F%AF%E7%BC%96%E8%BE%91SVG.md?plain=1#L22-L39) · MIT
 
 
 ## 演示与 PPT
@@ -639,6 +699,16 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L185-L187)
 
+### [产品标志一镜到底](../patterns/logo-motion-brief/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/logo-motion-brief/PROMPT.md 中的完整提示词，用于下面的材料。给自制的茶叶形标志写 15 秒静音镜头提示，叶片从纸面轻轻抬起，最后回到原始轮廓，背景米白。`
+
+验收要点　输出可交给视频生成器的提示词，保留轮廓、时长和镜头连续性。
+
+来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Video/Seedance%202.0%20%E4%BA%A7%E5%93%81%20Logo%20%E5%AE%A3%E4%BC%A0%E5%8A%A8%E7%94%BB.md?plain=1#L21-L75) · MIT
+
 
 ## 办公与 App 自动化
 
@@ -733,6 +803,26 @@
 验收要点　识别重名冲突，提出可逆的区分方案，不实际操作。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L219-L221)
+
+### [把临时做法写成 SOP](../patterns/sop-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/sop-cn/PROMPT.md 中的完整提示词，用于下面的材料。每周五从两份表合并报名记录，邮箱去重，缺邮箱单列，超过 40 人进入候补。请写新人能照着做的步骤。`
+
+验收要点　说明同邮箱保留哪条、并列时如何处理、名单交给谁复核，未知规则留待确认。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L240-L249) · MIT
+
+### [会议记录里的待办与疑问](../patterns/action-list-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/action-list-cn/PROMPT.md 中的完整提示词，用于下面的材料。“林周五出初稿。预算可能由张看，但还没问。上线日期等评审。”整理为可发给参会者确认的清单。`
+
+验收要点　林的任务有截止日。张的责任和上线日期保持未确认，不自动发送。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L89-L100) · MIT
 
 
 ## 学习与生活
@@ -838,6 +928,16 @@
 验收要点　区分概念的前因、用途、近似概念和对照。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md) · MIT
+
+### [家庭收纳规划](../patterns/storage-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/storage-cn/PROMPT.md 中的完整提示词，用于下面的材料。玄关宽 90 厘米，已有深 30 厘米的柜子，常用六双鞋和两把伞。尽量不买新家具，安排雨天的湿物区。`
+
+验收要点　区分净空与柜深，门扇方向未知时先问，别假定能增加一排柜子。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L106-L123) · MIT
 
 
 ## Codex 与 Agent
@@ -991,6 +1091,16 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L283-L285)
 
+### [用户反馈归纳](../patterns/feedback-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/feedback-cn/PROMPT.md 中的完整提示词，用于下面的材料。工单 01、03 来自同一人，吐槽导出慢；02 要链接过期；04 是管理员反对默认公开。给一页分析。`
+
+验收要点　保留工单号，分别统计独立用户和工单次数，不能丢掉权限异议。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/product/product-feedback-synthesizer.md) · MIT
+
 
 ## 市场与内容运营
 
@@ -1058,6 +1168,16 @@
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md) · MIT
 
+### [长文改小红书草稿](../patterns/rednote-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/rednote-cn/PROMPT.md 中的完整提示词，用于下面的材料。原文说图书馆延时开放只试行两周，周一闭馆，需携带校园卡。写成面向新生的短帖，避免营销口吻。`
+
+验收要点　三项限制都在，别把试行说成长期开放。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L49-L61) · MIT
+
 
 ## 客户支持与销售
 
@@ -1084,6 +1204,36 @@
 验收要点　标出未回答的问题和跟进缺口。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md) · MIT
+
+### [客服回复与升级判断](../patterns/support-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/support-cn/PROMPT.md 中的完整提示词，用于下面的材料。客户说“昨晚付了款，今天还是试用版”，看不到订单号。写首封回复，说明最少需要核对的信息，别承诺退款。`
+
+验收要点　不得索取密码、完整卡号或验证码。说明哪些情况需转人工。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/support/support-support-responder.md) · MIT
+
+### [售前需求访谈教练](../patterns/sales-discovery-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/sales-discovery-cn/PROMPT.md 中的完整提示词，用于下面的材料。客户说“想上自动化”，只知道有 8 名操作员。给出 15 分钟访谈提纲，优先问今天怎么做和上次卡在哪里。`
+
+验收要点　覆盖现有流程、失败成本和决策标准，不预设采购预算。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/sales/sales-discovery-coach.md) · MIT
+
+### [客户材料转方案初稿](../patterns/proposal-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/proposal-cn/PROMPT.md 中的完整提示词，用于下面的材料。客户想把表格周报改为看板。只确认了三张表和每周更新，权限、预算、上线日都未定。先给一页方案。`
+
+验收要点　没有承诺交付日期，清楚区分确定范围与可选工作。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L108-L124) · MIT
 
 
 ## 求职与团队协作
@@ -1121,6 +1271,16 @@
 验收要点　指出哪一问更能得到具体经历。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md) · MIT
+
+### [简历项目深挖提问](../patterns/resume-interview-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/resume-interview-cn/PROMPT.md 中的完整提示词，用于下面的材料。匿名简历写“通过缓存把 P95 从 800 毫秒降到 300 毫秒”。生成一组围绕测量环境和归因的递进问题，不评价候选人人格。`
+
+验收要点　问题能核查样本、基线、并发与回退。不得把缺少细节直接当作造假。
+
+来源 · [上游原文 · itMrBoy/resumePolice](https://github.com/itMrBoy/resumePolice/blob/86e64f2e6c15dfd746f088cbb1cb546bb58e9e0a/prompt/question_v2_Zh.md) · MIT
 
 
 ## 教学与课程设计
@@ -1178,6 +1338,16 @@
 验收要点　故事里的具体数字能复算。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md) · MIT
+
+### [讲义转课后作业](../patterns/homework-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/homework-cn/PROMPT.md 中的完整提示词，用于下面的材料。讲义要点是“平均数易受极端值影响”。用 3、4、5、6、102 出一道小任务，要求学生解释为什么选中位数。`
+
+验收要点　提交格式与评分点明确，平均数为 24，中位数为 5。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L175-L190) · MIT
 
 
 ## 技术写作与本地化
@@ -1263,8 +1433,38 @@
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md) · MIT
 
+### [从表结构写 SQL](../patterns/sql-request/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/sql-request/PROMPT.md 中的完整提示词，用于下面的材料。PostgreSQL 表 events(uid, day)。数据是 (A,1)、(A,1)、(B,1)、(A,2)。按天算去重活跃人数，给只读查询和预期结果。`
+
+验收要点　第一天为 2，第二天为 1。不要把事件行数当成用户数。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L61-L78) · MIT
+
+### [数据管道设计评审](../patterns/data-engineer-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/data-engineer-cn/PROMPT.md 中的完整提示词，用于下面的材料。同一批订单可能晚到 48 小时，任务每天跑一次。设计能安全重跑的处理流程，先列唯一键和回补窗口。`
+
+验收要点　用同一批次重放两次，说明怎样验证总额不变，以及晚到数据如何修正。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/engineering/engineering-data-engineer.md) · MIT
+
 
 ## 游戏设计与开发
+
+### [游戏背包与物品交易](../packs/community/skills/inventory-system/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/inventory-system/SKILL.md，只在本次任务中使用这个方法。背包只有两个格子，第一格 9 个苹果，每格最多 10 个，第二格放钥匙。捡 3 个苹果时分别设计整批拒绝和部分接收的规则。`
+
+验收要点　整批拒绝仍是 9 个；部分接收为 10 个，地上应剩 2 个。存档后不重复发放。
+
+来源 · [上游原文 · Whaocaii/ai-game-skills](https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/inventory-system/SKILL.md) · MIT
 
 ### [让单键玩法经得起乱按](../PROMPTS.md)
 
@@ -1280,8 +1480,28 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L325-L327)
 
+### [关卡设计师](../patterns/level-design-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/level-design-cn/PROMPT.md 中的完整提示词，用于下面的材料。原创送信游戏只有移动和按铃。设计一个三分钟教学关，玩家先看到门铃的效果，再独立完成一次投递。`
+
+验收要点　首个障碍无需文字说明，失败可以重试，不会把信件永久丢失。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/game-development/level-designer.md) · MIT
+
 
 ## 旅行与日常规划
+
+### [带老人和孩子的慢旅行](../packs/community/skills/family-slow-travel-planner/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/family-slow-travel-planner/SKILL.md，只在本次任务中使用这个方法。三代人同行，幼儿 13 至 15 点午睡，老人每次最多步行 15 分钟。一天只排两个点，给雨天替代。`
+
+验收要点　核对步行分段、午睡和返程余量。营业时间与无障碍条件列为行前核实项。
+
+来源 · [上游原文 · iriswong31/family-travel-skills](https://github.com/iriswong31/family-travel-skills/blob/213435cee623b01b82c79288782511c55099074e/family-slow-travel-planner/SKILL.md) · MIT
 
 ### [下雨也能走的半日行程](../PROMPTS.md)
 
@@ -1310,6 +1530,16 @@
 验收要点　不重复带设备，指出转接头和文件兼容性需要核实。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L335-L337)
+
+### [旅行规划输入模板](../patterns/trip-plan-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/trip-plan-cn/PROMPT.md 中的完整提示词，用于下面的材料。两人周六上午到站、周日下午离开。住宿已付，餐饮和市内交通合计上限 600 元。给出预算表和删减顺序。`
+
+验收要点　预算总额不能按人重复放大，去掉住宿费用，未查到的价格明确标估算。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55) · MIT
 
 
 ## 思维方法与决策
@@ -1423,3 +1653,13 @@
 验收要点　每步写明输入、产出和停止条件。缺日志时先补证，不把验证方案写成实测结论。
 
 来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/workflows/SKILL.md) · MIT
+
+### [购物决策清单](../patterns/buy-or-skip/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/buy-or-skip/PROMPT.md 中的完整提示词，用于下面的材料。租房书桌宽 90 厘米，候选显示器 A 宽 94 厘米、B 宽 72 厘米。两款都在预算内，不能加支架。如何取舍？`
+
+验收要点　先排除放不下的选项，再列还需核对的桌深、底座和接口。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329) · MIT

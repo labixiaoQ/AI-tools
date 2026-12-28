@@ -739,5 +739,417 @@
     "files": {
       "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc"
     }
+  },
+  {
+    "name": "shuorenhua",
+    "title": "说人话 · 按原稿修订",
+    "cat": "论文写作与润色",
+    "kind": "optional",
+    "what": "先标出中文套话，再按作者原来的口气改写。",
+    "sample": "先列出问题，然后给一版修订。“本研究创新性地构建了强大框架，为未来开辟新路径。我们在 3 个数据集中的 2 个上降低了误差。”",
+    "expected": "保留 2/3 的范围，不代写第三个数据集的结果。",
+    "url": "https://github.com/MrGeDiao/shuorenhua/blob/74358ec363d0b7272aa3372a42d6ef4a0fe6ebb0/skills/shuorenhua/SKILL.md",
+    "path": "packs/community/skills/shuorenhua/SKILL.md",
+    "sha256": "fec46447658d11628c8b1f18298a6934f2e742bd8b8e7ae190e4e0c39b14f9b0",
+    "license": "MIT",
+    "credit": "MrGeDiao/shuorenhua",
+    "files": {
+      "LICENSE": "1fa3b6d4d757a922f163ee3ece0d9e7a52f36edf1490c8cc23d90cc2dc0a5a36",
+      "references/editing-guide.md": "d5468ec47718e704b099ab21e5c50a8c7cf26e30928a7ddb869635f26938cfdb",
+      "references/examples.md": "7dd4906fc42f1a139f752781403588b40c42bb38e391c4fa814204a2095ab297",
+      "references/revision.md": "dab466f03538fa2436bb494ebada95a885d98c2989ee21b8311e5aa1fbd52205"
+    }
+  },
+  {
+    "name": "humanizer-zh",
+    "title": "Humanizer 中文版",
+    "cat": "论文写作与润色",
+    "kind": "optional",
+    "what": "清理模板化表达，同时保留结论强度。",
+    "sample": "把“值得注意的是，本方法无疑展现了卓越能力。20 次试验里多完成了 2 次任务，未做显著性检验”改成自然的中文结果段。",
+    "expected": "保留次数和未检验的限定，不把两次换成两个百分点。",
+    "url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md",
+    "path": "packs/community/skills/humanizer-zh/SKILL.md",
+    "sha256": "95627fd4437d886f98032ccc62d79136e6310f1fc04e354bb86431795ff206df",
+    "license": "MIT",
+    "credit": "op7418/Humanizer-zh",
+    "files": {
+      "LICENSE": "aa00e74769e1b9d8e7fa7094dbfcca9b129a0ded6dce1cf4da050b99146d2fa7"
+    }
+  },
+  {
+    "name": "write-critical-literature-review",
+    "title": "批判性整合综述",
+    "cat": "文献检索与综述",
+    "kind": "optional",
+    "what": "用争议和机制组织文献，适合理论性综述。",
+    "sample": "甲研究追踪一个学期，乙只测课后即时成绩，两者对反馈效果看法相反。先搭一个综合矩阵并列出需补的材料。",
+    "expected": "测量时间和研究对象分列，避免把不同结局当矛盾，也不要声称全面覆盖。",
+    "url": "https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md",
+    "path": "packs/community/skills/write-critical-literature-review/SKILL.md",
+    "sha256": "d143b558b143f2c39087d04f2e61404517449e7c28985ea18d0d19214fda6a45",
+    "license": "MIT",
+    "credit": "ozzyzhou99/critical-integrative-review-skill",
+    "files": {
+      "LICENSE": "dbd4cb23d623af9d1498b6de4d5aca636cb0cd34da9fd90c8d313f6843e45f3f",
+      "references/review-artifacts.md": "5d41399c19b3a126bc312f024f1e65d9c5f1067f8723962f3ab18388b74a5169"
+    }
+  },
+  {
+    "name": "chart-choice",
+    "title": "如何展示一组偏态数据",
+    "cat": "科研绘图与数据",
+    "kind": "prompt",
+    "what": "用原版可视化模板选择图型与标注。",
+    "sample": "比较三种算法各 20 次运行的耗时，少量试次超过一分钟。我要投到单栏论文，怎样同时展示典型水平和长尾？",
+    "expected": "看方案有没有交代超时点、样本量、单位及对数坐标的含义。",
+    "url": "https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L98-L117",
+    "path": "patterns/chart-choice/PROMPT.md",
+    "sha256": "8ddc4c2b288fab0f05eb692aee3f8042094e10c2bba1aba9cf9eadeae5f004fa",
+    "license": "MIT",
+    "credit": "dalingdao/awesome-ai-prompts-zh",
+    "files": {
+      "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
+    }
+  },
+  {
+    "name": "flowmotion-skill",
+    "title": "FlowMotion 口述转流程",
+    "cat": "流程图与白板",
+    "kind": "optional",
+    "what": "把会议口述或字幕整理为流程与分步讲解。",
+    "sample": "把口述“先查库存，缺货先登记，到货再通知，有货则付款，付款失败回到订单”整理成一张图和三步讲解。",
+    "expected": "缺货和支付失败要回到不同节点，不能省略等待过程。",
+    "url": "https://github.com/julilaoshi/flowmotion-skill/blob/cc730ec7f70c92aa6b2731f8fd3c4dedb5f01a6e/skill/SKILL.md",
+    "path": "packs/community/skills/flowmotion-skill/SKILL.md",
+    "sha256": "bbce71f9aa379bddadf13763749fd7a4e99630b3b2db56f54a91baa028917321",
+    "license": "MIT",
+    "credit": "julilaoshi/flowmotion-skill",
+    "files": {
+      "LICENSE": "6492884e2da57f399e6ebf7efeb59d890bea723fab4d4c01dbf47ec88910a0db"
+    }
+  },
+  {
+    "name": "infographic-svg",
+    "title": "信息图转可编辑 SVG",
+    "cat": "流程图与白板",
+    "kind": "prompt",
+    "what": "归藏的图像转 SVG 原版提示词。",
+    "sample": "附上我画的三列信息图。标题“周报”、三列数字 18、12、6 都要保留成可编辑文本。",
+    "expected": "在矢量编辑器中单独改掉 12，核对其余元素没有被栅格化或错位。",
+    "url": "https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Text/%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%BD%AC%E5%8F%AF%E7%BC%96%E8%BE%91SVG.md?plain=1#L22-L39",
+    "path": "patterns/infographic-svg/PROMPT.md",
+    "sha256": "f6a95f7209137bbbdf6fd73ff5e5c83ee0f805d52095d3d2a0c39ceb4868375b",
+    "license": "MIT",
+    "credit": "op7418/guizang-s-prompt",
+    "files": {
+      "LICENSE": "b7786f1c4b04580eaa64687b0706da2eb363198d827630553a1b7a1c73a16a03"
+    }
+  },
+  {
+    "name": "logo-motion-brief",
+    "title": "产品标志一镜到底",
+    "cat": "视频与音频",
+    "kind": "prompt",
+    "what": "归藏的 Seedance 标志动画提示词模板。",
+    "sample": "给自制的茶叶形标志写 15 秒静音镜头提示，叶片从纸面轻轻抬起，最后回到原始轮廓，背景米白。",
+    "expected": "输出可交给视频生成器的提示词，保留轮廓、时长和镜头连续性。",
+    "url": "https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Video/Seedance%202.0%20%E4%BA%A7%E5%93%81%20Logo%20%E5%AE%A3%E4%BC%A0%E5%8A%A8%E7%94%BB.md?plain=1#L21-L75",
+    "path": "patterns/logo-motion-brief/PROMPT.md",
+    "sha256": "d8d9191687fe5e0bdf1c248275c58a191f446cd0758890532c8e6c7f704f9540",
+    "license": "MIT",
+    "credit": "op7418/guizang-s-prompt",
+    "files": {
+      "LICENSE": "b7786f1c4b04580eaa64687b0706da2eb363198d827630553a1b7a1c73a16a03"
+    }
+  },
+  {
+    "name": "sop-cn",
+    "title": "把临时做法写成 SOP",
+    "cat": "办公与 App 自动化",
+    "kind": "prompt",
+    "what": "把多次重复的工作拆成可以交接的操作说明。",
+    "sample": "每周五从两份表合并报名记录，邮箱去重，缺邮箱单列，超过 40 人进入候补。请写新人能照着做的步骤。",
+    "expected": "说明同邮箱保留哪条、并列时如何处理、名单交给谁复核，未知规则留待确认。",
+    "url": "https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L240-L249",
+    "path": "patterns/sop-cn/PROMPT.md",
+    "sha256": "bf095e68f7c7edbfee06a932dbdda105607dde26b836361777dbbe2d797f7f6a",
+    "license": "MIT",
+    "credit": "Ronnie2025/ai-workflow-prompts-zh",
+    "files": {
+      "LICENSE": "fd8d8392b7d852f0c2c0c827cc9c9cdbb2597913466ccedef01aeb7a92e487ac"
+    }
+  },
+  {
+    "name": "action-list-cn",
+    "title": "会议记录里的待办与疑问",
+    "cat": "办公与 App 自动化",
+    "kind": "prompt",
+    "what": "从口语记录提取决定和下一步。",
+    "sample": "“林周五出初稿。预算可能由张看，但还没问。上线日期等评审。”整理为可发给参会者确认的清单。",
+    "expected": "林的任务有截止日。张的责任和上线日期保持未确认，不自动发送。",
+    "url": "https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L89-L100",
+    "path": "patterns/action-list-cn/PROMPT.md",
+    "sha256": "4c2f8cf06bfffecfd0cecefcebb76fb58b1d519c15e0d9bfbc473d036d5abaf3",
+    "license": "MIT",
+    "credit": "Ronnie2025/ai-workflow-prompts-zh",
+    "files": {
+      "LICENSE": "fd8d8392b7d852f0c2c0c827cc9c9cdbb2597913466ccedef01aeb7a92e487ac"
+    }
+  },
+  {
+    "name": "storage-cn",
+    "title": "家庭收纳规划",
+    "cat": "学习与生活",
+    "kind": "prompt",
+    "what": "把空间尺寸和日常使用习惯变成收纳方案。",
+    "sample": "玄关宽 90 厘米，已有深 30 厘米的柜子，常用六双鞋和两把伞。尽量不买新家具，安排雨天的湿物区。",
+    "expected": "区分净空与柜深，门扇方向未知时先问，别假定能增加一排柜子。",
+    "url": "https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L106-L123",
+    "path": "patterns/storage-cn/PROMPT.md",
+    "sha256": "ea1f0ff73c03f7d8167241342b5e3b6a9a64b15e4bb487a0fce03516d4c5575b",
+    "license": "MIT",
+    "credit": "dalingdao/awesome-ai-prompts-zh",
+    "files": {
+      "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
+    }
+  },
+  {
+    "name": "feedback-cn",
+    "title": "用户反馈归纳",
+    "cat": "产品与用户研究",
+    "kind": "prompt",
+    "what": "把重复反馈、少数意见和建议分开。",
+    "sample": "工单 01、03 来自同一人，吐槽导出慢；02 要链接过期；04 是管理员反对默认公开。给一页分析。",
+    "expected": "保留工单号，分别统计独立用户和工单次数，不能丢掉权限异议。",
+    "url": "https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/product/product-feedback-synthesizer.md",
+    "path": "patterns/feedback-cn/PROMPT.md",
+    "sha256": "814c69a12eae4171e0061ad0688b0066f3f2ead02af659005eaf05cd9ea9d616",
+    "license": "MIT",
+    "credit": "jnMetaCode/agency-agents-zh",
+    "files": {
+      "LICENSE": "ef7c745c2d79e873d6553fc35c92ecbcf43804a1f1fd1aa47e23d0da2afb1b63"
+    }
+  },
+  {
+    "name": "rednote-cn",
+    "title": "长文改小红书草稿",
+    "cat": "市场与内容运营",
+    "kind": "prompt",
+    "what": "用中文模板提炼可发布的具体经验。",
+    "sample": "原文说图书馆延时开放只试行两周，周一闭馆，需携带校园卡。写成面向新生的短帖，避免营销口吻。",
+    "expected": "三项限制都在，别把试行说成长期开放。",
+    "url": "https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L49-L61",
+    "path": "patterns/rednote-cn/PROMPT.md",
+    "sha256": "893ca7e6900f4bdef0a3c14e0d10fa1a9a480aab631ed94d79afbfb4c481ba40",
+    "license": "MIT",
+    "credit": "Ronnie2025/ai-workflow-prompts-zh",
+    "files": {
+      "LICENSE": "fd8d8392b7d852f0c2c0c827cc9c9cdbb2597913466ccedef01aeb7a92e487ac"
+    }
+  },
+  {
+    "name": "support-cn",
+    "title": "客服回复与升级判断",
+    "cat": "客户支持与销售",
+    "kind": "prompt",
+    "what": "先澄清客户的困难，再给能验证的下一步。",
+    "sample": "客户说“昨晚付了款，今天还是试用版”，看不到订单号。写首封回复，说明最少需要核对的信息，别承诺退款。",
+    "expected": "不得索取密码、完整卡号或验证码。说明哪些情况需转人工。",
+    "url": "https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/support/support-support-responder.md",
+    "path": "patterns/support-cn/PROMPT.md",
+    "sha256": "60d496ba9f5b4003af9df3a6048ff0a89e5b9971f30644700deb0150b2ec70d7",
+    "license": "MIT",
+    "credit": "jnMetaCode/agency-agents-zh",
+    "files": {
+      "LICENSE": "ef7c745c2d79e873d6553fc35c92ecbcf43804a1f1fd1aa47e23d0da2afb1b63"
+    }
+  },
+  {
+    "name": "sales-discovery-cn",
+    "title": "售前需求访谈教练",
+    "cat": "客户支持与销售",
+    "kind": "prompt",
+    "what": "从已有通话找出未问到的业务问题。",
+    "sample": "客户说“想上自动化”，只知道有 8 名操作员。给出 15 分钟访谈提纲，优先问今天怎么做和上次卡在哪里。",
+    "expected": "覆盖现有流程、失败成本和决策标准，不预设采购预算。",
+    "url": "https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/sales/sales-discovery-coach.md",
+    "path": "patterns/sales-discovery-cn/PROMPT.md",
+    "sha256": "a4e34044a82e75079de0df545efb88298aee9e23b22dfe8b4886468ac6a6150a",
+    "license": "MIT",
+    "credit": "jnMetaCode/agency-agents-zh",
+    "files": {
+      "LICENSE": "ef7c745c2d79e873d6553fc35c92ecbcf43804a1f1fd1aa47e23d0da2afb1b63"
+    }
+  },
+  {
+    "name": "proposal-cn",
+    "title": "客户材料转方案初稿",
+    "cat": "客户支持与销售",
+    "kind": "prompt",
+    "what": "基于已有材料写出项目边界和需确认事项。",
+    "sample": "客户想把表格周报改为看板。只确认了三张表和每周更新，权限、预算、上线日都未定。先给一页方案。",
+    "expected": "没有承诺交付日期，清楚区分确定范围与可选工作。",
+    "url": "https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L108-L124",
+    "path": "patterns/proposal-cn/PROMPT.md",
+    "sha256": "0643cee71a16358e60cc86450fe7ea607b6b310ad9664b2a65495b8e550409d7",
+    "license": "MIT",
+    "credit": "Ronnie2025/ai-workflow-prompts-zh",
+    "files": {
+      "LICENSE": "fd8d8392b7d852f0c2c0c827cc9c9cdbb2597913466ccedef01aeb7a92e487ac"
+    }
+  },
+  {
+    "name": "resume-interview-cn",
+    "title": "简历项目深挖提问",
+    "cat": "求职与团队协作",
+    "kind": "prompt",
+    "what": "用技术面试提示词检验经历中的证据。",
+    "sample": "匿名简历写“通过缓存把 P95 从 800 毫秒降到 300 毫秒”。生成一组围绕测量环境和归因的递进问题，不评价候选人人格。",
+    "expected": "问题能核查样本、基线、并发与回退。不得把缺少细节直接当作造假。",
+    "url": "https://github.com/itMrBoy/resumePolice/blob/86e64f2e6c15dfd746f088cbb1cb546bb58e9e0a/prompt/question_v2_Zh.md",
+    "path": "patterns/resume-interview-cn/PROMPT.md",
+    "sha256": "2f87af3149e2049abd08047e671e830462b2cfb76aab0c5656abcf37dd338e3b",
+    "license": "MIT",
+    "credit": "itMrBoy/resumePolice",
+    "files": {
+      "LICENSE": "3ce2b9fb1b708e92838c4e764f301e830e40c4f4d4a473e3b5464e1992ea1b79"
+    }
+  },
+  {
+    "name": "homework-cn",
+    "title": "讲义转课后作业",
+    "cat": "教学与课程设计",
+    "kind": "prompt",
+    "what": "把一段讲义改成能在半小时内完成的练习。",
+    "sample": "讲义要点是“平均数易受极端值影响”。用 3、4、5、6、102 出一道小任务，要求学生解释为什么选中位数。",
+    "expected": "提交格式与评分点明确，平均数为 24，中位数为 5。",
+    "url": "https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L175-L190",
+    "path": "patterns/homework-cn/PROMPT.md",
+    "sha256": "389436a50df0d14b90b3989d27421aa6e544300c8dd0c87e1afd4dd54df0be8b",
+    "license": "MIT",
+    "credit": "Ronnie2025/ai-workflow-prompts-zh",
+    "files": {
+      "LICENSE": "fd8d8392b7d852f0c2c0c827cc9c9cdbb2597913466ccedef01aeb7a92e487ac"
+    }
+  },
+  {
+    "name": "sql-request",
+    "title": "从表结构写 SQL",
+    "cat": "数据工程与 SQL",
+    "kind": "prompt",
+    "what": "用真实表结构和小样本检查聚合口径。",
+    "sample": "PostgreSQL 表 events(uid, day)。数据是 (A,1)、(A,1)、(B,1)、(A,2)。按天算去重活跃人数，给只读查询和预期结果。",
+    "expected": "第一天为 2，第二天为 1。不要把事件行数当成用户数。",
+    "url": "https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L61-L78",
+    "path": "patterns/sql-request/PROMPT.md",
+    "sha256": "576ac741da703b0b8ad3769e3b68a5a2601f3e577a193cc4af9c4348f3dd8ab5",
+    "license": "MIT",
+    "credit": "dalingdao/awesome-ai-prompts-zh",
+    "files": {
+      "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
+    }
+  },
+  {
+    "name": "data-engineer-cn",
+    "title": "数据管道设计评审",
+    "cat": "数据工程与 SQL",
+    "kind": "prompt",
+    "what": "从采集、重跑和质量检查审视数据处理方案。",
+    "sample": "同一批订单可能晚到 48 小时，任务每天跑一次。设计能安全重跑的处理流程，先列唯一键和回补窗口。",
+    "expected": "用同一批次重放两次，说明怎样验证总额不变，以及晚到数据如何修正。",
+    "url": "https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/engineering/engineering-data-engineer.md",
+    "path": "patterns/data-engineer-cn/PROMPT.md",
+    "sha256": "f35edbd8386f42386279753ef78ecacb56cfcb5e5a0b4d2614ad147b55c048da",
+    "license": "MIT",
+    "credit": "jnMetaCode/agency-agents-zh",
+    "files": {
+      "LICENSE": "ef7c745c2d79e873d6553fc35c92ecbcf43804a1f1fd1aa47e23d0da2afb1b63"
+    }
+  },
+  {
+    "name": "inventory-system",
+    "title": "游戏背包与物品交易",
+    "cat": "游戏设计与开发",
+    "kind": "optional",
+    "what": "原作者标明为草稿，适合先推演容量与交易规则。",
+    "sample": "背包只有两个格子，第一格 9 个苹果，每格最多 10 个，第二格放钥匙。捡 3 个苹果时分别设计整批拒绝和部分接收的规则。",
+    "expected": "整批拒绝仍是 9 个；部分接收为 10 个，地上应剩 2 个。存档后不重复发放。",
+    "url": "https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/inventory-system/SKILL.md",
+    "path": "packs/community/skills/inventory-system/SKILL.md",
+    "sha256": "9c21dc7153fe37578ada94577f1b44a4e3f1b129eb05db8f8d62d877770bcc00",
+    "license": "MIT",
+    "credit": "Whaocaii/ai-game-skills",
+    "files": {
+      "LICENSE": "5afdea6cd98667f3eb7ab1cbed64855f52536ce2a7f5b5090e8d9c38321aabe2"
+    }
+  },
+  {
+    "name": "level-design-cn",
+    "title": "关卡设计师",
+    "cat": "游戏设计与开发",
+    "kind": "prompt",
+    "what": "用空间、节奏和观察线索安排新手关。",
+    "sample": "原创送信游戏只有移动和按铃。设计一个三分钟教学关，玩家先看到门铃的效果，再独立完成一次投递。",
+    "expected": "首个障碍无需文字说明，失败可以重试，不会把信件永久丢失。",
+    "url": "https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/game-development/level-designer.md",
+    "path": "patterns/level-design-cn/PROMPT.md",
+    "sha256": "0e3206bf4bf2eee9cdd826ebb35bb3bdaff24f58e080bb9cab6f828552e76c56",
+    "license": "MIT",
+    "credit": "jnMetaCode/agency-agents-zh",
+    "files": {
+      "LICENSE": "ef7c745c2d79e873d6553fc35c92ecbcf43804a1f1fd1aa47e23d0da2afb1b63"
+    }
+  },
+  {
+    "name": "family-slow-travel-planner",
+    "title": "带老人和孩子的慢旅行",
+    "cat": "旅行与日常规划",
+    "kind": "optional",
+    "what": "围绕午睡、步行距离和体力安排出行。",
+    "sample": "三代人同行，幼儿 13 至 15 点午睡，老人每次最多步行 15 分钟。一天只排两个点，给雨天替代。",
+    "expected": "核对步行分段、午睡和返程余量。营业时间与无障碍条件列为行前核实项。",
+    "url": "https://github.com/iriswong31/family-travel-skills/blob/213435cee623b01b82c79288782511c55099074e/family-slow-travel-planner/SKILL.md",
+    "path": "packs/community/skills/family-slow-travel-planner/SKILL.md",
+    "sha256": "3a105b1b7cd43f1a958e89f31af38c8646a337502a4356b9f842837fb4bff14b",
+    "license": "MIT",
+    "credit": "iriswong31/family-travel-skills",
+    "files": {
+      "LICENSE": "0a7662f43fa4e65761063da8e61d60eacd3c7f3386b407e84544c88a2e922610"
+    }
+  },
+  {
+    "name": "trip-plan-cn",
+    "title": "旅行规划输入模板",
+    "cat": "旅行与日常规划",
+    "kind": "prompt",
+    "what": "先填偏好、约束和预算，再让助手排路线。",
+    "sample": "两人周六上午到站、周日下午离开。住宿已付，餐饮和市内交通合计上限 600 元。给出预算表和删减顺序。",
+    "expected": "预算总额不能按人重复放大，去掉住宿费用，未查到的价格明确标估算。",
+    "url": "https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55",
+    "path": "patterns/trip-plan-cn/PROMPT.md",
+    "sha256": "90c6701902cfacb62201bea9b76ba111ee277c09316ccae354aca6cdb3bf85f9",
+    "license": "MIT",
+    "credit": "dalingdao/awesome-ai-prompts-zh",
+    "files": {
+      "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
+    }
+  },
+  {
+    "name": "buy-or-skip",
+    "title": "购物决策清单",
+    "cat": "思维方法与决策",
+    "kind": "prompt",
+    "what": "用决策模板明确硬约束、维护成本与偏好。",
+    "sample": "租房书桌宽 90 厘米，候选显示器 A 宽 94 厘米、B 宽 72 厘米。两款都在预算内，不能加支架。如何取舍？",
+    "expected": "先排除放不下的选项，再列还需核对的桌深、底座和接口。",
+    "url": "https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329",
+    "path": "patterns/buy-or-skip/PROMPT.md",
+    "sha256": "0a8afa5f655050737ecb54a368d65e92dfbd68c8e6e7ecda9ed7beebd4b1fd24",
+    "license": "MIT",
+    "credit": "dalingdao/awesome-ai-prompts-zh",
+    "files": {
+      "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
+    }
   }
 ]

@@ -12,6 +12,16 @@
 
 来源 · [上游原文 · Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) · MIT
 
+### [批判性整合综述](../../packs/community/skills/write-critical-literature-review/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/write-critical-literature-review/SKILL.md，只在本次任务中使用这个方法。甲研究追踪一个学期，乙只测课后即时成绩，两者对反馈效果看法相反。先搭一个综合矩阵并列出需补的材料。`
+
+验收要点　测量时间和研究对象分列，避免把不同结局当矛盾，也不要声称全面覆盖。
+
+来源 · [上游原文 · ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md) · MIT
+
 ### [扩大检索与排除噪声](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

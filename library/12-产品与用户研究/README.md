@@ -55,3 +55,13 @@
 验收要点　问到使用场景、替代操作和损失，避免预设要增加功能。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L283-L285)
+
+### [用户反馈归纳](../../patterns/feedback-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/feedback-cn/PROMPT.md 中的完整提示词，用于下面的材料。工单 01、03 来自同一人，吐槽导出慢；02 要链接过期；04 是管理员反对默认公开。给一页分析。`
+
+验收要点　保留工单号，分别统计独立用户和工单次数，不能丢掉权限异议。
+
+来源 · [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/product/product-feedback-synthesizer.md) · MIT

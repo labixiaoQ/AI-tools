@@ -86,6 +86,8 @@ def provenance(local, tools):
                 continue
             loc=' · '+i['locator'] if i.get('locator') else ''
             source=f"[{i['sourceLabel']}]({i['sourceUrl']}){loc}"
+            if i.get('authorUrl'):
+                source+=f" · [作者原帖]({i['authorUrl']})"
             refs=' · '.join(f'[{kind} · {label}]({url})' for kind,label,url in i.get('refs',[])) or '—'
             lines.append(f"| {i['title']} | {i['kind']} | {source} | {refs} |")
     return '\n'.join(lines)+'\n'
@@ -250,7 +252,8 @@ def curated(cats):
         skill=r['kind'] in ('skill','optional')
         expected=f'.agents/skills/{name}/SKILL.md' if skill else f'patterns/{name}/PROMPT.md'
         if optional:
-            expected=f'packs/qiushi-skill/skills/{name}/SKILL.md'
+            pack='qiushi-skill' if r['credit']=='HughYau/qiushi-skill' else 'community'
+            expected=f'packs/{pack}/skills/{name}/SKILL.md'
         require(r['cat'] in cats and re.fullmatch('[a-z0-9-]+' if skill else '[a-z0-9_-]+',name) and r['path']==expected, name)
         require('LICENSE' in r['files'] and not p.is_symlink(),name)
         for filename,digest in r['files'].items():
@@ -270,7 +273,8 @@ def curated(cats):
                   method='在仓库根目录输入下面的示例，按需替换材料。' if skill else
                          '复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。')
         if optional:
-            call=f"读取 {r['path']}，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。"+r['sample']
+            hint='配套方法在 packs/qiushi-skill/skills/ 下。' if pack=='qiushi-skill' else ''
+            call=f"读取 {r['path']}，只在本次任务中使用这个方法。"+hint+r['sample']
             item.update(kind='按需 Skill',call=call,copy=call,optional=name,
                         method='在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。')
         if skill:item['source']=text
@@ -291,10 +295,9 @@ def build_library(tools,cats,base_only=False):
         if item.get('source'):
             item['recent'] = Path(item['url']).parent.name in recent['skills']
         else:
-            token = item['title'].split(' · ')[0] if item['kind']=='上游 Prompt' else item['title']
+            token = item['title'].split(' · ')[0] if item.get('guide') and item['kind']=='上游 Prompt' else item['title']
             item['recent'] = token in recent['prompts']
-    if not base_only:
-        require(sum(i['recent'] for i in tools+local)==sum(map(len,recent.values())), '本轮新增清单与资源不一致')
+    require(sum(i['recent'] for i in tools+local)==sum(map(len,recent.values())), '本轮新增清单与资源不一致')
     local.sort(key=lambda r:(cats.index(r['cat']), 0 if r.get('guide') else 1, not r.get('source')))
     skills=[r for r in local if r.get('source') and not r.get('optional')]
     expected={Path(r['url']).parent.name for r in skills}
@@ -304,10 +307,21 @@ def build_library(tools,cats,base_only=False):
     groups={}
     require(len(set(i['title'] for i in local))==len(local),'案例标题重复')
     assign_sources(local,tools)
+    cases=json.loads((ROOT/'data/community.json').read_text(encoding='utf-8'))
+    for item in local+tools:
+        case=cases.pop(item['title'],None)
+        if case is None:
+            continue
+        require(set(case)<=set(('method','expected','authorUrl')),item['title'])
+        item.update(case,community=True)
+        require(item.get('expected') and item.get('method') and (item.get('call') or item.get('tip')),item['title'])
+        if 'authorUrl' in item:
+            require(item['authorUrl'].startswith('https://'),item['title'])
+    require(not cases,'未匹配的社区案例 '+str(list(cases)))
     lines=['# 本地技能和提示词实用手册','',
-           '[首页](../README.md) · [逐项来源](../SOURCES.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
+           '[首页](../README.md) · [逐项来源](../SOURCES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
            '在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。','',
-           '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。求是按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
+           '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。放在 packs 中的技能按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
     for n,cat in enumerate(cats,1):
         groups[cat]=f"{n:02}-{cat.replace(' ','')}"
         lines.append(f"- [{cat}]({groups[cat]}/README.md)")

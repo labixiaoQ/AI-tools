@@ -47,3 +47,13 @@
 验收要点　可确认解析失败，空字符串成因未知，建议补原始响应和异常状态。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L89-L91)
+
+### [如何展示一组偏态数据](../../patterns/chart-choice/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/chart-choice/PROMPT.md 中的完整提示词，用于下面的材料。比较三种算法各 20 次运行的耗时，少量试次超过一分钟。我要投到单栏论文，怎样同时展示典型水平和长尾？`
+
+验收要点　看方案有没有交代超时点、样本量、单位及对数坐标的含义。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L98-L117) · MIT

@@ -103,3 +103,13 @@
 验收要点　区分概念的前因、用途、近似概念和对照。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md) · MIT
+
+### [家庭收纳规划](../../patterns/storage-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/storage-cn/PROMPT.md 中的完整提示词，用于下面的材料。玄关宽 90 厘米，已有深 30 厘米的柜子，常用六双鞋和两把伞。尽量不买新家具，安排雨天的湿物区。`
+
+验收要点　区分净空与柜深，门扇方向未知时先问，别假定能增加一排柜子。
+
+来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L106-L123) · MIT

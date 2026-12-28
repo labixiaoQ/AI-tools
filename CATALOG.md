@@ -1,6 +1,6 @@
 # AI 工具与资源目录
 
-共 238 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
+共 284 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
 
 [使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)
 
@@ -48,6 +48,8 @@
 | [PaperOrchestra](https://github.com/google-research/paper-orchestra) | 代码 | 把散乱的实验材料组织成论文草稿的多智能体研究项目 | 先从实验笔记中整理方法和证据索引，未报告的超参数标缺失，别猜数值。 | 2026-12-28 |
 | [AIscientists Prompts](https://github.com/HughYau/AIscientists_prompts) | Prompt库 | 按研究和写作任务查找 AI Scientist 系列中的提示词。 | 找一条评审模板，用在摘要草稿上，把可由摘要核实的意见和需要全文的意见分开。 | 2026-12-28 |
 | [Oral Paper Skill](https://github.com/Adkid-Zephyr/oral-paper-skill/blob/a2c4bc41b3aa6946b2ccce1c844ce9936ef83308/skills/oral-paper-skill/SKILL.md) | Skill | 从会议口头报告论文摘要中提取研究表达习惯，供作者审视自己的工作。 | 把我的摘要拆成问题、证据和边界，指出一条缺少实验支持的叙述，不根据表达方式预测录用。 | 2026-12-28 |
+| [审稿回复前的证据梳理](https://github.com/TobiasLee/Rebuttal-Skill/blob/7315391c54b73df96cda47da2a19a5235484c36b/SKILL.md) | Skill | 按审稿人关切整理回应方案，给作者复核。 | 审稿人说训练预算不公平。A 用 8 小时，B 用 6 小时，限 48 小时回复。按可核查事实、缺口、可补实验列清单，先不写回信。 | 2026-12-28 |
+| [Paper Proof 投稿前复核](https://github.com/zch6a/paper-proof/blob/e9e89fc2db547fa7ed59d89348c845004f24faa7/plugin/skills/paper-proof/SKILL.md) | Skill | 查 LaTeX 表格、正文中的提升幅度与引用。 | 表 2 写基线 71.0、本文 73.0，但基线加粗，正文称“提高 2%”。找出要复核的地方，注明修订依据。 | 2026-12-28 |
 
 <a id="group-2"></a>
 
@@ -73,6 +75,8 @@
 | [MinerU](https://github.com/opendatalab/MinerU) | 代码 | 把复杂排版的论文转成 Markdown 或结构化数据 | 试一篇双栏论文，抽查跨页表、公式编号、脚注和阅读顺序。 | 2026-12-28 |
 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 应用 | 保留排版的科技论文 PDF 翻译工具 | 先翻两页含公式的论文，对照原文检查上下标、变量和参考文献标题。 | 2026-12-28 |
 | [AcademicForge](https://github.com/HughYau/AcademicForge) | 配套 | 求是作者维护的学术技能选配工具，可按研究环节寻找技能。 | 只查适用于 Codex 的文献综述和论文插图工具，列出原项目、安装范围和依赖，不安装。 | 2026-12-28 |
+| [知网检索 · CNKI Search](https://github.com/cookjohn/cnki-skills/blob/20d65f660456daf53ad0f7c74494ac3b829b925f/skills/cnki-search/SKILL.md) | Skill | 按中文关键词、年份和来源整理知网题录。 | 检索 2021—2025 年“项目式学习”与“形成性评价”同时出现的论文，只列能打开题录的前 10 条并记录检索式。 | 2026-12-28 |
+| [Wenxian 文献标识转 BibTeX](https://github.com/njzjz/wenxian/blob/fc365238b834803787b9aebe53df28147948173f/skill/SKILL.md) | Skill | 从 DOI、arXiv ID 等生成可核对的书目。 | 把 arXiv:1706.03762 和同一个地址的网页链接整理为 BibTeX。给出合并重复记录的理由。 | 2026-12-28 |
 
 <a id="group-3"></a>
 
@@ -97,6 +101,9 @@
 | [LightRAG](https://github.com/HKUDS/LightRAG) | 代码 | 结合文本和图关系的资料检索框架 | 用三份含同名实体的文档提问，检查是否误把两家不同公司合并。 | 2026-12-28 |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | 应用 | 将文档解析、索引和带引用的检索问答串起来 | 导入两版制度，问一个新旧答案不同的问题，核对版本和引用段落。 | 2026-12-28 |
 | [LLM Wiki · 个人知识库](https://github.com/sdyckjq-lab/llm-wiki-skill/blob/87ef029732a3175e65e9e6d77403e44892f9c045/SKILL.md) | Skill | 把多次阅读的资料整理成相互链接、可以增量更新的笔记。 | 把两份版本不同的规范整理到同一主题页，日期、差异和各自来源不要合并丢失。 | 2026-12-28 |
+| [最近 30 天 · 中文社区](https://github.com/Jesseovo/last30days-skill-cn/blob/b25467906a772e61d699690b3ceaf1c15f3dd1a4/skills/last30days/SKILL.md) | Skill | 从中文平台收集近期使用反馈和原帖。 | 整理近 30 天关于“离线笔记同步冲突”的第一手经历，剔除同一截图的搬运帖，按平台和日期列出原链接。 | 2026-12-28 |
+| [Benchmark 评测协议调研](https://github.com/HengtaoWu/benchmark-research-skill/blob/b620e27108a43f33c0a0554a55b9381a58344720/SKILL.md) | Skill | 提取论文中的任务、指标、数据划分和评测细节。 | 从我提供的三份智能体论文中提取任务成功判据、动作上限、重试次数和超时处理。哪些结果不能直接横比？ | 2026-12-28 |
+| [花叔 · 研究报告编排](https://github.com/alchaincyf/huashu-report/blob/0956bb6b84e79d7b4efa9c7dcad2b5ca520b4561/SKILL.md) | Skill | 把资料、图表和证据组织成便于审阅的报告。 | 为部门选型写两页简报。访谈 8 人中 5 人要离线功能，现有两款产品仅一款写明支持。先做证据表和逐页标题。 | 2026-12-28 |
 
 <a id="group-4"></a>
 
@@ -118,6 +125,9 @@
 | [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 代码 | 从方法描述生成论文插图草稿，需要配置模型 | 按方法段画训练与推理两条路径，明确哪些模块共享参数，把每条箭头对回原文。 | 2026-12-28 |
 | [ML Visuals](https://github.com/dair-ai/ml-visuals) | 配套 | 可供改绘的机器学习图示和幻灯片素材 | 挑一个网络结构示意图，把层名、张量形状换成本次模型的实际配置，核对使用许可。 | 2026-12-28 |
 | [Autoresearch](https://github.com/karpathy/autoresearch) | 代码 | 在固定时间预算下迭代训练配置的单卡研究示例 | 先读实验协议，列出固定预算、允许修改的文件和指标，仅给计划，不启动训练。 | 2026-12-28 |
+| [OpenTikZ 论文矢量图](https://github.com/opentikz/opentikz/blob/359befbf8e8af7ce08e7e387b2c2a198e0ca735d/skills/using-opentikz/SKILL.md) | Skill | 用可编辑的 TikZ 组织论文结构图。 | 为双栏论文做 85 毫米宽的模型图。编码器共享参数，两条支路分别预测类别和置信度，附可编译源码。 | 2026-12-28 |
+| [CCF-Figure 科研配图](https://github.com/Deepshare-Official/CCF-Figure/blob/37f46a77ba620b2c1e7b722f41b80809f8d958ff/SKILL.md) | Skill | 从计算机论文方法描述整理科研插图方案。 | 训练时用教师模型指导学生，推理时只保留学生。给我一张能看出两阶段差异的图的绘制提示，先别生图。 | 2026-12-28 |
+| [Academic Figure · 方法图](https://github.com/TingxiYu/academic-figure-skill/blob/1df9940dd01ac939f072b12fe28d6353b79b90f9/SKILL.md) | Skill | 把论文中的技术流程拆成图形元素与关系。 | 输入数据先去重，再按用户分训练集和测试集，归一化只拟合训练集。请先输出图的节点和边。 | 2026-12-28 |
 
 <a id="group-5"></a>
 
@@ -141,6 +151,8 @@
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | 应用 | 用对话生成和修改可编辑的 draw.io 图 | 画审稿流程，加一条大修后返回原审稿人的分支，导出后手动移动一次节点。 | 2026-12-28 |
 | [Fireworks Tech Graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Skill | 按中英文描述绘制 SVG、PNG 技术图及 UML 图 | 给出缓存命中和回源两条链路，用线型区分同步与异步，检查交叉线是否误导。 | 2026-12-28 |
 | [Architecture Diagram Generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | Skill | 生成可在浏览器打开的深色系统架构图 | 画出客户端、队列、两个消费者和失败队列，标清消息方向，检查灰度打印效果。 | 2026-12-28 |
+| [Draw.io 可编辑流程图](https://github.com/Agents365-ai/drawio-skill/blob/64032d259abf538cd31233abb202ee51c4b0519f/skills/drawio-skill/SKILL.md) | Skill | 从流程或代码结构生成 draw.io 源文件。 | 画请假审批。一天内直属负责人批准，超过一天再交人事；退回后允许修改重提。给可编辑文件。 | 2026-12-28 |
+| [从截图重建 draw.io](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/drawio-reconstruction/SKILL.md) | Skill | 根据已有流程图恢复图形和连接线。 | 用我自己画的白板照片还原流程，保留虚线、泳道和节点名称，识别不了的文字标问号。 | 2026-12-28 |
 
 <a id="group-6"></a>
 
@@ -165,6 +177,10 @@
 | [NotebookLM 演示提示词](https://github.com/serenakeyitan/awesome-notebookLM-prompts) | Prompt库 | 按视觉风格找演示文稿提示词和样张 | 用同一份组会材料试两个风格，检查图表单位和引用页码有没有在排版时丢失。 | 2026-12-28 |
 | [PPT Master](https://github.com/hugohe3/ppt-master) | Skill | 把文档或现有模板制成包含可编辑形状、图表的 PowerPoint | 从报告做一页带数据的图表，导出后修改一个数、移动一条线，再检查组合关系。 | 2026-12-28 |
 | [PPTAgent](https://github.com/icip-cas/PPTAgent) | 代码 | 从论文和长报告规划演示结构与页面 | 用一篇公开论文做七分钟汇报，先给逐页结论和图号，保留一页负结果。 | 2026-12-28 |
+| [Academic PPTX 学术报告](https://github.com/Gabberflast/academic-pptx-skill/blob/9f2b703ffe8d1449851617665ab1ffb3516d54ac/SKILL.md) | Skill | 从论证顺序安排研究报告，配有逐页版式说明。 | 把一篇有两张主表、一张失败案例图的论文压成 8 分钟报告。先给逐页时间、结论和引用图号。 | 2026-12-28 |
+| [手绘技术演示页](https://github.com/helloianneo/ian-handdrawn-ppt/blob/31d29adf430b8342cf8733161f7051e77bb14505/ian-handdrawn-ppt/SKILL.md) | Skill | 中文手绘演示的整页图片方案。 | 用同一组图例说明缓存命中和未命中，先做封面和一张正文的草图说明，标题不超过 12 个字。 | 2026-12-28 |
+| [可编辑毕业答辩 PPTX](https://github.com/zouchenzhen/thesis-defense-pptx-skill/blob/52cadd2b55e2f9a065fd6e4e3e4f7dbf342e7400/skills/thesis-defense-pptx/SKILL.md) | Skill | 从论文 PDF 或 LaTeX 制作答辩演示。 | 本科答辩只有 6 分钟。保留论文图 3 和表 4，正文最多 7 页，附录放推导，标出每页的证据出处。 | 2026-12-28 |
+| [大师 PPT · 浏览器排版](https://github.com/chuspeeism/dashi-ppt-skill/blob/d2b75389ca056a3a8fb5b997b79a098acce0c189/skills/dashi-ppt/SKILL.md) | Skill | 先在浏览器检查和编辑演示页。 | 把季度复盘做成五页，试排一张含两条长中文标题的页面，投影比例 16:9，现场可能断网。 | 2026-12-28 |
 
 <a id="group-7"></a>
 
@@ -185,6 +201,9 @@
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Skill | 给前端设计补充视觉参考、版式选择和浏览器复查 | 重排这个报名页，保留原表单行为，用手机宽度检查首次访问者能否找到截止日期。 | 2026-12-28 |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Skill | 审阅界面的层级、排版、颜色和交互细节 | 只审查表单出错后的页面，指出用户下一步该看哪里，给出三处具体调整。 | 2026-12-28 |
 | [Open Design](https://github.com/nexu-io/open-design) | 应用 | 在设计工作区中生成原型、网站和动态视觉稿 | 同一份活动简报出两张首页草稿，锁住原文和素材，只换信息顺序。 | 2026-12-28 |
+| [归藏 · 材质插画](https://github.com/op7418/guizang-material-illustration/blob/cf26e194ce075cd205329abab29cc71fda3e78b2/SKILL.md) | Skill | 把概念或图表改成有材质感的解释图。 | 为社区图书交换画一张纸张拼贴插画，顺序是带书、贴签、换书，留出三块可后期加字的区域。 | 2026-12-28 |
+| [极简小志海报](https://github.com/LiamGvchi/gc-minimal-zine-poster/blob/ddb0d66b24a94f9c4fdd1f02835a836a2db3774e/SKILL.md) | Skill | 为独立出版物或活动生成留白明确的海报方案。 | 周末旧书市集要一张 A3 海报。主体是折角书页，右下留给时间地点，限用黑色和砖红色。 | 2026-12-28 |
+| [城市天气卡片提示词](https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/2558bf0bb825be150c5d1aeab918cd90004882d3/README.md?plain=1#L1036-L1048) | Prompt库 | 从社区图例中选取天气卡片模板，定位到原帖及图例。 | 使用演示数据，城市杭州，阴天，18—23℃。设计一张天气卡片，注明“示例”，不查询实时天气。 | 2026-12-28 |
 
 <a id="group-8"></a>
 
@@ -204,6 +223,9 @@
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | 代码 | 用 HTML 编排视频画面并渲染 MP4，可配合编程助手 | 用自有录屏做 15 秒说明片，前三秒标出入口，末尾停留两秒供人阅读。 | 2026-12-28 |
 | [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app) | 应用 | 管理剧本、角色、场景、分镜与视频生成任务 | 给原创短片拆六个镜头，记录每次切镜时人物手里拿的东西和出入画方向。 | 2026-12-28 |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 应用 | 将主题或文案拆成短视频制作任务 | 只用自有素材做 20 秒操作介绍，核对字幕断句、画面时点与授权范围。 | 2026-12-28 |
+| [归藏 · 软件更新视频](https://github.com/op7418/guizang-product-video-skill/blob/18842e0f49a9eb2b8c00cc065ec37b314e235aaa/SKILL.md) | Skill | 利用现有产品界面编排版本更新演示。 | 用自有录屏讲清“文件夹可批量改名”，总长 18 秒。先标出选择、预览和撤销三个动作的起止秒数，静音。 | 2026-12-28 |
+| [手绘日记分镜](https://github.com/gnipbao/story-to-handdrawn-video/blob/198aefa9b298af3a20d3bd757c93433623d38ccd/skill-package/story-to-handdrawn-video/SKILL.md) | Skill | 把中文故事或有序图片拆成连续画面。 | 用四张自有草图讲纸船从书桌到水盆的故事，12 秒，只有一盏台灯。先做无声分镜。 | 2026-12-28 |
+| [纸片拼贴视频](https://github.com/cyberlesterr/paper-collage-video/blob/d6b9a422d6e1cc0ee9e4170fc9c0c5340c0d458e/plugins/paper-collage-video/skills/make-paper-collage-video/SKILL.md) | Skill | 用分层素材和时间轴组织短片，支持分阶段预览。 | 用我画的云、山、火车三层素材做 6 秒循环。先给层级、运动速度和预览检查项，不渲染。 | 2026-12-28 |
 
 <a id="group-9"></a>
 
@@ -229,6 +251,7 @@
 | [GenOffice](https://github.com/genspark-ai/genoffice) | 应用 | 在办公文件编辑器中与 AI 协作改文档、表格和演示 | 在副本中改季度名称并替换一列数据，重新打开后核对公式、合并单元格和页码。 | 2026-12-28 |
 | [n8n 工作流模板](https://github.com/enescingoz/awesome-n8n-templates) | 配套 | 按应用和触发方式寻找自动化示例 | 找一条表单汇总流程，用模拟输入检查重复提交，关闭所有真实发送节点。 | 2026-12-28 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 代码 | 识别扫描文档中的文字、版面与表格 | 选一页有合并单元格的扫描表，对照原件核对行列和小数点。 | 2026-12-28 |
+| [花叔 Excel · 脏表核账](https://github.com/alchaincyf/huashu-excel/blob/99356b40eeb74e59185aa3742a6d611df1c5f261/SKILL.md) | Skill | 先检查字段和金额口径，再清洗并对账。 | 销售表中订单 A 有两行商品 60 和 40，订单金额列均为 100。退款表另有 20。请在副本上算净额并说明口径。 | 2026-12-28 |
 
 <a id="group-10"></a>
 
@@ -248,6 +271,8 @@
 | [Obsidian Bases](https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/obsidian-bases/SKILL.md) | Skill | 用 Obsidian Bases 维护课程阅读进度和复习队列 | 确认文件夹和属性类型。 | 2026-12-28 |
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | 应用 | 围绕课程材料讲解、练习与跟踪学习进度 | 根据这份概率讲义，先出一道诊断题，根据我的错误再安排下一题。 | 2026-12-28 |
 | [Mr. Ranedeer](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | Prompt库 | 可设置学习程度与教学节奏的家教提示词 | 假设我只学过一次函数，用图像解释导数，每讲一个概念让我先解一道题。 | 2026-12-28 |
+| [费曼式学习追问](https://github.com/alchaincyf/feynman-skill/blob/7e88fc461db85a794b87cfa117ec94dc37683e37/SKILL.md) | Skill | 用朴素解释和反例检查自己是否真正理解。 | 我解释递归是“函数不停调用自己”。请找出这句话遗漏的关键条件，用一个三层目录举例，并出一道迁移题。 | 2026-12-28 |
+| [跨会话考试复习](https://github.com/ZeKaiNie/universal-examprep-skill/blob/5a9e16c03e220d5d1a1e8117509a75950f86dccb/full/SKILL.md) | Skill | 从讲义定位考点，保留复习进度和错题。 | 距考试 5 天，每天 40 分钟。讲义只有第 2、4 章，错题集中在条件概率。先排两天并给下一次继续所需的记录。 | 2026-12-28 |
 
 <a id="group-11"></a>
 
@@ -286,6 +311,9 @@
 | [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | 指南 | 按使用场景查找社区收录的扩展、工作流和指南 | 找一项图解工具，核对原仓库最近维护状态及它在 Codex 中所需的依赖。 | 2026-12-28 |
 | [Awesome Agent Skills · libukai](https://github.com/libukai/awesome-agent-skills) | 指南 | 整理官方技能、社区创意工具和安装方式 | 按演示文稿检索，区分 HTML 演示、整页图片和可编辑 PPTX。 | 2026-12-28 |
 | [Wonderful Prompts 中文精选](https://github.com/langgptai/wonderful-prompts) | Prompt库 | 按中文任务检索提示词，适合查找可复用的写作与问答模板。 | 选择一条讲解概念的模板，分别给中学生和研究生讲同一个例子，核对定义是否一致。 | 2026-12-28 |
+| [从代码仓库整理 Skill](https://github.com/YangYuHou/github-skill-forge/blob/a4d9926c230c13a77fc4582e89bf18f1090cdca6/github-skill-forge/SKILL.md) | Skill | 把一个可复用工具的入口、依赖和示例整理成技能。 | 只阅读我维护的 CSV 去重工具，先整理参数、依赖和三条测试输入。不要安装依赖或执行上游脚本。 | 2026-12-28 |
+| [把手册变成按需指南](https://github.com/virgiliojr94/book-to-skill/blob/ef3421a7a25f858c45e86119afc33eaba158de8e/SKILL.md) | Skill | 从自有文档中提取原则、操作步骤和反例。 | 我有一份团队排版规范，只有 8 页。整理成一份只在排版时使用的技能草稿，每条要求带页码。 | 2026-12-28 |
+| [Rust 编程陪练](https://github.com/Akvicor/code-tutor-skills/blob/66bc8566dd52e099a3431a2568a2d6cb768ced5e/rust-tutor/SKILL.md) | Skill | 通过短练习和进度记录学习 Rust。 | 我会 Python，刚学 Rust。用一段所有权转移失败的小程序让我先猜错误，只在我回答后展示修复。 | 2026-12-28 |
 
 <a id="group-12"></a>
 
@@ -301,6 +329,8 @@
 | [PM Skills · 功能排序](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | Skill | 比较影响、投入与风险 | 设置一周可用工时，注明哪些工作量只是估计。 | 2026-12-28 |
 | [PM Skills · 假设排序](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) | Skill | 优先验证决定成败的假设 | 挑出证据最薄弱且后果最严重的一项，给出验证方法。 | 2026-12-28 |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Skill | 包含方案追问、工程设计和开发协作的技能集合 | 用 grilling 追问导出功能，先问数据量和权限边界，等我回答再讨论实现。 | 2026-12-28 |
+| [用户访谈教学](https://github.com/lifafa0616/yinxi-user-research-skills/blob/67ef831608190703c814188e602548009c893d8e/Skill/yinxi-user-research/yinxi-user-research-interview/SKILL.md) | Skill | 围绕真实行为组织追问，把推测留给后续核实。 | 用户说“这个导出太麻烦了”。帮我准备五个不诱导对方的追问，从最近一次操作开始。 | 2026-12-28 |
+| [假设地图](https://github.com/deanpeters/Product-Manager-Skills/blob/222e27f4101d38146583874a92720593679dd809/plugins/pm-discover/skills/assumption-mapping/SKILL.md) | Skill | 按影响和证据强度筛选产品假设。 | 我们想上线批量审批。仅两名管理员提过需求，但预计工程要三周。列出需求、权限和采用率风险。 | 2026-12-28 |
 
 <a id="group-13"></a>
 
@@ -313,6 +343,8 @@
 | [Marketing Skills · 搜索审查](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md) | Skill | 梳理页面被发现和索引的障碍 | 用自己站点的页面和导出数据，区分观测结果与推断。 | 2026-12-28 |
 | [Podcast Show Notes](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md) | Skill | 将录音转写变成节目简介和时间轴 | 给带时间码的转写，用原音频复核章节起点。 | 2026-12-28 |
 | [Email Newsletter Pro](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md) | Skill | 组织周期邮件的标题、预览和正文 | 列出读者和唯一行动目标，先看草稿，不发送。 | 2026-12-28 |
+| [归藏 · 多平台图文卡片](https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/SKILL.md) | Skill | 将同一主题做成小红书轮播和公众号封面。 | 周末公益修车活动免费，限 20 人，需预约。做三张轮播文案和横、方两种封面的布局说明。 | 2026-12-28 |
+| [长文章拆成社媒短帖](https://github.com/JeffLi1993/content-repurposing-skills/blob/64bd0ad95c658412a2a06df133e01f48eef5c210/long-blog-to-viral-social-posts/SKILL.md) | Skill | 给同一篇材料找多个独立叙述角度。 | 一篇复盘写了注册率增长、退款率上升和数据缺口。拆成两条给产品同行的短帖，每条保留一项限制。 | 2026-12-28 |
 
 <a id="group-14"></a>
 
@@ -323,6 +355,7 @@
 | [Draft Response](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/draft-response/SKILL.md) | Skill | 拟客户问题回复 | 给脱敏来信和服务范围，确认没有许诺未知修复日期。 | 2026-12-28 |
 | [KB Article](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/kb-article/SKILL.md) | Skill | 从已解决工单沉淀帮助文档 | 提供症状与已验证办法，用新账号走一次操作。 | 2026-12-28 |
 | [Call Prep](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep/SKILL.md) | Skill | 准备客户沟通议题和待核实事项 | 先只给去标识化的会议记录，按实际授权接入相关工具。 | 2026-12-28 |
+| [Cordys CRM 销售跟进](https://github.com/1Panel-dev/CordysCRM-skills/blob/ac6926a998075bea4dc18ac30f070646061c67d1/skills/cordys-crm/SKILL.md) | Skill | 从已有记录整理下一步和待确认事项。 | 用演示数据复盘客户甲。4 日收到报价，8 日提过数据导出，未约下次会议。仅给跟进计划，禁止发送、写回或改阶段。 | 2026-12-28 |
 
 <a id="group-15"></a>
 
@@ -335,6 +368,8 @@
 | [Resume Writer](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/resume-writer/SKILL.md) | Skill | 根据经历草稿整理简历 | 给出真实职责与可核对的业绩，导出文档需相应文件工具。 | 2026-12-28 |
 | [Career Ops](https://github.com/career-ops-hq/career-ops) | Skill | 按岗位要求管理求职线索、匹配经历与准备申请 | 只分析匿名岗位描述，把必须条件和加分项分列，指出缺证据的经历，不代投。 | 2026-12-28 |
 | [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | 代码 | 在本机整理职位、匹配经历、准备不同版本的求职材料 | 将两条职位要求映射到匿名项目经历，保留待补证据清单，不改写数字、不外发。 | 2026-12-28 |
+| [真实面试复盘](https://github.com/chengzicv/chengzicv-career-skills/blob/05a24744048ff1884c6121f6e541fc0263bb181a/chengzicv-interview-review/SKILL.md) | Skill | 把实际回答、事后补充和下一轮准备分开。 | 面试官问“重试为什么不会重复扣款”，我只答了“做了缓存”。复盘遗漏，并给一条下次练习题。 | 2026-12-28 |
+| [面试工具箱 · 逐轮演练](https://github.com/chen3tu/interview-master-skill/blob/9e4405a9743e7d3b2d2a4f73d5c4ccd40136ae05/skills/interview-practice/SKILL.md) | Skill | 从岗位要求和项目证据出发追问。 | 岗位要求 SQL 和指标分析。我整理过 200 行报名表，没做过线上看板。按真实经历模拟两轮，每轮先等我回答。 | 2026-12-28 |
 
 <a id="group-16"></a>
 
@@ -346,6 +381,8 @@
 | [Quiz Generator](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md) | Skill | 从易错概念设计干扰项与解析 | 提供一段教材和两个常见误解，检查每道题能否唯一作答。 | 2026-12-28 |
 | [Study System](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md) | Skill | 将教学大纲变成复习日程 | 填入考试日、可用时间与薄弱项，预留错题回访时间。 | 2026-12-28 |
 | [Productivity Teach](https://github.com/themusebook/skills/blob/ba1d289a171fecc0e9a5cab88f62cf14a5301acf/skills/productivity/teach/SKILL.md) | Skill | 围绕学习动机构建个人课程 | 在独立目录试用，先读将创建的学习档案说明。 | 2026-12-28 |
+| [初中语文 · 预判误解](https://github.com/ichangting/taotao-skills/blob/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/anticipated-misconceptions/SKILL.md) | Skill | 备课时预想学生会在哪里误读。 | 七年级学生常把第一人称叙述者等同于作者。准备两条诊断问题、典型误答和一段纠偏活动。 | 2026-12-28 |
+| [数学课堂即时检查](https://github.com/anthropics/k12-teacher-skills/blob/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding/SKILL.md) | Skill | 根据典型误解编一至三道形成性评价题。 | 五年级比较 1/4 和 1/6。设计两道题，干扰项对应不同错误思路，并给出教师下一步怎么追问。 | 2026-12-28 |
 
 <a id="group-17"></a>
 
@@ -358,6 +395,9 @@
 | [i18next Localization](https://github.com/i18next/i18next-cli/blob/6b3cd1a7c41ae7b2ef60f2bb330d16379d6166eb/skills/i18next-localization/SKILL.md) | Skill | 处理应用翻译键和语言资源 | 需 i18next 工具链，先在测试分支检查缺失键和复数形式。 | 2026-12-28 |
 | [Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | Skill | 按界面指南检查网页实现 | 提供一个组件，复查键盘操作、语义和提示文案。 | 2026-12-28 |
 | [Humanizer](https://github.com/blader/humanizer) | Skill | 按英文原稿的语气删掉套话和夸张修饰 | 把英文发布说明改成给老用户的邮件，保留故障时段、版本号和补救办法。 | 2026-12-28 |
+| [中文技术文档与界面文案](https://github.com/gzhanlei/tech-doc-style-chinese/blob/31793ce681fe1d9c87377abae30fc056ad73ed16/SKILL.md) | Skill | 统一操作说明、术语和错误提示。 | 改写“提交失败，请稍后重试”。已知原因是文件超过 10 MB，支持 CSV，失败时原文件仍保留。 | 2026-12-28 |
+| [长文翻译与术语表](https://github.com/deusyu/translate-book/blob/f3af32cc06c1bea17ec91bb3180345f2afaad576/SKILL.md) | Skill | 按章节管理自有文档的翻译进度和术语。 | 先翻我写的两节使用手册。workspace 统一为“工作区”，命令、文件路径和变量名保持不变，列出歧义词。 | 2026-12-28 |
+| [简化技术英语 ASD-STE100](https://github.com/danyuchn/asd-ste100-skill/blob/d0840dcf1696a499e86b80a1f49af674b53f419c/SKILL.md) | Skill | 用受控英语减少英文操作说明的歧义。 | 改写“If the file is invalid, retry it after checking it.” 已知应先校验输入文件，再重新运行导入命令。 | 2026-12-28 |
 
 <a id="group-18"></a>
 
@@ -370,6 +410,8 @@
 | [dbt 数据问答](https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md) | Skill | 从业务问题定位指标和模型 | 先问清活跃用户的时间窗口，使用只读账号核实口径。 | 2026-12-28 |
 | [BigQuery Basics](https://github.com/google/skills/blob/d2539b36e10eaa0bdf82cd317e7c2474e36b86a1/skills/cloud/bigquery-basics/SKILL.md) | Skill | 探索云端表结构并编写查询 | 需要云项目权限，先确认扫描量和费用限制。 | 2026-12-28 |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Skill | 把代码、文档与 SQL 关系整理成可查询的知识图谱 | 追一列报表金额从原表到图表的路径，区分代码明确引用和根据名称猜测的关系。 | 2026-12-28 |
+| [SQL 列级血缘追踪](https://github.com/SeverusZh/sql-lineage-skill/blob/44a47cc628373ece20ede3949d14f9e6e4afe5b5/skill/SKILL.md) | Skill | 从已有 SQL 找到报表字段的上游来源。 | 查询先按 order_id 汇总退款，再把订单金额减退款记为 net，最后按月汇总。请画出 net 的列级来源，标出空值风险。 | 2026-12-28 |
+| [阿里云数据分析任务编排](https://github.com/aliyun/data-agent-skill/blob/7d0e92d86e6afeeda89c4c637c9e1b8941473a6a/data-agent-arcvis-skill/SKILL.md) | Skill | 把周期性分析的业务问题、指标与依赖表写成可复用规范。 | 为每周复购分析设计任务目录。只有 orders 和 users 两表，复购窗口 30 天。只列口径、字段和质量检查，不接线上库。 | 2026-12-28 |
 
 <a id="group-19"></a>
 
@@ -381,6 +423,7 @@
 | [Godot Skill](https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/skill/godot/SKILL.md) | Skill | 围绕 Godot 项目执行开发任务 | 检查引擎版本，在空目录阅读并检查脚手架脚本再使用。 | 2026-12-28 |
 | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Skill | 游戏策划、美术、开发和 QA 等角色的协作工作流 | 给一个原创单键游戏写首关规格，让测试角色提出三种可能卡关的操作。 | 2026-12-28 |
 | [游戏开发 Agent Skills 索引](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 指南 | 按游戏开发任务和工具链查找技能 | 找一个适配当前引擎版本的候选，核对它能否在空白工程里生成可玩的最小场景。 | 2026-12-28 |
+| [迷宫挖掘小游戏提示词](https://github.com/yaojingang/yao-open-prompts/blob/e1186e099dfb3d3f9fbb29d33c478c838231b46b/prompts/05-ai-education/children-games/child-game-maze-digging.md) | Prompt库 | 从中文游戏提示词提取可玩原型的规则。 | 把挖掘迷宫缩成 7×7 方格，只要移动、挖开泥土、拿到钥匙、到达出口四个动作，先给一张可通关测试地图。 | 2026-12-28 |
 
 <a id="group-20"></a>
 
@@ -391,6 +434,7 @@
 | [Interactive Trip Planner](https://github.com/XiangXuX/codex.skills/blob/9d73740143f2bde013af848c07250990e8e3d814/interactive-trip-planner/SKILL.md) | Skill | 分轮确认偏好和旅行路线 | 用虚构出发地和预算先试一日游，另查最新开放时间。 | 2026-12-28 |
 | [Travel Planner](https://github.com/auldsyababua/instructor-workflow/blob/92702083b86145c72775c7d031acc26890192896/skills/travel-planner/SKILL.md) | Skill | 按交通、预算和节奏组织行程 | 先指定每日步行上限，隐去证件和真实订单号。 | 2026-12-28 |
 | [Tour Report](https://github.com/pjt222/agent-almanac/blob/1e3697e34537ac0755a669ee0ec364f879b69163/skills/generate-tour-report/SKILL.md) | Skill | 用 Quarto 组织地图和逐日行程 | 输入脱敏地点与日期，配置 Quarto 后再生成 HTML。 | 2026-12-28 |
+| [把行程放到地图上](https://github.com/hiyeshu/trip-map-builder/blob/195fff619cb6bc68cf02b64f53456dd922babf46/SKILL.md) | Skill | 把地点清单、先后顺序和交通安排放进交互地图。 | 已有酒店、博物馆、晚餐三处地址，博物馆 14 点预约。做地图前先列同名地点和缺失坐标，别猜经纬度。 | 2026-12-28 |
 
 <a id="group-21"></a>
 
@@ -410,3 +454,5 @@
 | [First Principles · 追问前提](https://github.com/huangmingche/first-principles-skill/blob/0b0a43346f967d1c9c90933f56e176ccae201621/SKILL.md) | Skill | 检查定义、约束和习惯性假设，重新推导备选做法。 | 把“必须买新服务器”拆成目标和假设，区分不可更改的延迟要求与可调整的调度规则。 | 2026-12-28 |
 | [毛选长征机](https://github.com/zhangtianruiwork-droid/Maoxuan-Changzheng/blob/52131fcbd4b82e94c9e207edb33352d3fd3bccf8/maoxuan-enhanced-skill/SKILL.md) | Skill | 通过多轮问答先做调查，再判断问题和阶段，适合跟进长周期计划。 | 三个月要完成论文复现，第一周只解决数据获取。明确什么结果值得继续，哪些情况需要改题。 | 2026-12-28 |
 | [批判性思维教练](https://github.com/AgrEconLab/critical-thinking-coach/blob/c72e49c4bf26703f7dbbda8d0262f63e98765f09/SKILL.md) | Skill | 用苏格拉底式提问检查论证前提和反例。 | 我认为在线课程的完课率就代表教学质量。一次问我一个问题，让我自己找出反例。 | 2026-12-28 |
+| [逆向推演与激励检查](https://github.com/alchaincyf/munger-skill/blob/c2b7b9c590498aa7e22aba10a137319ed1e319db/SKILL.md) | Skill | 从失败条件和利益冲突检查一项决定。 | 团队想按每周新收录工具数量奖励维护者。请先推演它怎样诱发重复收录，再设计两项能查证的纠偏指标。 | 2026-12-28 |
+| [用极端情境检查计划](https://github.com/alchaincyf/taleb-skill/blob/6045c4d8ad1ea3a6e4b0872421c755c36782d1c8/SKILL.md) | Skill | 识别单点依赖和损失不对称。 | 三个项目共用一家云服务，演示前可能断网一天。先分析哪些环节不可恢复，再给最低成本的备选方案。 | 2026-12-28 |

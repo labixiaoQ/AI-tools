@@ -61,9 +61,37 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
+COMMON_FILES = ["data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
                 ".agents/skills/paired-run-audit/scripts/audit.py"]
+
+
+def community_guide(local,tools,cats):
+    items=[i for i in local+tools if i.get('community')]
+    repos={i['repo'] for i in items}
+    covered={i['repo'] for i in items if i['refs']}
+    lines=['# 中文社区补查与用例','',
+           '[在线选择](https://labixiaoq.github.io/AI-tools/?recent=1) · [只看有中文推荐或清单收录的项目](https://labixiaoq.github.io/AI-tools/?via=cn) · [检索方法与局限](reports/discovery.md) · [第三方许可](THIRD_PARTY.md)','',
+           f'共 {len(items)} 个案例，出自 {len(repos)} 个仓库。其中 {len(covered)} 个仓库有中文推荐文章或清单记录，其他来自原仓库及作者说明。推荐可能面向整个仓库。案例由本库编写，检查项供读者试用时核对，未做效果排名。','',
+           '按需 Skill 可以从项目根目录直接读取。上游 Prompt 可以打开本库文本后复制。外部项目需要读原仓库的安装说明，尤其注意脚本、账号和数据权限。','']
+    for n,cat in enumerate(cats,1):
+        count=sum(i['cat']==cat for i in items)
+        check(count>=3,'该领域需要补充案例 '+cat)
+        lines.append(f'- [{cat} · {count} 项](#case-{n})')
+    for n,cat in enumerate(cats,1):
+        lines+=['',f'<a id="case-{n}"></a>','',f'## {cat}','']
+        for i in items:
+            if i['cat']!=cat:
+                continue
+            links=[f"[{i['repo']} · 原文件]({i['sourceUrl']})"]
+            if i.get('authorUrl'):
+                links.append(f"[作者原帖]({i['authorUrl']})")
+            if i.get('copy'):
+                links.append(f"[本库原文]({i['url']})")
+            links.extend(f"[{kind} · {label}]({u})" for kind,label,u in i['refs'])
+            lines+=[f"### {i['title']}",'',i['what'],'',' · '.join(links),'',i['method'],'',
+                    '```text',i.get('call') or i['tip'],'```','','检查时看这几点　'+i['expected'],'']
+    return '\n'.join(lines)
 
 
 def portable_files():
@@ -92,6 +120,7 @@ def main():
     public = [i for i in local if i.get("upstream")]
     outputs["POPULAR.md"] = github_stats.report(github_stats.attach(tools + public))
     outputs["SOURCES.md"] = provenance(local,tools)
+    outputs["COMMUNITY.md"] = community_guide(local,tools,cats)
     audit = "experiments/skill-audit/"
     if not base_only and (ROOT/audit/"summary.json").exists():
         reviews = json.loads(read(audit+"summary.json"))
@@ -177,6 +206,7 @@ def main():
         starter, pages = build_library(tools, cats, True)
         pages["POPULAR.md"] = github_stats.report(github_stats.attach(tools + [i for i in starter if i.get("upstream")]))
         pages["SOURCES.md"] = provenance(starter,tools)
+        pages["COMMUNITY.md"] = community_guide(starter,tools,cats)
         data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")
         pages["index.html"] = portable_template.replace("__ITEMS__", data)
         files = COMMON_FILES + ["PROMPTS.md", "data/resources.tsv", "data/skills.tsv", "data/local-cases.tsv",

@@ -55,3 +55,13 @@
 验收要点　故事里的具体数字能复算。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md) · MIT
+
+### [讲义转课后作业](../../patterns/homework-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/homework-cn/PROMPT.md 中的完整提示词，用于下面的材料。讲义要点是“平均数易受极端值影响”。用 3、4、5、6、102 出一道小任务，要求学生解释为什么选中位数。`
+
+验收要点　提交格式与评分点明确，平均数为 24，中位数为 5。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L175-L190) · MIT

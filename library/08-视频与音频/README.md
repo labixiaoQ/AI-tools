@@ -105,3 +105,13 @@
 验收要点　保留两段原时间，报告100毫秒重叠，术语一致。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L185-L187)
+
+### [产品标志一镜到底](../../patterns/logo-motion-brief/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/logo-motion-brief/PROMPT.md 中的完整提示词，用于下面的材料。给自制的茶叶形标志写 15 秒静音镜头提示，叶片从纸面轻轻抬起，最后回到原始轮廓，背景米白。`
+
+验收要点　输出可交给视频生成器的提示词，保留轮廓、时长和镜头连续性。
+
+来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Video/Seedance%202.0%20%E4%BA%A7%E5%93%81%20Logo%20%E5%AE%A3%E4%BC%A0%E5%8A%A8%E7%94%BB.md?plain=1#L21-L75) · MIT

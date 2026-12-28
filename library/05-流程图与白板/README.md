@@ -2,6 +2,16 @@
 
 ## 流程图与白板
 
+### [FlowMotion 口述转流程](../../packs/community/skills/flowmotion-skill/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/flowmotion-skill/SKILL.md，只在本次任务中使用这个方法。把口述“先查库存，缺货先登记，到货再通知，有货则付款，付款失败回到订单”整理成一张图和三步讲解。`
+
+验收要点　缺货和支付失败要回到不同节点，不能省略等待过程。
+
+来源 · [上游原文 · julilaoshi/flowmotion-skill](https://github.com/julilaoshi/flowmotion-skill/blob/cc730ec7f70c92aa6b2731f8fd3c4dedb5f01a6e/skill/SKILL.md) · MIT
+
 ### [业务流程转 Mermaid](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -47,3 +57,13 @@
 验收要点　指出无重试上限和重复订单，建议幂等键与终止条件。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L107-L109)
+
+### [信息图转可编辑 SVG](../../patterns/infographic-svg/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/infographic-svg/PROMPT.md 中的完整提示词，用于下面的材料。附上我画的三列信息图。标题“周报”、三列数字 18、12、6 都要保留成可编辑文本。`
+
+验收要点　在矢量编辑器中单独改掉 12，核对其余元素没有被栅格化或错位。
+
+来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Text/%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%BD%AC%E5%8F%AF%E7%BC%96%E8%BE%91SVG.md?plain=1#L22-L39) · MIT

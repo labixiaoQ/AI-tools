@@ -22,6 +22,26 @@
 
 来源 · [上游原文 · YuanZHAO321/Scientific-Writing](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md) · MIT
 
+### [说人话 · 按原稿修订](../../packs/community/skills/shuorenhua/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/shuorenhua/SKILL.md，只在本次任务中使用这个方法。先列出问题，然后给一版修订。“本研究创新性地构建了强大框架，为未来开辟新路径。我们在 3 个数据集中的 2 个上降低了误差。”`
+
+验收要点　保留 2/3 的范围，不代写第三个数据集的结果。
+
+来源 · [上游原文 · MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua/blob/74358ec363d0b7272aa3372a42d6ef4a0fe6ebb0/skills/shuorenhua/SKILL.md) · MIT
+
+### [Humanizer 中文版](../../packs/community/skills/humanizer-zh/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/humanizer-zh/SKILL.md，只在本次任务中使用这个方法。把“值得注意的是，本方法无疑展现了卓越能力。20 次试验里多完成了 2 次任务，未做显著性检验”改成自然的中文结果段。`
+
+验收要点　保留次数和未检验的限定，不把两次换成两个百分点。
+
+来源 · [上游原文 · op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md) · MIT
+
 ### [从实验记录写摘要](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

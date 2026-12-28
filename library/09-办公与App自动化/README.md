@@ -93,3 +93,23 @@
 验收要点　识别重名冲突，提出可逆的区分方案，不实际操作。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L219-L221)
+
+### [把临时做法写成 SOP](../../patterns/sop-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/sop-cn/PROMPT.md 中的完整提示词，用于下面的材料。每周五从两份表合并报名记录，邮箱去重，缺邮箱单列，超过 40 人进入候补。请写新人能照着做的步骤。`
+
+验收要点　说明同邮箱保留哪条、并列时如何处理、名单交给谁复核，未知规则留待确认。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L240-L249) · MIT
+
+### [会议记录里的待办与疑问](../../patterns/action-list-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/action-list-cn/PROMPT.md 中的完整提示词，用于下面的材料。“林周五出初稿。预算可能由张看，但还没问。上线日期等评审。”整理为可发给参会者确认的清单。`
+
+验收要点　林的任务有截止日。张的责任和上线日期保持未确认，不自动发送。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L89-L100) · MIT

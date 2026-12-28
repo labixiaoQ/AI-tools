@@ -65,3 +65,13 @@
 验收要点　保留重要动态，避免把推广话术当成事实。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md) · MIT
+
+### [长文改小红书草稿](../../patterns/rednote-cn/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/rednote-cn/PROMPT.md 中的完整提示词，用于下面的材料。原文说图书馆延时开放只试行两周，周一闭馆，需携带校园卡。写成面向新生的短帖，避免营销口吻。`
+
+验收要点　三项限制都在，别把试行说成长期开放。
+
+来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L49-L61) · MIT
