@@ -4,12 +4,13 @@
 
 **GitHub 版覆盖 20 个领域，包含 17 个 Codex Skill、70 条提示词和 161 个外部资源条目。** 部分外部条目也有本地副本。
 
-[下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
+[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
 ## 第一次使用
 
 - **在 GitHub 上直接看**　打开 [10 个案例](WORKFLOWS.md)，挑一个和手头工作最接近的，把示例数据换成自己的。
-- **想搜索和复制**　下载 ZIP，完整解压后双击 `index.html`。可以离线搜索「润色」「分镜」「SQL」或「教案」。GitHub 文件预览不运行网页。
+- **在线使用**　打开 [AI Tools 网页](https://labixiaoq.github.io/AI-tools/)，按任务或关键词筛选，点「用法与案例」。提示词可以直接复制到聊天框。带 `$` 的 Codex 调用需要相应 Skill。
+- **离线使用**　下载 ZIP，完整解压后双击 `index.html`。可以离线搜索「润色」「分镜」「SQL」或「教案」。GitHub 文件预览不运行网页。
 - **在 Codex 里用**　打开解压后的根目录，保留隐藏的 `.agents` 文件夹。也可以先运行 `git clone https://github.com/labixiaoQ/AI-tools.git`，再打开 `AI-tools`。
 
 试着在 Codex 里输入其中一条。

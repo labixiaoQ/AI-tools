@@ -11,6 +11,7 @@ button,input{color:inherit;font:inherit}button,a{touch-action:manipulation}butto
 :focus-visible{outline:3px solid #d78135;outline-offset:3px}.wrap{max-width:1460px;margin:auto;padding:0 5%}
 header{background:#103f36;color:#fff;padding:28px 0 35px}header .top,.hero,footer,.foot,.meta,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .top{color:#deeee5;font-size:13px;letter-spacing:1px}.brand{display:flex;align-items:center;gap:10px;font-weight:650}svg{display:block;flex-shrink:0}
+.links{display:flex;align-items:center;gap:12px}.links a{color:inherit}.top{flex-wrap:wrap}
 #help{color:#ecf7e5;border:1px solid #7ba197;border-radius:30px;padding:5px 16px}#help:hover{background:#275448}
 .hero{margin-top:24px;gap:32px}h1{font-size:clamp(32px,3.4vw,49px);line-height:1.24;letter-spacing:-1.5px;margin:0 0 9px}.hero p{margin:0;color:#c3dbcd;font-size:14px}
 .search{width:48%;display:flex;align-items:center;background:white;color:#334640;padding:0 16px;gap:12px;border-radius:12px;box-shadow:0 4px 10px #09272024}
@@ -48,6 +49,7 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 [data-type="上游 Prompt"] .tag{background:#fff0d9;color:#924e1b}
 .foot{flex-wrap:wrap}.foot button{font-size:13px}
 #body{font-size:15px}dialog h4{margin-bottom:6px;font-size:14px;color:#396156}
+#direct{background:var(--green);color:white;margin:6px 10px 4px 0;padding:10px 14px;border-radius:9px;font-weight:600}
 #try{color:var(--green);margin:6px 0 4px;background:#eaf3ed;padding:10px 14px;border-radius:9px;font-weight:600}
 #raw{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}summary{cursor:pointer;font-size:14px;color:var(--green);font-weight:600}
 #raw pre, #body pre{background:#f4f6f3;padding:14px;white-space:pre-wrap;font:14px/1.65 system-ui;overflow-wrap:anywhere;border-radius:8px;margin:6px 0}
@@ -59,7 +61,7 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 </head>
 <body>
 <header><div class="wrap">
-<div class="top"><div class="brand"><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#c4ef99" stroke-width="2.4" stroke-linejoin="round"><path d="M2 7 15 1 28 7 15 13Z" fill="#c4ef99"/><path d="M2 13 15 19 28 13M2 19 15 25 28 19"/></svg>工作 · 学习 · 生活</div><button id="help">使用说明</button></div>
+<div class="top"><div class="brand"><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#c4ef99" stroke-width="2.4" stroke-linejoin="round"><path d="M2 7 15 1 28 7 15 13Z" fill="#c4ef99"/><path d="M2 13 15 19 28 13M2 19 15 25 28 19"/></svg>工作 · 学习 · 生活</div><div class="links"><a href="https://github.com/labixiaoQ/AI-tools" rel="noopener noreferrer" target="_blank">GitHub ↗</a><button id="help">使用说明</button></div></div>
 <div class="hero"><div><h1>AI Tools · 工具手册</h1><p id="stats"></p></div>
 <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索工具、任务或提示词" placeholder="搜索课件、简历、SQL、PPT…"><kbd>/</kbd></label></div>
 </div></header>
@@ -95,6 +97,14 @@ function guide(i){
   const copySample=button('复制 Codex 案例',()=>clip(i.call,copySample));copySample.id='try';
   body.append(el('h4','使用方法'),el('div',i.method),el('h4','在本项目中试用'),el('pre',i.call),
               copySample,el('h4','验收要点'),el('div',i.expected),el('small',i.origin));
+  if(!i.source){
+    const direct=button('复制提示词原文',()=>clip(i.copy,direct));
+    direct.id='direct';copySample.before(direct);
+  } else {
+    const link=el('a','查看 Codex 使用说明 ↗');
+    link.href='https://github.com/labixiaoQ/AI-tools#readme';link.target='_blank';link.rel='noopener noreferrer';
+    body.append(document.createElement('br'),link);
+  }
   if(i.upstream){
     const a=el('a','查看上游原文 ↗');a.href=i.upstream;a.target='_blank';a.rel='noopener noreferrer';
     body.append(document.createElement('br'),a);
@@ -118,7 +128,7 @@ function guide(i){
   const copyRaw=button(i.source?'复制入口文件':'复制提示词原文',()=>clip(i.source||i.copy,copyRaw));
   raw.append(el('summary',code),el('pre',i.source||i.copy),copyRaw);body.append(raw);
   if(i.guide)body.append(el('small','本地说明文件　'+i.guide));
-  if(i.url)body.append(el('small','技能入口　'+i.url));
+  if(i.url)body.append(el('small',(i.source?'技能入口　':'提示词文件　')+i.url));
 }
 async function clip(value,target){
   try{
@@ -133,6 +143,7 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  '无需下载即可查找案例和复制提示词。把提示词原文粘贴到对话框，补上自己的材料。带 $ 的调用示例需要在 Codex 中打开项目或安装对应 Skill。',
   '「本轮新增」可与任务、类型和关键词一起筛选。案例中的预期结果供试用时核对。',
   '可以离线搜索，打开外部来源需要联网。按 / 聚焦搜索框，多个关键词用空格分开。手机上可横向滑动任务栏。',
   '提示词 · 查看全文或直接复制，替换【】中的内容。需要联网或读文件时请使用有对应能力的助手。',
