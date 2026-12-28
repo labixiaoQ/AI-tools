@@ -1151,5 +1151,56 @@
     "files": {
       "LICENSE": "36ecbde27904e144e2b9b9eda678e815c763c9e5f1458ae23e1fcb5f15a42c22"
     }
+  },
+  {
+    "name": "pre-mortem",
+    "title": "上线前的失败预演",
+    "cat": "产品与用户研究",
+    "kind": "optional",
+    "what": "对上线计划区分真实风险、夸大担忧和没人提出的问题。",
+    "sample": "两周后向 30 个班开放家长代请假。两所学校尚未确认监护关系验证，客服只能工作日值班。假设上线失败，拆解原因，给出阻断条件、负责人角色和验证时间。",
+    "expected": "监护关系验证要有明确的上线条件，不能靠发布后监控替代。猜测要标出证据缺口。",
+    "url": "https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md",
+    "path": "packs/community/skills/pre-mortem/SKILL.md",
+    "sha256": "5a1aa0dab8df449ee0d806101219c5868f874cdf40c998d76370d0d2a9289fbe",
+    "license": "MIT",
+    "credit": "aniganti/pm-superpowers",
+    "files": {
+      "LICENSE": "cffe62b5e89fb6d2ae99e00da0c4120e4306c02aeba0602cd1a767c9cfe9dcc9"
+    }
+  },
+  {
+    "name": "documenting-dbt-models",
+    "title": "dbt · 从 SQL 补字段说明",
+    "cat": "数据工程与 SQL",
+    "kind": "optional",
+    "what": "按已有模型规则补充 schema.yml 的业务含义。",
+    "sample": "模型按 user_id 聚合已支付订单，计算 SUM(amount_cents) AS paid_total，排除 cancelled。给 schema.yml 补模型粒度、字段单位与排除条件，未知币种标待确认。",
+    "expected": "每位用户一行，金额单位保留分。不能直接写成美元或把缺失用户补成零。",
+    "url": "https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md",
+    "path": "packs/community/skills/documenting-dbt-models/SKILL.md",
+    "sha256": "128a222b1c0329bb75eca720b8c3648172bac61bea4bfa3f3c3d9a80579f031c",
+    "license": "MIT",
+    "credit": "AltimateAI/data-engineering-skills",
+    "files": {
+      "LICENSE": "4803d53a80608d02046aa6fa46f84eae75d460e76bde9c010a9bcb8d62e33396"
+    }
+  },
+  {
+    "name": "godot-debugging",
+    "title": "Godot · 排查重复触发",
+    "cat": "游戏设计与开发",
+    "kind": "optional",
+    "what": "从报错、节点生命周期和信号连接定位异常。",
+    "sample": "Godot 4 中第一次拿金币加 1，重开关卡后每枚加 2。积分由常驻节点维护。给三个可区分的原因、每个原因一条观察方法，再给最小修复方向。",
+    "expected": "区分重复实例、重复发射与多个监听者。没有运行日志时不能直接断言原因。",
+    "url": "https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md",
+    "path": "packs/community/skills/godot-debugging/SKILL.md",
+    "sha256": "8622f3e02f9cc206d732564be8bb0b456a647b669f091c8bfe4f631f5fd326ba",
+    "license": "MIT",
+    "credit": "SufficientDaikon/godot-kit",
+    "files": {
+      "LICENSE": "0adbb07ed4dea66fc337e4b8fd8ffeb50c36a9a208525bbe1c6d39c22355e168"
+    }
   }
 ]

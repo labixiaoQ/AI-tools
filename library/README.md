@@ -1077,6 +1077,16 @@
 
 来源 · [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) · MIT
 
+### [上线前的失败预演](../packs/community/skills/pre-mortem/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/pre-mortem/SKILL.md，只在本次任务中使用这个方法。两周后向 30 个班开放家长代请假。两所学校尚未确认监护关系验证，客服只能工作日值班。假设上线失败，拆解原因，给出阻断条件、负责人角色和验证时间。`
+
+验收要点　监护关系验证要有明确的上线条件，不能靠发布后监控替代。猜测要标出证据缺口。
+
+来源 · [上游原文 · aniganti/pm-superpowers](https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md) · MIT
+
 ### [从原话写访谈追问](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -1409,6 +1419,16 @@
 
 ## 数据工程与 SQL
 
+### [dbt · 从 SQL 补字段说明](../packs/community/skills/documenting-dbt-models/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/documenting-dbt-models/SKILL.md，只在本次任务中使用这个方法。模型按 user_id 聚合已支付订单，计算 SUM(amount_cents) AS paid_total，排除 cancelled。给 schema.yml 补模型粒度、字段单位与排除条件，未知币种标待确认。`
+
+验收要点　每位用户一行，金额单位保留分。不能直接写成美元或把缺失用户补成零。
+
+来源 · [上游原文 · AltimateAI/data-engineering-skills](https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md) · MIT
+
 ### [检查表连接后的重复计数](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -1465,6 +1485,16 @@
 验收要点　整批拒绝仍是 9 个；部分接收为 10 个，地上应剩 2 个。存档后不重复发放。
 
 来源 · [上游原文 · Whaocaii/ai-game-skills](https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/inventory-system/SKILL.md) · MIT
+
+### [Godot · 排查重复触发](../packs/community/skills/godot-debugging/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/godot-debugging/SKILL.md，只在本次任务中使用这个方法。Godot 4 中第一次拿金币加 1，重开关卡后每枚加 2。积分由常驻节点维护。给三个可区分的原因、每个原因一条观察方法，再给最小修复方向。`
+
+验收要点　区分重复实例、重复发射与多个监听者。没有运行日志时不能直接断言原因。
+
+来源 · [上游原文 · SufficientDaikon/godot-kit](https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md) · MIT
 
 ### [让单键玩法经得起乱按](../PROMPTS.md)
 

@@ -70,7 +70,12 @@
 | [带老人和孩子的慢旅行](packs/community/skills/family-slow-travel-planner/SKILL.md) | [iriswong31/family-travel-skills · 213435cee6](https://github.com/iriswong31/family-travel-skills/blob/213435cee623b01b82c79288782511c55099074e/family-slow-travel-planner/SKILL.md) | [MIT](packs/community/skills/family-slow-travel-planner/LICENSE) |
 | [旅行规划输入模板](patterns/trip-plan-cn/PROMPT.md) | [dalingdao/awesome-ai-prompts-zh · 15cd620ed9](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55) | [MIT](patterns/trip-plan-cn/LICENSE) |
 | [购物决策清单](patterns/buy-or-skip/PROMPT.md) | [dalingdao/awesome-ai-prompts-zh · 15cd620ed9](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329) | [MIT](patterns/buy-or-skip/LICENSE) |
+| [上线前的失败预演](packs/community/skills/pre-mortem/SKILL.md) | [aniganti/pm-superpowers · a07be1b7ca](https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md) | [MIT](packs/community/skills/pre-mortem/LICENSE) |
+| [dbt · 从 SQL 补字段说明](packs/community/skills/documenting-dbt-models/SKILL.md) | [AltimateAI/data-engineering-skills · 9026f3cd03](https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md) | [MIT](packs/community/skills/documenting-dbt-models/LICENSE) |
+| [Godot · 排查重复触发](packs/community/skills/godot-debugging/SKILL.md) | [SufficientDaikon/godot-kit · 6c8a69b6e7](https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md) | [MIT](packs/community/skills/godot-debugging/LICENSE) |
 
 [来源登记表](data/curated.json) 记录原文路径及 SHA-256。求是的 11 份 SKILL.md 保留原文，配套 original-texts.md 为本库添加的出处导航，出版物摘录请在原项目查阅。
 
 本轮收录的多模板文件只提取对应的完整提示词区块，原文链接标出起止行。完整角色文档保留原文件。中文案例由本库另写。
+
+Reddit 和 X 帖子保留链接。社区 Prompt 的中文案例由本库根据原帖方法编写，没有收录帖子全文。

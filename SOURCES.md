@@ -2,7 +2,7 @@
 
 [在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)
 
-共 412 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
+共 455 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
 
 推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。
 
@@ -63,6 +63,8 @@
 | Oral Paper Skill | Skill | [Adkid-Zephyr/oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill/blob/a2c4bc41b3aa6946b2ccce1c844ce9936ef83308/skills/oral-paper-skill/SKILL.md) | — |
 | 审稿回复前的证据梳理 | Skill | [TobiasLee/Rebuttal-Skill](https://github.com/TobiasLee/Rebuttal-Skill/blob/7315391c54b73df96cda47da2a19a5235484c36b/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L403) · [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.zh-CN.md?plain=1#L43) |
 | Paper Proof 投稿前复核 | Skill | [zch6a/paper-proof](https://github.com/zch6a/paper-proof/blob/e9e89fc2db547fa7ed59d89348c845004f24faa7/plugin/skills/paper-proof/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L363) |
+| LaTeX 交叉引用排错 | Skill | [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill/blob/d7a7dec0d3d2e4fd642192b1168b23d9400ad72c/SKILL.md) · [Reddit · r/ClaudeAI · 用户推荐](https://www.reddit.com/r/ClaudeAI/comments/1n2j4e2) | — |
+| 删掉论文开头的空话 | 社区 Prompt | [X · @MushtaqBilalPhD · 提示词分享](https://x.com/MushtaqBilalPhD/status/1654776674100326409) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1654776633189085185.html) | — |
 
 <a id="src-2"></a>
 
@@ -96,6 +98,8 @@
 | AcademicForge | 配套 | [HughYau/AcademicForge](https://github.com/HughYau/AcademicForge) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L164) |
 | 知网检索 · CNKI Search | Skill | [cookjohn/cnki-skills](https://github.com/cookjohn/cnki-skills/blob/20d65f660456daf53ad0f7c74494ac3b829b925f/skills/cnki-search/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L63) |
 | Wenxian 文献标识转 BibTeX | Skill | [njzjz/wenxian](https://github.com/njzjz/wenxian/blob/fc365238b834803787b9aebe53df28147948173f/skill/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L97) |
+| Lit Fetch Ladder · 文献归档 | Skill | [ShoRoy/lit-fetch-ladder](https://github.com/ShoRoy/lit-fetch-ladder/blob/442c3edfde85d8b97c635b15cb43f95ebe074eda/skills/fetch/SKILL.md) · [Reddit · r/zotero · 作者自荐](https://www.reddit.com/r/zotero/comments/1yiif1h/litfetchladder_fetch_the_papers_for_a_literature/) | — |
+| 读摘要 · 从类比回到术语 | 社区 Prompt | [X · @MushtaqBilalPhD · 提示词分享](https://x.com/MushtaqBilalPhD/status/1654776635839901703) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1654776633189085185.html) | — |
 
 <a id="src-3"></a>
 
@@ -118,7 +122,7 @@
 | Fabric Patterns | Prompt库 | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | — |
 | Zotero Web API | 接口 | [zotero.org](https://www.zotero.org/support/dev/web_api/v3/start) | — |
 | SkillMedev · Research Synthesis | Skill | [SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md) | — |
-| Last30Days | Skill | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L277) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L609) |
+| Last30Days | Skill | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · [X · @mvanhorn · 作者自荐](https://x.com/mvanhorn/status/2015551849710190697) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2015551849710190697.html) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L277) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L609) |
 | DeerFlow | 代码 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L160) · [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L278) |
 | Deep Research · dzhng | 代码 | [dzhng/deep-research](https://github.com/dzhng/deep-research) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L285) |
 | GPT Researcher | 代码 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L283) |
@@ -128,6 +132,8 @@
 | 最近 30 天 · 中文社区 | Skill | [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn/blob/b25467906a772e61d699690b3ceaf1c15f3dd1a4/skills/last30days/SKILL.md) | — |
 | Benchmark 评测协议调研 | Skill | [HengtaoWu/benchmark-research-skill](https://github.com/HengtaoWu/benchmark-research-skill/blob/b620e27108a43f33c0a0554a55b9381a58344720/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L209) |
 | 花叔 · 研究报告编排 | Skill | [alchaincyf/huashu-report](https://github.com/alchaincyf/huashu-report/blob/0956bb6b84e79d7b4efa9c7dcad2b5ca520b4561/SKILL.md) | — |
+| 四轮调研 · 把争议留在报告里 | 社区 Prompt | [Reddit · r/ChatGPTPromptGenius · 实用经验](https://www.reddit.com/r/ChatGPTPromptGenius/comments/1urn0fe) | — |
+| 同行基准 · 先选可比对象 | 社区 Prompt | [X · @BoucherNicolas · 提示词分享](https://x.com/BoucherNicolas/status/1950615622829695003) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1950615606828654823.html) | — |
 
 <a id="src-4"></a>
 
@@ -156,6 +162,8 @@
 | OpenTikZ 论文矢量图 | Skill | [opentikz/opentikz](https://github.com/opentikz/opentikz/blob/359befbf8e8af7ce08e7e387b2c2a198e0ca735d/skills/using-opentikz/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L197) |
 | CCF-Figure 科研配图 | Skill | [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure/blob/37f46a77ba620b2c1e7b722f41b80809f8d958ff/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L189) |
 | Academic Figure · 方法图 | Skill | [TingxiYu/academic-figure-skill](https://github.com/TingxiYu/academic-figure-skill/blob/1df9940dd01ac939f072b12fe28d6353b79b90f9/SKILL.md) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.zh-CN.md?plain=1#L39) |
+| Matplotlib · 单栏小图 | Skill | [tvhahn/matplotlib-skill](https://github.com/tvhahn/matplotlib-skill/blob/5ac8032ee55c028ab2a5ae420b4ac594d1354781/skills/matplotlib/SKILL.md) · [Reddit · r/ClaudeCode · 作者自荐](https://www.reddit.com/r/ClaudeCode/comments/1seb0mw) | — |
+| Iris · 科研图色觉检查 | Skill | [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris/blob/06a7b6da31a7da40974871f6b6a1f0f5c1f01048/skills/colorblind-friendly/SKILL.md) · [X · @jlsteenwyk · 作者自荐](https://x.com/jlsteenwyk/status/2134415115940483478) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2134415109640622108.html) | — |
 
 <a id="src-5"></a>
 
@@ -186,6 +194,8 @@
 | Architecture Diagram Generator | Skill | [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | — |
 | Draw.io 可编辑流程图 | Skill | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill/blob/64032d259abf538cd31233abb202ee51c4b0519f/skills/drawio-skill/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L191) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L259) |
 | 从截图重建 draw.io | Skill | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/drawio-reconstruction/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L193) |
+| Archify · 交互时序图 | Skill | [tt-a1i/archify](https://github.com/tt-a1i/archify/blob/4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87/archify/SKILL.md) · [Reddit · r/claudeskills · 用户实测](https://www.reddit.com/r/claudeskills/comments/1xpvd30/gave_3_claude_code_diagram_skills_the_same/) | — |
+| Penciled · 铅笔风架构草图 | Skill | [himanshu13ps/penciled](https://github.com/himanshu13ps/penciled/blob/75fd67aa378cab3f6e88396df8d53b8dbbe0f755/skills/penciled/SKILL.md) · [Reddit · r/ClaudeAI · 作者自荐](https://www.reddit.com/r/ClaudeAI/comments/1x43mml/i_made_a_skill_that_lets_claude_code_draw/) | — |
 
 <a id="src-6"></a>
 
@@ -199,7 +209,7 @@
 | 讲稿压缩与备用页 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L125-L127) | — |
 | 瑞士网格演示 | 上游 Prompt | [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md) | — |
 | 杂志数据演示 | 上游 Prompt | [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md) | — |
-| Anthropic PPTX | Skill | [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L150) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L102) · [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L166) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L148) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L65) · [清单收录 · ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L101) |
+| Anthropic PPTX | Skill | [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · [Reddit · r/aicuriosity · 用户推荐](https://www.reddit.com/r/aicuriosity/comments/1p4ttow) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L150) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L102) · [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L166) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L148) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L65) · [清单收录 · ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L101) |
 | Frontend Slides | Skill | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | [作者推荐 · Miles · Codex 做 PPT 的选型经验](https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L127) |
 | Gamma | 应用 | [gamma.app](https://gamma.app/) | — |
 | Canva AI Presentations | 应用 | [canva.com](https://www.canva.com/create/ai-presentations/) | — |
@@ -220,6 +230,9 @@
 | 手绘技术演示页 | Skill | [helloianneo/ian-handdrawn-ppt](https://github.com/helloianneo/ian-handdrawn-ppt/blob/31d29adf430b8342cf8733161f7051e77bb14505/ian-handdrawn-ppt/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L113) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L227) |
 | 可编辑毕业答辩 PPTX | Skill | [zouchenzhen/thesis-defense-pptx-skill](https://github.com/zouchenzhen/thesis-defense-pptx-skill/blob/52cadd2b55e2f9a065fd6e4e3e4f7dbf342e7400/skills/thesis-defense-pptx/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L768) |
 | 大师 PPT · 浏览器排版 | Skill | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill/blob/d2b75389ca056a3a8fb5b997b79a098acce0c189/skills/dashi-ppt/SKILL.md) | [清单收录 · HelloGitHub 第 125 期](https://github.com/521xueweihan/HelloGitHub/blob/a2a1c5fd59703b3bd845a66c27c23a7807ce2f8f/content/HelloGitHub125.md?plain=1#L126) · [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L563) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L215) |
+| SenseNova · 逐页报告提纲 | Skill | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills/blob/cc23e0c32bcaccc548d8a8015afcedd5455fc3e8/skills/sn-ppt-story/SKILL.md) · [Reddit · r/BestGitHubRepos · 项目介绍](https://www.reddit.com/r/BestGitHubRepos/comments/1ximiu6/sensenovaskills_83_agent_skills_for_office_work/) | — |
+| Slidev · 幻灯片排版复查 | Skill | [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) · [Reddit · r/ClaudeAI · 用户推荐](https://www.reddit.com/r/ClaudeAI/comments/1tvszn6) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L150) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L102) · [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L166) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L148) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L65) · [清单收录 · ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L101) |
+| 演示蓝图 · 先决定听众要做什么 | 社区 Prompt | [X · @viipin8 · 提示词分享](https://x.com/viipin8/status/2026234353680805954) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2026234350648647980.html) | — |
 
 <a id="src-7"></a>
 
@@ -247,6 +260,8 @@
 | 归藏 · 材质插画 | Skill | [op7418/guizang-material-illustration](https://github.com/op7418/guizang-material-illustration/blob/cf26e194ce075cd205329abab29cc71fda3e78b2/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L66) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L300) |
 | 极简小志海报 | Skill | [LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster/blob/ddb0d66b24a94f9c4fdd1f02835a836a2db3774e/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L73) · [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L116) |
 | 城市天气卡片提示词 | Prompt库 | [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/2558bf0bb825be150c5d1aeab918cd90004882d3/README.md?plain=1#L1036-L1048) · [作者原帖](https://x.com/dotey/status/1995720976068137048) | [清单收录 · GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily/blob/5108d021a173c2e53684b39b5972e6c2b2750c71/README.md?plain=1#L964) |
+| 产品图 · 白底与使用场景 | 社区 Prompt | [Reddit · r/Aiarty · 实用经验](https://www.reddit.com/r/Aiarty/comments/1pnx8qu) | — |
+| 空间效果图 · 按层加描述 | 社区 Prompt | [X · @nickfloats · 实用经验](https://x.com/nickfloats/status/1628796356264435712) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1628796348446253057.html) | — |
 
 <a id="src-8"></a>
 
@@ -277,6 +292,8 @@
 | 归藏 · 软件更新视频 | Skill | [op7418/guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill/blob/18842e0f49a9eb2b8c00cc065ec37b314e235aaa/SKILL.md) | — |
 | 手绘日记分镜 | Skill | [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video/blob/198aefa9b298af3a20d3bd757c93433623d38ccd/skill-package/story-to-handdrawn-video/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L103) · [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L115) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L131) |
 | 纸片拼贴视频 | Skill | [cyberlesterr/paper-collage-video](https://github.com/cyberlesterr/paper-collage-video/blob/d6b9a422d6e1cc0ee9e4170fc9c0c5340c0d458e/plugins/paper-collage-video/skills/make-paper-collage-video/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L118) |
+| 自有视频拆镜与剪辑计划 | 社区 Prompt | [Reddit · r/PromptEngineering · 提示词分享](https://www.reddit.com/r/PromptEngineering/comments/1x52y0l/a_prompt_for_turning_a_reference_video_into_a/) | — |
+| Veo · 同首帧试两种运镜 | 社区 Prompt | [X · @GeminiApp · 官方示例](https://x.com/GeminiApp/status/1979244057219207635) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1979244051460427965.html) | — |
 
 <a id="src-9"></a>
 
@@ -311,6 +328,8 @@
 | n8n 工作流模板 | 配套 | [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | — |
 | PaddleOCR | 代码 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | — |
 | 花叔 Excel · 脏表核账 | Skill | [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel/blob/99356b40eeb74e59185aa3742a6d611df1c5f261/SKILL.md) | — |
+| Excel Audit · 查公式断点 | Skill | [fivetaku/claude-office-skills](https://github.com/fivetaku/claude-office-skills/blob/039902691e7d0a735ef4e67ee007d7832da9fcab/claude-in-excel/audit-xls/SKILL.md) · [Reddit · r/claude · 社区转介](https://www.reddit.com/r/claude/comments/1sfnmcp) | — |
+| Excel · 跨表查找重名键 | 社区 Prompt | [X · @BoucherNicolas · 提示词分享](https://x.com/BoucherNicolas/status/1950615610620035465) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1950615606828654823.html) | — |
 
 <a id="src-10"></a>
 
@@ -340,6 +359,8 @@
 | Mr. Ranedeer | Prompt库 | [JushBJJ/Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | — |
 | 费曼式学习追问 | Skill | [alchaincyf/feynman-skill](https://github.com/alchaincyf/feynman-skill/blob/7e88fc461db85a794b87cfa117ec94dc37683e37/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L375) |
 | 跨会话考试复习 | Skill | [ZeKaiNie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill/blob/5a9e16c03e220d5d1a1e8117509a75950f86dccb/full/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L770) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L148) |
+| 错题日志 · 记录当时怎么想的 | 社区 Prompt | [Reddit · r/CollegeWithAI · 实用经验](https://www.reddit.com/r/CollegeWithAI/comments/1yuj45k/i_made_ai_keep_a_mistake_log_for_me_for_14_days/) | — |
+| 主动回忆卡与复习日程 | 社区 Prompt | [X · @aivanlogic · 提示词分享](https://x.com/aivanlogic/status/1966464887603024058) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1966464516902044034.html) | — |
 
 <a id="src-11"></a>
 
@@ -388,6 +409,8 @@
 | 从代码仓库整理 Skill | Skill | [YangYuHou/github-skill-forge](https://github.com/YangYuHou/github-skill-forge/blob/a4d9926c230c13a77fc4582e89bf18f1090cdca6/github-skill-forge/SKILL.md) | [作者推荐 · 沉默王二 · 6 个实用 Skills](https://www.cnblogs.com/qing-gee/p/20166109) |
 | 把手册变成按需指南 | Skill | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill/blob/ef3421a7a25f858c45e86119afc33eaba158de8e/SKILL.md) | [作者推荐 · WaytoAGI · Codex 技能推荐](https://www.waytoagi.com/kb/ai-coding/codex-best-15-skills) · [清单收录 · HelloGitHub 第 125 期](https://github.com/521xueweihan/HelloGitHub/blob/a2a1c5fd59703b3bd845a66c27c23a7807ce2f8f/content/HelloGitHub125.md?plain=1#L150) · [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L651) |
 | Rust 编程陪练 | Skill | [Akvicor/code-tutor-skills](https://github.com/Akvicor/code-tutor-skills/blob/66bc8566dd52e099a3431a2568a2d6cb768ced5e/rust-tutor/SKILL.md) · [作者原帖](https://www.cnblogs.com/akvicor/p/20136420) | — |
+| Claude 到 Codex · 技能迁移清单 | Skill | [zuharz/ccode-to-codex](https://github.com/zuharz/ccode-to-codex/blob/51b96c318377cb9b51e767cfb6b593637b46c654/.codex/skills/migrate-to-codex/SKILL.md) · [Reddit · r/codex · 用户推荐](https://www.reddit.com/r/codex/comments/1ryros6) | — |
+| 把陌生代码讲成 HTML 导览 | 社区 Prompt | [X · @bcherny · 团队经验](https://x.com/bcherny/status/2017742759218794768) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2017742741636321619) | — |
 
 <a id="src-12"></a>
 
@@ -398,7 +421,8 @@
 | 功能反馈归并 | 本地 Skill | [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md) | [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L445) |
 | 迭代取舍 | 本地 Skill | [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L445) |
 | 关键假设排序 | 本地 Skill | [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) | [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L445) |
-| 追问方案里的未决条件 | 本地 Skill | [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) | — |
+| 追问方案里的未决条件 | 本地 Skill | [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) · [Reddit · r/codex · 用户实测](https://www.reddit.com/r/codex/comments/1t03w4n) | — |
+| 上线前的失败预演 | 按需 Skill | [上游原文 · aniganti/pm-superpowers](https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md) · [Reddit · r/UXDesign · 用户实测](https://www.reddit.com/r/UXDesign/comments/1sfrf0e) | — |
 | 从原话写访谈追问 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L283-L285) | — |
 | 用户反馈归纳 | 上游 Prompt | [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/product/product-feedback-synthesizer.md) | [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L118) |
 | Write Spec | Skill | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/write-spec/SKILL.md) | — |
@@ -411,6 +435,7 @@
 | Matt Pocock Skills | Skill | [mattpocock/skills](https://github.com/mattpocock/skills) | — |
 | 用户访谈教学 | Skill | [lifafa0616/yinxi-user-research-skills](https://github.com/lifafa0616/yinxi-user-research-skills/blob/67ef831608190703c814188e602548009c893d8e/Skill/yinxi-user-research/yinxi-user-research-interview/SKILL.md) | — |
 | 假设地图 | Skill | [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills/blob/222e27f4101d38146583874a92720593679dd809/plugins/pm-discover/skills/assumption-mapping/SKILL.md) | [作者推荐 · 狂师 · 测试场景选用产品经理技能](https://www.cnblogs.com/jinjiangongzuoshi/p/19833779) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L317) |
+| Clarity · 从回放定位卡点 | Skill | [BayramAnnakov/clarity-session-review](https://github.com/BayramAnnakov/clarity-session-review/blob/0e38712f0e316a45d3153269208ee0d67e50bf89/SKILL.md) · [Reddit · r/AIProductManagers · 作者自荐](https://www.reddit.com/r/AIProductManagers/comments/1vhe6ny) | — |
 
 <a id="src-13"></a>
 
@@ -432,6 +457,8 @@
 | Email Newsletter Pro | Skill | [SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md) | — |
 | 归藏 · 多平台图文卡片 | Skill | [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L62) |
 | 长文章拆成社媒短帖 | Skill | [JeffLi1993/content-repurposing-skills](https://github.com/JeffLi1993/content-repurposing-skills/blob/64bd0ad95c658412a2a06df133e01f48eef5c210/long-blog-to-viral-social-posts/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L85) |
+| 写文章前先找证据缺口 | 社区 Prompt | [Reddit · r/ThinkingDeeplyAI · 提示词分享](https://www.reddit.com/r/ThinkingDeeplyAI/comments/1tdksz9) | — |
+| 从产品事实提炼卖点 | 社区 Prompt | [X · @hey_madni · 提示词分享](https://x.com/hey_madni/status/1682283153371668481) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1682283144248999936.html) | — |
 
 <a id="src-14"></a>
 
@@ -448,6 +475,8 @@
 | KB Article | Skill | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/kb-article/SKILL.md) | — |
 | Call Prep | Skill | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep/SKILL.md) | — |
 | Cordys CRM 销售跟进 | Skill | [1Panel-dev/CordysCRM-skills](https://github.com/1Panel-dev/CordysCRM-skills/blob/ac6926a998075bea4dc18ac30f070646061c67d1/skills/cordys-crm/SKILL.md) | — |
+| 销售初访 · 从真实流程追问 | 社区 Prompt | [Reddit · r/ChatGPT · 实用经验](https://www.reddit.com/r/ChatGPT/comments/1r2on7k) | — |
+| 一星评价 · 公开回应与私下排查 | 社区 Prompt | [X · @aaditsh · 提示词分享](https://x.com/aaditsh/status/1675534436644057089) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1675534231823597568.html) | — |
 
 <a id="src-15"></a>
 
@@ -466,6 +495,8 @@
 | AI Job Search | 代码 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | [作者推荐 · 沐言 Agent · 四款开源项目](https://www.cnblogs.com/xiaoguochang/articles/23005897) |
 | 真实面试复盘 | Skill | [chengzicv/chengzicv-career-skills](https://github.com/chengzicv/chengzicv-career-skills/blob/05a24744048ff1884c6121f6e541fc0263bb181a/chengzicv-interview-review/SKILL.md) | — |
 | 面试工具箱 · 逐轮演练 | Skill | [chen3tu/interview-master-skill](https://github.com/chen3tu/interview-master-skill/blob/9e4405a9743e7d3b2d2a4f73d5c4ccd40136ae05/skills/interview-practice/SKILL.md) | [清单收录 · shishirui/awesome-claude-skills-zh](https://github.com/shishirui/awesome-claude-skills-zh/blob/960c0a04c7bcb7edf6b28dfcbb91ab63fc409bce/README.md?plain=1#L215) |
+| 面试准备 · 找回真实经历 | 社区 Prompt | [Reddit · r/interviews · 实用经验](https://www.reddit.com/r/interviews/comments/1jlckhd) | — |
+| 求职 · 从经历反查岗位名 | 社区 Prompt | [X · @TechByKillian · 提示词分享](https://x.com/TechByKillian/status/2083422520980730179) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2083422518917140658.html) | — |
 
 <a id="src-16"></a>
 
@@ -485,6 +516,8 @@
 | Productivity Teach | Skill | [themusebook/skills](https://github.com/themusebook/skills/blob/ba1d289a171fecc0e9a5cab88f62cf14a5301acf/skills/productivity/teach/SKILL.md) | — |
 | 初中语文 · 预判误解 | Skill | [ichangting/taotao-skills](https://github.com/ichangting/taotao-skills/blob/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/anticipated-misconceptions/SKILL.md) | — |
 | 数学课堂即时检查 | Skill | [anthropics/k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills/blob/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L414) |
+| 低成本体验课 · 材料受限时备课 | 社区 Prompt | [Reddit · r/Teachers · 实用经验](https://www.reddit.com/r/Teachers/comments/15je2um) | — |
+| 同一概念设计三层解释 | 社区 Prompt | [X · @eyishazyer · 提示词分享](https://x.com/eyishazyer/status/1981314836178096328) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1981314824455016821.html) | — |
 
 <a id="src-17"></a>
 
@@ -505,6 +538,8 @@
 | 中文技术文档与界面文案 | Skill | [gzhanlei/tech-doc-style-chinese](https://github.com/gzhanlei/tech-doc-style-chinese/blob/31793ce681fe1d9c87377abae30fc056ad73ed16/SKILL.md) | — |
 | 长文翻译与术语表 | Skill | [deusyu/translate-book](https://github.com/deusyu/translate-book/blob/f3af32cc06c1bea17ec91bb3180345f2afaad576/SKILL.md) | [清单收录 · shishirui/awesome-claude-skills-zh](https://github.com/shishirui/awesome-claude-skills-zh/blob/960c0a04c7bcb7edf6b28dfcbb91ab63fc409bce/README.md?plain=1#L115) |
 | 简化技术英语 ASD-STE100 | Skill | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill/blob/d0840dcf1696a499e86b80a1f49af674b53f419c/SKILL.md) | [清单收录 · HelloGitHub 第 127 期](https://github.com/521xueweihan/HelloGitHub/blob/a2a1c5fd59703b3bd845a66c27c23a7807ce2f8f/content/HelloGitHub127.md?plain=1#L130) |
+| 技术翻译 · 暂存不确定术语 | 社区 Prompt | [Reddit · r/ChatGPT · 实用经验](https://www.reddit.com/r/ChatGPT/comments/1uos8ht) | — |
+| 论文中译英 · 直译、诊断与重写 | 社区 Prompt | [X · @dotey · 提示词分享](https://x.com/dotey/status/1737732791993794676) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1737732681280942570.html) | — |
 
 <a id="src-18"></a>
 
@@ -512,6 +547,7 @@
 
 | 条目 | 类型 | 原始来源 | 仓库推荐与收录 |
 |---|---|---|---|
+| dbt · 从 SQL 补字段说明 | 按需 Skill | [上游原文 · AltimateAI/data-engineering-skills](https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md) · [Reddit · r/dataengineering · 社区转介](https://www.reddit.com/r/dataengineering/comments/1skz7kh/claude_skills_for_dbt/) | — |
 | 检查表连接后的重复计数 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L319-L321) | — |
 | 数据方案评审 | 上游 Prompt | [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md) | — |
 | 从表结构写 SQL | 上游 Prompt | [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L61-L78) | — |
@@ -523,6 +559,7 @@
 | Graphify | Skill | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | — |
 | SQL 列级血缘追踪 | Skill | [SeverusZh/sql-lineage-skill](https://github.com/SeverusZh/sql-lineage-skill/blob/44a47cc628373ece20ede3949d14f9e6e4afe5b5/skill/SKILL.md) | — |
 | 阿里云数据分析任务编排 | Skill | [aliyun/data-agent-skill](https://github.com/aliyun/data-agent-skill/blob/7d0e92d86e6afeeda89c4c637c9e1b8941473a6a/data-agent-arcvis-skill/SKILL.md) | — |
+| dbt · 给边界情况补单测 | Skill | [dbt-labs/dbt-agent-skills](https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/adding-dbt-unit-test/SKILL.md) · [Reddit · r/dataengineering · 用户推荐](https://www.reddit.com/r/dataengineering/comments/1skz7kh/claude_skills_for_dbt/) | — |
 
 <a id="src-19"></a>
 
@@ -531,6 +568,7 @@
 | 条目 | 类型 | 原始来源 | 仓库推荐与收录 |
 |---|---|---|---|
 | 游戏背包与物品交易 | 按需 Skill | [上游原文 · Whaocaii/ai-game-skills](https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/inventory-system/SKILL.md) | — |
+| Godot · 排查重复触发 | 按需 Skill | [上游原文 · SufficientDaikon/godot-kit](https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md) · [Reddit · r/aigamedev · 社区转介](https://www.reddit.com/r/aigamedev/comments/1p2uwp9/how_to_make_ai_agents_work_reliably_with_godot/) | — |
 | 让单键玩法经得起乱按 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L325-L327) | — |
 | 关卡设计师 | 上游 Prompt | [上游原文 · jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh/blob/d95ccb836e58cca4b2577abcec3275393fe05ccd/game-development/level-designer.md) | [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L118) |
 | Designing Mini Games | Skill | [abagames/agentic-gamedev-skills](https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/plugins/godot-mini-game-builder/skills/designing-mini-games/SKILL.md) | — |
@@ -538,6 +576,7 @@
 | Claude Code Game Studios | Skill | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | — |
 | 游戏开发 Agent Skills 索引 | 指南 | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | — |
 | 迷宫挖掘小游戏提示词 | Prompt库 | [yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/e1186e099dfb3d3f9fbb29d33c478c838231b46b/prompts/05-ai-education/children-games/child-game-maze-digging.md) | — |
+| Game Studios · 数值平衡检查 | Skill | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/balance-check/SKILL.md) · [Reddit · r/aigamedev · 用户推荐](https://www.reddit.com/r/aigamedev/comments/1xj5z85/any_claude_code_skills_youd_recommend_for/) | — |
 
 <a id="src-20"></a>
 
@@ -553,6 +592,8 @@
 | Travel Planner | Skill | [auldsyababua/instructor-workflow](https://github.com/auldsyababua/instructor-workflow/blob/92702083b86145c72775c7d031acc26890192896/skills/travel-planner/SKILL.md) | — |
 | Tour Report | Skill | [pjt222/agent-almanac](https://github.com/pjt222/agent-almanac/blob/1e3697e34537ac0755a669ee0ec364f879b69163/skills/generate-tour-report/SKILL.md) | — |
 | 把行程放到地图上 | Skill | [hiyeshu/trip-map-builder](https://github.com/hiyeshu/trip-map-builder/blob/195fff619cb6bc68cf02b64f53456dd922babf46/SKILL.md) | — |
+| 行李清单 · 只带一个小包 | 社区 Prompt | [Reddit · r/ChatOn_AI · 实用经验](https://www.reddit.com/r/ChatOn_AI/comments/1rw9krg) | — |
+| 旅行备用路线 · 下雨或闭馆 | 社区 Prompt | [X · @codeby_abir · 提示词分享](https://x.com/codeby_abir/status/2105989625877852472) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2105989566800994347.html) | — |
 
 <a id="src-21"></a>
 
@@ -586,3 +627,5 @@
 | 批判性思维教练 | Skill | [AgrEconLab/critical-thinking-coach](https://github.com/AgrEconLab/critical-thinking-coach/blob/c72e49c4bf26703f7dbbda8d0262f63e98765f09/SKILL.md) | — |
 | 逆向推演与激励检查 | Skill | [alchaincyf/munger-skill](https://github.com/alchaincyf/munger-skill/blob/c2b7b9c590498aa7e22aba10a137319ed1e319db/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L352) |
 | 用极端情境检查计划 | Skill | [alchaincyf/taleb-skill](https://github.com/alchaincyf/taleb-skill/blob/6045c4d8ad1ea3a6e4b0872421c755c36782d1c8/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L421) |
+| 反方审查 · 找出推理断点 | 社区 Prompt | [Reddit · r/ChatGPTPromptGenius · 提示词分享](https://www.reddit.com/r/ChatGPTPromptGenius/comments/1mj2b9k) | — |
+| 决策利弊 · 找到改选的临界点 | 社区 Prompt | [X · @heykahn · 提示词分享](https://x.com/heykahn/status/1656269625821392897) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1656269623166382080.html) | — |

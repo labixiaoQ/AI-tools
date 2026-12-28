@@ -71,6 +71,45 @@ def assign_sources(local, tools):
             cite(item,'本库原创 · SKILL.md',PROJECT+item['url'])
 
 
+def social_links(item):
+    a = item['social']
+    label = f"{a['platform']} · {a['label']} · {a['tag']}"
+    links = [f"[{label}]({a['post']})"]
+    if a.get('thread'):
+        links.append(f"[Thread Reader 展开页]({a['thread']})")
+    return ' · '.join(links)
+
+
+def social_guide(items, cats):
+    selected = [i for i in items if i.get('social')]
+    lines = ['# Reddit 与 X 上的 Skill 和提示词', '',
+             '[在线浏览](https://labixiaoq.github.io/AI-tools/?via=world) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer)', '',
+             f"共 {len(selected)} 条案例，按 {len(cats)} 个领域整理。案例和验收要点由本库编写，社区 Prompt 可直接复制中文任务。按需 Skill 的文件和许可随库保存，外部 Skill 请先阅读原项目的依赖、许可与权限要求。", '',
+             '## 如何判断出处', '',
+             '从英文任务名和具体困难出发，在 Reddit 检索使用经验、求助帖中的回复和作者发布帖，在 Thread Reader 查阅 X 公开串文，按单条帖子的账号和 ID 回链。GitHub 技能另查原始文件。中文案例增加了示例数据和检查条件，属于本库的应用示例。', '',
+             '「用户推荐」和「用户实测」来自发帖人或评论者的陈述，部分只谈整套项目。作者自荐、官方示例、一般转介和提示词分享分别标注。没有核验发帖人与项目之间的利益关系，也没有进行模型效果对比。部分原帖需要登录，讨论串中的回复顺序可能变化。', '',
+             '## 按任务找案例', '']
+    for n, cat in enumerate(cats, 1):
+        count = sum(i['cat']==cat for i in selected)
+        lines.append(f'- [{cat} · {count} 项](#field-{n})')
+    for n, cat in enumerate(cats, 1):
+        lines.extend(['', f'<a id="field-{n}"></a>', '', f'## {cat}', ''])
+        for i in selected:
+            if i['cat'] != cat:
+                continue
+            a = i['social']
+            links = social_links(i)
+            if i['sourceUrl'] != a['post']:
+                links += f" · [原项目或技能文件]({i['sourceUrl']})"
+            if i.get('source'):
+                links += f" · [随库文件]({i['url']})"
+            lines.extend([f"### {i['title']}", '', links, '', a['method'], '',
+                          '```text',
+                          a.get('sample') or i.get('call') or i['tip'], '```', '',
+                          '**验收要点**　'+a['expected'], ''])
+    return '\n'.join(lines)
+
+
 def provenance(local, tools):
     categories=list(dict.fromkeys(t['cat'] for t in tools))
     lines=['# 逐项来源索引','',
@@ -88,6 +127,8 @@ def provenance(local, tools):
             source=f"[{i['sourceLabel']}]({i['sourceUrl']}){loc}"
             if i.get('authorUrl'):
                 source+=f" · [作者原帖]({i['authorUrl']})"
+            if i.get('social'):
+                source = (source+' · ' if i['sourceUrl']!=i['social']['post'] else '')+social_links(i)
             refs=' · '.join(f'[{kind} · {label}]({url})' for kind,label,url in i.get('refs',[])) or '—'
             lines.append(f"| {i['title']} | {i['kind']} | {source} | {refs} |")
     return '\n'.join(lines)+'\n'
@@ -318,6 +359,29 @@ def build_library(tools,cats,base_only=False):
         if 'authorUrl' in item:
             require(item['authorUrl'].startswith('https://'),item['title'])
     require(not cases,'未匹配的社区案例 '+str(list(cases)))
+    social = json.loads((ROOT/'data/social.json').read_text(encoding='utf-8'))
+    for item in local + tools:
+        a = social.pop(item['title'], None)
+        if a is None:
+            continue
+        title = item['title']
+        require(a['method'] and a['expected'] and a['tag'] and a['label'], title)
+        if a['platform'] == 'X':
+            require(re.fullmatch(r'https://x[.]com/[A-Za-z0-9_]+/status/[0-9]+', a['post'])
+                    and a['thread'].startswith('https://threadreaderapp.com/thread/'), title)
+        else:
+            require(a['platform'] == 'Reddit' and a['post'].startswith('https://www.reddit.com/r/')
+                    and '/comments/' in a['post'], title)
+        item['social'] = a
+        if item['kind'] == '社区 Prompt':
+            require(item['sourceUrl'] == a['post'], title)
+            item['sourceLabel'] = a['platform']+' · '+a['label']
+        if not item.get('copy'):
+            item.update(method=a['method'], expected=a['expected'], trial=True)
+            if a.get('sample'):
+                item['tip'] = a['sample']
+        require(item.get('call') or item.get('tip'), title)
+    require(not social, '未匹配的海外社区条目 '+str(list(social)))
     lines=['# 本地技能和提示词实用手册','',
            '[首页](../README.md) · [逐项来源](../SOURCES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
            '在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。','',

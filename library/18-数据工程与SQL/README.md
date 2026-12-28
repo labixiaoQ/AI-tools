@@ -2,6 +2,16 @@
 
 ## 数据工程与 SQL
 
+### [dbt · 从 SQL 补字段说明](../../packs/community/skills/documenting-dbt-models/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/documenting-dbt-models/SKILL.md，只在本次任务中使用这个方法。模型按 user_id 聚合已支付订单，计算 SUM(amount_cents) AS paid_total，排除 cancelled。给 schema.yml 补模型粒度、字段单位与排除条件，未知币种标待确认。`
+
+验收要点　每位用户一行，金额单位保留分。不能直接写成美元或把缺失用户补成零。
+
+来源 · [上游原文 · AltimateAI/data-engineering-skills](https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md) · MIT
+
 ### [检查表连接后的重复计数](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

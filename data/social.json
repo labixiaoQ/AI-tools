@@ -1,0 +1,391 @@
+{
+  "LaTeX 交叉引用排错": {
+    "platform": "Reddit",
+    "label": "r/ClaudeAI",
+    "post": "https://www.reddit.com/r/ClaudeAI/comments/1n2j4e2",
+    "tag": "用户推荐",
+    "method": "评论推荐了这个项目的编译流程。准备 TeX 环境，在稿件副本上先生成错误清单。",
+    "expected": "两处重名先确认各自指向，缺失的图不能凭空补上。没有编译日志时说明未验证。"
+  },
+  "删掉论文开头的空话": {
+    "platform": "X",
+    "label": "@MushtaqBilalPhD",
+    "post": "https://x.com/MushtaqBilalPhD/status/1654776674100326409",
+    "thread": "https://threadreaderapp.com/thread/1654776633189085185.html",
+    "tag": "提示词分享",
+    "method": "Mushtaq Bilal 建议只删空泛开头。把原稿和不得改动的句子一起交给模型。",
+    "expected": "应完整保留研究问题、42/60 和限定范围，不能把相关现象写成因果。"
+  },
+  "Lit Fetch Ladder · 文献归档": {
+    "platform": "Reddit",
+    "label": "r/zotero",
+    "post": "https://www.reddit.com/r/zotero/comments/1yiif1h/litfetchladder_fetch_the_papers_for_a_literature/",
+    "tag": "作者自荐",
+    "method": "作者展示了分批获取和核对论文的过程。用配套 CLI，先限定到公开可访问的版本，确认后再写入 Zotero。",
+    "expected": "三条线索指向同一篇论文。注明版本，题名匹配要有依据，访问失败的文件单独列出。"
+  },
+  "读摘要 · 从类比回到术语": {
+    "platform": "X",
+    "label": "@MushtaqBilalPhD",
+    "post": "https://x.com/MushtaqBilalPhD/status/1654776635839901703",
+    "thread": "https://threadreaderapp.com/thread/1654776633189085185.html",
+    "tag": "提示词分享",
+    "method": "原帖建议读全文前先让模型通俗解释摘要。第二轮逐项核对类比与原文。",
+    "expected": "答对的比例和对自身把握的估计分开讲，不能说所有新领域准确率都下降。"
+  },
+  "四轮调研 · 把争议留在报告里": {
+    "platform": "Reddit",
+    "label": "r/ChatGPTPromptGenius",
+    "post": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1urn0fe",
+    "tag": "实用经验",
+    "method": "原帖分四轮推进。每轮确认范围和证据后再继续，给没有检索能力的助手附上材料。",
+    "expected": "不同试点和指标不能相减。应追问结题口径、样本和同期变化。"
+  },
+  "同行基准 · 先选可比对象": {
+    "platform": "X",
+    "label": "@BoucherNicolas",
+    "post": "https://x.com/BoucherNicolas/status/1950615622829695003",
+    "thread": "https://threadreaderapp.com/thread/1950615606828654823.html",
+    "tag": "提示词分享",
+    "method": "原帖以企业规模和地区限定对标范围。先做可比性筛选，把缺数据的对象放在附表。",
+    "expected": "甲 80%，丙 85%。乙是合同额口径，不能排进同一列。"
+  },
+  "Matplotlib · 单栏小图": {
+    "platform": "Reddit",
+    "label": "r/ClaudeCode",
+    "post": "https://www.reddit.com/r/ClaudeCode/comments/1seb0mw",
+    "tag": "作者自荐",
+    "method": "作者分享了自己的图表规范。按仓库配置 Python 和字体，给出最终宽度、读者要比较的量及原始数据。",
+    "expected": "差值按 B 减 A 是 1、−1、3 次。缩到单栏仍读得出单位，不能把次数标成百分点。"
+  },
+  "Iris · 科研图色觉检查": {
+    "platform": "X",
+    "label": "@jlsteenwyk",
+    "post": "https://x.com/jlsteenwyk/status/2134415115940483478",
+    "thread": "https://threadreaderapp.com/thread/2134415109640622108.html",
+    "tag": "作者自荐",
+    "method": "作者演示了颜色之外的识别方式。准备原始脚本和导出图，加载 colorblind-friendly，说明最终尺寸和背景。",
+    "expected": "两次交叉都能追踪到对应曲线。图例与标记匹配，不得用口头判断代替实际模拟。"
+  },
+  "Archify · 交互时序图": {
+    "platform": "Reddit",
+    "label": "r/claudeskills",
+    "post": "https://www.reddit.com/r/claudeskills/comments/1xpvd30/gave_3_claude_code_diagram_skills_the_same/",
+    "tag": "用户实测",
+    "method": "发帖人给三种工具同一项任务，偏好用 Archify 做会议演示。按项目说明配置浏览器，写清分支和参与者。",
+    "expected": "命中路径不查库，超时不回填。检查分支标题、箭头方向和投影时的字号。"
+  },
+  "Penciled · 铅笔风架构草图": {
+    "platform": "Reddit",
+    "label": "r/ClaudeAI",
+    "post": "https://www.reddit.com/r/ClaudeAI/comments/1x43mml/i_made_a_skill_that_lets_claude_code_draw/",
+    "tag": "作者自荐",
+    "method": "作者展示了从 JSON 布局到预检查的流程。按仓库装好渲染工具，先审布局警告。",
+    "expected": "消费者并列，死信队列只有一个。检查左右两条失败路径有没有穿过节点。"
+  },
+  "SenseNova · 逐页报告提纲": {
+    "platform": "Reddit",
+    "label": "r/BestGitHubRepos",
+    "post": "https://www.reddit.com/r/BestGitHubRepos/comments/1ximiu6/sensenovaskills_83_agent_skills_for_office_work/",
+    "tag": "项目介绍",
+    "method": "帖子介绍了整套演示流程。先用 sn-ppt-entry 准备工作目录，再让 sn-ppt-story 根据材料生成 outline.md。",
+    "expected": "两处 70% 的分母不同，不能归为同一群人。提纲可单独修改。"
+  },
+  "Slidev · 幻灯片排版复查": {
+    "platform": "Reddit",
+    "label": "r/ClaudeAI",
+    "post": "https://www.reddit.com/r/ClaudeAI/comments/1tvszn6",
+    "tag": "用户推荐",
+    "method": "评论推荐 Slidev、frontend-design 和 Playwright 配合使用。准备 Slidev 项目，加载原技能，再用浏览器逐页验证。",
+    "expected": "路径可换行但不能丢字符，表头与行对应。只在确实打开过页面后才给出通过结论。"
+  },
+  "演示蓝图 · 先决定听众要做什么": {
+    "platform": "X",
+    "label": "@viipin8",
+    "post": "https://x.com/viipin8/status/2026234353680805954",
+    "thread": "https://threadreaderapp.com/thread/2026234350648647980.html",
+    "tag": "提示词分享",
+    "method": "原帖先定义目标、受众和逐页目的。填写时长、决策人、约束与备选方案。",
+    "expected": "用时合计 300 秒，交代借用成本和退出条件，不能把一次成功描述成稳定复现。"
+  },
+  "产品图 · 白底与使用场景": {
+    "platform": "Reddit",
+    "label": "r/Aiarty",
+    "post": "https://www.reddit.com/r/Aiarty/comments/1pnx8qu",
+    "tag": "实用经验",
+    "method": "原帖对比棚拍与自然光场景。先锁定产品的形状和材质，再按用途换布景。",
+    "expected": "两张杯沿、把手数和表面质感一致。场景图的阴影应与窗光方向一致。"
+  },
+  "空间效果图 · 按层加描述": {
+    "platform": "X",
+    "label": "@nickfloats",
+    "post": "https://x.com/nickfloats/status/1628796356264435712",
+    "thread": "https://threadreaderapp.com/thread/1628796348446253057.html",
+    "tag": "实用经验",
+    "method": "作者分享了室内图的分步提示方法。每轮固定视角、布局，若模型支持也固定种子。",
+    "expected": "后两轮不移动窗或家具，每轮只检查新增描述是否生效。"
+  },
+  "自有视频拆镜与剪辑计划": {
+    "platform": "Reddit",
+    "label": "r/PromptEngineering",
+    "post": "https://www.reddit.com/r/PromptEngineering/comments/1x52y0l/a_prompt_for_turning_a_reference_video_into_a/",
+    "tag": "提示词分享",
+    "method": "帖子给出了按镜头分析参考片的提示。附上有权使用的素材，区分看见的内容与推断。",
+    "expected": "可用时长相加为 9 秒，折痕位置连贯。没有原视频时别声称已识别焦距。"
+  },
+  "Veo · 同首帧试两种运镜": {
+    "platform": "X",
+    "label": "@GeminiApp",
+    "post": "https://x.com/GeminiApp/status/1979244057219207635",
+    "thread": "https://threadreaderapp.com/thread/1979244051460427965.html",
+    "tag": "官方示例",
+    "method": "Gemini 官方示例建议复用首帧再改相机动作。在支持首帧输入的工具里用同一张自有参考图。",
+    "expected": "推进时船的画面占比应增加，平行跟拍时大致稳定。都不能中途切镜或让船逆行。"
+  },
+  "Excel Audit · 查公式断点": {
+    "platform": "Reddit",
+    "label": "r/claude",
+    "post": "https://www.reddit.com/r/claude/comments/1sfnmcp",
+    "tag": "社区转介",
+    "method": "发帖人转介了 Office 技能移植项目。仅链接原文件，复用前核对许可。用脱敏副本并指定审计范围。",
+    "expected": "C5 漏了 C4。C4 可能是手工调整，确认理由前别覆盖。"
+  },
+  "Excel · 跨表查找重名键": {
+    "platform": "X",
+    "label": "@BoucherNicolas",
+    "post": "https://x.com/BoucherNicolas/status/1950615610620035465",
+    "thread": "https://threadreaderapp.com/thread/1950615606828654823.html",
+    "tag": "提示词分享",
+    "method": "原帖给出跨工作表查找的写法。补上重键和空值示例，让助手交付公式与测试结果。",
+    "expected": "三行依次为甲、需核对、未找到。查找范围向下填充时不移动。"
+  },
+  "错题日志 · 记录当时怎么想的": {
+    "platform": "Reddit",
+    "label": "r/CollegeWithAI",
+    "post": "https://www.reddit.com/r/CollegeWithAI/comments/1yuj45k/i_made_ai_keep_a_mistake_log_for_me_for_14_days/",
+    "tag": "实用经验",
+    "method": "发帖人分享了持续记录错因的做法。告诉助手你选的答案和理由，最后导出可带到下次会话的表格。",
+    "expected": "首轮先等回答。用 100 元验证应为 96 元，错因是两次计算的基数不同。"
+  },
+  "主动回忆卡与复习日程": {
+    "platform": "X",
+    "label": "@aivanlogic",
+    "post": "https://x.com/aivanlogic/status/1966464887603024058",
+    "thread": "https://threadreaderapp.com/thread/1966464516902044034.html",
+    "tag": "提示词分享",
+    "method": "原帖把卡片和间隔复习搭配。先提供材料，再要求正反面分列，避免题目泄露答案。",
+    "expected": "栈先出 C，队列先出 A。每张卡只考一个判断，日程注明答错后怎么回练。"
+  },
+  "Claude 到 Codex · 技能迁移清单": {
+    "platform": "Reddit",
+    "label": "r/codex",
+    "post": "https://www.reddit.com/r/codex/comments/1ryros6",
+    "tag": "用户推荐",
+    "method": "评论推荐了迁移项目。在临时项目副本中查看 migrate-to-codex 及配套模板，先只做审计。",
+    "expected": "保留相对路径，对钩子说明需要单独适配。文件能打开不代表钩子会执行。"
+  },
+  "把陌生代码讲成 HTML 导览": {
+    "platform": "X",
+    "label": "@bcherny",
+    "post": "https://x.com/bcherny/status/2017742759218794768",
+    "thread": "https://threadreaderapp.com/thread/2017742741636321619",
+    "tag": "团队经验",
+    "method": "Boris Cherny 分享了团队用 HTML 演示讲代码的经验。限定只读范围，每条调用关系附文件位置。",
+    "expected": "失败路径不能经过写入。只有描述时，标为示意，不能编造行号。"
+  },
+  "上线前的失败预演": {
+    "platform": "Reddit",
+    "label": "r/UXDesign",
+    "post": "https://www.reddit.com/r/UXDesign/comments/1sfrf0e",
+    "tag": "用户实测",
+    "method": "讨论者分享了试用的 PM 插件组合。这里选其中的 pre-mortem，先提供目标、受众和上线日期。",
+    "expected": "监护关系验证要有明确的上线条件，不能靠发布后监控替代。猜测要标出证据缺口。"
+  },
+  "Clarity · 从回放定位卡点": {
+    "platform": "Reddit",
+    "label": "r/AIProductManagers",
+    "post": "https://www.reddit.com/r/AIProductManagers/comments/1vhe6ny",
+    "tag": "作者自荐",
+    "method": "作者在讨论中介绍了回放审查方法。使用已授权、脱敏的记录，先定漏斗问题再看回放。",
+    "expected": "不能把 C 当成流失。区分按钮无响应、重复点击和缺少支付结果事件。"
+  },
+  "写文章前先找证据缺口": {
+    "platform": "Reddit",
+    "label": "r/ThinkingDeeplyAI",
+    "post": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1tdksz9",
+    "tag": "提示词分享",
+    "method": "帖子建议调研后再选角度。给出已有文章和反馈，保留出处编号。",
+    "expected": "区分重复需求和未核实事故，不能根据三条反馈声称普遍丢文件。"
+  },
+  "从产品事实提炼卖点": {
+    "platform": "X",
+    "label": "@hey_madni",
+    "post": "https://x.com/hey_madni/status/1682283153371668481",
+    "thread": "https://threadreaderapp.com/thread/1682283144248999936.html",
+    "tag": "提示词分享",
+    "method": "原帖建议先列出不同的产品卖点。提供已有功能和明确限制，让每条说法能落到演示动作。",
+    "expected": "每个卖点都能当场操作，不暗示实时协作或自动云备份。"
+  },
+  "销售初访 · 从真实流程追问": {
+    "platform": "Reddit",
+    "label": "r/ChatGPT",
+    "post": "https://www.reddit.com/r/ChatGPT/comments/1r2on7k",
+    "tag": "实用经验",
+    "method": "帖子建议提供客户角色和现有流程。问题按现状、困难、选择标准、时间推进。",
+    "expected": "第一问能还原最近一次调班，不能预设冲突来自软件或客户一定要采购。"
+  },
+  "一星评价 · 公开回应与私下排查": {
+    "platform": "X",
+    "label": "@aaditsh",
+    "post": "https://x.com/aaditsh/status/1675534436644057089",
+    "thread": "https://threadreaderapp.com/thread/1675534231823597568.html",
+    "tag": "提示词分享",
+    "method": "原帖给出回复差评的写法。区分公开评论区和私下渠道，不要让用户公开账号或订单信息。",
+    "expected": "公开回复不索取私人信息。私下优先问版本、文件规模和复现步骤。"
+  },
+  "面试准备 · 找回真实经历": {
+    "platform": "Reddit",
+    "label": "r/interviews",
+    "post": "https://www.reddit.com/r/interviews/comments/1jlckhd",
+    "tag": "实用经验",
+    "method": "发帖人分享了用连续问题回忆经历的过程。先贴脱敏岗位要求，回答后再整理。",
+    "expected": "没有证据的到场率保持未知，不能把团队工作全归给个人。"
+  },
+  "求职 · 从经历反查岗位名": {
+    "platform": "X",
+    "label": "@TechByKillian",
+    "post": "https://x.com/TechByKillian/status/2083422520980730179",
+    "thread": "https://threadreaderapp.com/thread/2083422518917140658.html",
+    "tag": "提示词分享",
+    "method": "原帖建议根据简历反推陌生职位。贴出有证据的经历，另列硬性要求，按本地招聘描述复核。",
+    "expected": "每项匹配到真实经历。不能把课程答疑改写成付费客户管理。"
+  },
+  "低成本体验课 · 材料受限时备课": {
+    "platform": "Reddit",
+    "label": "r/Teachers",
+    "post": "https://www.reddit.com/r/Teachers/comments/15je2um",
+    "tag": "实用经验",
+    "method": "教师分享了按主题、年级和材料设计体验课的提示。加入分组方式和结课检查。",
+    "expected": "共 8 组，时间不超 35 分钟。示例 8×12 和 5×15 的周长都为 40，面积分别为 96 与 75。"
+  },
+  "同一概念设计三层解释": {
+    "platform": "X",
+    "label": "@eyishazyer",
+    "post": "https://x.com/eyishazyer/status/1981314836178096328",
+    "thread": "https://threadreaderapp.com/thread/1981314824455016821.html",
+    "tag": "提示词分享",
+    "method": "原帖按理解水平逐层讲解。教师可先说明班级基础，为每层添加过关问题。",
+    "expected": "均值为 10，中位数为 3。每层都要学生作答，不能说中位数永远更好。"
+  },
+  "技术翻译 · 暂存不确定术语": {
+    "platform": "Reddit",
+    "label": "r/ChatGPT",
+    "post": "https://www.reddit.com/r/ChatGPT/comments/1uos8ht",
+    "tag": "实用经验",
+    "method": "帖子建议结合图示翻译，再集中核实不确定的词。给出上下文、图注和已有术语表。",
+    "expected": "保留先后次序。不能脱离电气图纸，把“屏”直接定为显示器。"
+  },
+  "论文中译英 · 直译、诊断与重写": {
+    "platform": "X",
+    "label": "@dotey",
+    "post": "https://x.com/dotey/status/1737732791993794676",
+    "thread": "https://threadreaderapp.com/thread/1737732681280942570.html",
+    "tag": "提示词分享",
+    "method": "原帖公开了科研翻译的分步提示。提供原段和必须保留的符号，要求逐步核对。",
+    "expected": "3.2 不带百分号。保留固定起点、换地图后差异缩小和未检验三个限定。"
+  },
+  "dbt · 从 SQL 补字段说明": {
+    "platform": "Reddit",
+    "label": "r/dataengineering",
+    "post": "https://www.reddit.com/r/dataengineering/comments/1skz7kh/claude_skills_for_dbt/",
+    "tag": "社区转介",
+    "method": "讨论列出了 AltimateAI 工具集。这里选文档技能，提供模型 SQL、同目录 YAML 和一条样例数据。",
+    "expected": "每位用户一行，金额单位保留分。不能直接写成美元或把缺失用户补成零。"
+  },
+  "dbt · 给边界情况补单测": {
+    "platform": "Reddit",
+    "label": "r/dataengineering",
+    "post": "https://www.reddit.com/r/dataengineering/comments/1skz7kh/claude_skills_for_dbt/",
+    "tag": "用户推荐",
+    "method": "评论推荐 dbt Labs 技能包。这里选 adding-dbt-unit-test，附模型与上游引用，先确认项目版本。",
+    "expected": "A 为 70，B 为 50。可发现订单被重复累加、无退款记录导致空值的情况。"
+  },
+  "Godot · 排查重复触发": {
+    "platform": "Reddit",
+    "label": "r/aigamedev",
+    "post": "https://www.reddit.com/r/aigamedev/comments/1p2uwp9/how_to_make_ai_agents_work_reliably_with_godot/",
+    "tag": "社区转介",
+    "method": "讨论给出了 Godot Kit 仓库链接。这里选其中的调试技能，先说明引擎版本和最短复现路径。",
+    "expected": "区分重复实例、重复发射与多个监听者。没有运行日志时不能直接断言原因。"
+  },
+  "Game Studios · 数值平衡检查": {
+    "platform": "Reddit",
+    "label": "r/aigamedev",
+    "post": "https://www.reddit.com/r/aigamedev/comments/1xj5z85/any_claude_code_skills_youd_recommend_for/",
+    "tag": "用户推荐",
+    "method": "用户推荐整套游戏开发技能。这里选 balance-check，在项目副本中准备规则表和比较条件。",
+    "expected": "无甲时剑 12、弓 16。有甲时剑 7、弓 6。说明排名为何反转。"
+  },
+  "行李清单 · 只带一个小包": {
+    "platform": "Reddit",
+    "label": "r/ChatOn_AI",
+    "post": "https://www.reddit.com/r/ChatOn_AI/comments/1rw9krg",
+    "tag": "实用经验",
+    "method": "原帖分享了按目的地和天数列行李的提示。加入容量、可清洗日期和住宿已提供的物品。",
+    "expected": "可用空间剩 14 L。清楚区分穿着与装包数量，估算体积要注明假设。"
+  },
+  "旅行备用路线 · 下雨或闭馆": {
+    "platform": "X",
+    "label": "@codeby_abir",
+    "post": "https://x.com/codeby_abir/status/2105989625877852472",
+    "thread": "https://threadreaderapp.com/thread/2105989566800994347.html",
+    "tag": "提示词分享",
+    "method": "原帖建议分晴天与受阻两套方案。提供地点间移动时间、预约和最迟抵达时间。",
+    "expected": "两条路线最迟 11:20 离开景点，最多停留 60 分钟。未给营业时间时标待核。"
+  },
+  "反方审查 · 找出推理断点": {
+    "platform": "Reddit",
+    "label": "r/ChatGPTPromptGenius",
+    "post": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1mj2b9k",
+    "tag": "提示词分享",
+    "method": "原帖让助手主动质疑推理。先写出结论和现有证据，再要求指出什么信息能改变判断。",
+    "expected": "要考虑首页曝光带来的流量。指标至少包含找到合适工具的时间或任务完成率。"
+  },
+  "决策利弊 · 找到改选的临界点": {
+    "platform": "X",
+    "label": "@heykahn",
+    "post": "https://x.com/heykahn/status/1656269625821392897",
+    "thread": "https://threadreaderapp.com/thread/1656269623166382080.html",
+    "tag": "提示词分享",
+    "method": "原帖建议先列利弊。这里增加可计算的时间成本，让使用者看清多久值得改选。",
+    "expected": "第 6 周持平，第 7 周开始节省。4 周多花 60 分钟，12 周省 180 分钟。"
+  },
+  "Last30Days": {
+    "platform": "X",
+    "label": "@mvanhorn",
+    "post": "https://x.com/mvanhorn/status/2015551849710190697",
+    "thread": "https://threadreaderapp.com/thread/2015551849710190697.html",
+    "tag": "作者自荐",
+    "method": "作者展示了跨平台找近期经验的方法。按原项目配置可访问的来源，写清时间、版本和要核实的现象。",
+    "expected": "同一截图的多次转载只计一条，不把帖子数量当作故障概率。",
+    "sample": "查过去 30 天用户在 Windows 上使用离线笔记同步时遇到的冲突。按本人复现、转述和产品宣传分栏，附原帖与日期。查不到的平台单独说明。"
+  },
+  "Anthropic PPTX": {
+    "platform": "Reddit",
+    "label": "r/aicuriosity",
+    "post": "https://www.reddit.com/r/aicuriosity/comments/1p4ttow",
+    "tag": "用户推荐",
+    "method": "用户推荐 PPTX 技能作为程序化制稿的起点。准备可编辑模板和数据，打开文件检查交付物。",
+    "expected": "原比例 75%，改数后应为 80%。确认图表可编辑，检查是否有旧比例遗留。",
+    "sample": "按模板做两页。第一页列报名 120 人、到场 90 人，第二页做可改数值的图表。附一条验收操作，把到场改成 96 人后复核比例。"
+  },
+  "追问方案里的未决条件": {
+    "platform": "Reddit",
+    "label": "r/codex",
+    "post": "https://www.reddit.com/r/codex/comments/1t03w4n",
+    "tag": "用户实测",
+    "method": "用户分享了 Matt Pocock 的 grill-me 使用体验。新版本把追问交给 grilling，本库保留已收录的入口。",
+    "expected": "首轮只问一件事。收到答案前，不要直接假设允许公开访问。",
+    "sample": "团队说“把项目发给外部同事看”，但没定是否允许下载、转发和撤销。先只问一个最能影响权限设计的问题，等我回答再继续。"
+  }
+}

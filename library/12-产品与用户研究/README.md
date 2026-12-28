@@ -42,6 +42,16 @@
 
 来源 · [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) · MIT
 
+### [上线前的失败预演](../../packs/community/skills/pre-mortem/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/pre-mortem/SKILL.md，只在本次任务中使用这个方法。两周后向 30 个班开放家长代请假。两所学校尚未确认监护关系验证，客服只能工作日值班。假设上线失败，拆解原因，给出阻断条件、负责人角色和验证时间。`
+
+验收要点　监护关系验证要有明确的上线条件，不能靠发布后监控替代。猜测要标出证据缺口。
+
+来源 · [上游原文 · aniganti/pm-superpowers](https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md) · MIT
+
 ### [从原话写访谈追问](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

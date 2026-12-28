@@ -77,6 +77,10 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 #legend a{display:inline-block;margin-right:8px}.signal{margin-top:8px}
 @media(max-width:550px){#stats{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 20px}#stats span{white-space:nowrap}}
 @media(min-width:551px){#stats span+span::before{content:"　·　"}}
+.discussion{font-size:13px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+#body .discussion{color:inherit;font-size:inherit}
+#body .discussion a{font-size:14px}
+[data-type="社区 Prompt"] .tag{background:#fff0d9;color:#924e1b}
 </style>
 </head>
 <body>
@@ -87,12 +91,12 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 </div></header>
 <main class="wrap"><aside><div class="label">按任务浏览</div><nav id="cats" aria-label="任务分类"></nav></aside>
 <section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div>
-<div id="signals" role="group" aria-label="按 GitHub 仓库筛选">
+<div id="signals" role="group" aria-label="按仓库与社区出处筛选">
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
-<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="cn">中文社区推荐与收录</option><option value="any">有推荐或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="world">Reddit 和 X 全部</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
-<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。推荐和收录均可展开查看出处。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
+<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择 Reddit 或 X 可查看讨论和中文案例。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
 <div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
 <footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
@@ -128,7 +132,41 @@ function sourceLink(i){
   a.title=i.sourceUrl;a.setAttribute('aria-label',i.title+' 的来源 · '+i.sourceLabel);
   return a;
 }
+function discussion(i,full=false){
+  const a=i.social, d=el('div','','refs discussion');
+  const link=(label,url)=>{
+    const l=el('a',label+' ↗');l.href=url;l.target='_blank';l.rel='noopener noreferrer';d.append(l);
+  };
+  if(full){
+    d.append(el('h4','讨论出处'));
+    if(i.source)d.append(el('div',a.method));
+    if(a.sample&&i.source){
+      const sample='$'+i.url.split('/').at(-2)+' '+a.sample;
+      const copy=button('复制社区案例',()=>clip(sample,copy));
+      d.append(el('pre',sample),copy,el('p','验收要点　'+a.expected));
+    }
+  }
+  if(i.sourceUrl!==a.post)link(a.platform+' · '+a.label+' · '+a.tag,a.post);
+  else d.append(el('span',a.tag+' · 中文案例由本库编写'));
+  if(a.thread)link('查看串文展开页',a.thread);
+  return d;
+}
+function accepts(i,via){
+  switch(via){
+    case '':return true;
+    case 'world':return !!i.social;
+    case 'reddit':return i.social?.platform==='Reddit';
+    case 'x':return i.social?.platform==='X';
+    case 'peer':return ['用户推荐','用户实测'].includes(i.social?.tag);
+    case 'self':return i.social?.tag==='作者自荐';
+    case 'roundcn':return i.community;
+    case 'cn':return i.community&&i.refs?.length;
+    case 'any':return i.refs?.length||!!i.social;
+    default:return i.refs?.some(r=>r[0]===sources[via]);
+  }
+}
 function addEvidence(body,i){
+  if(i.social)body.append(discussion(i,true));
   if(i.authorUrl){
     const a=el('a','作者原帖 ↗');a.href=i.authorUrl;a.target='_blank';a.rel='noopener noreferrer';
     body.append(document.createElement('br'),a);
@@ -146,10 +184,10 @@ function addEvidence(body,i){
 }
 function guide(i){
   if(!i.copy){
-    detail(i.title,'',i.tip,'复制试用任务');
+    detail(i.title,'',i.tip,i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务');
     const body=$('body');
     body.append(el('h4','使用方法'),el('div',i.method),el('h4','试用案例'),el('pre',i.tip),
-                el('h4','验收要点'),el('div',i.expected),sourceLink(i),el('small','案例由本库编写。此项需打开外部项目，未随库安装。'));
+                el('h4','验收要点'),el('div',i.expected),sourceLink(i),...(i.kind==='社区 Prompt'?[]:[el('small','案例由本库编写。此项需打开外部项目，未随库安装。')]));
     addEvidence(body,i);return;
   }
   const code=i.source?'查看入口 SKILL.md':'查看提示词原文';
@@ -207,7 +245,8 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
-  '「中文社区推荐与收录」只筛选本次补查中有可追溯中文荐文或清单的仓库。作者自己的介绍单列。每个新案例都有原文件和验收要点。',
+  '在来源筛选中选择 Reddit 或 X，点击讨论链接查看原帖。社区 Prompt 可以复制中文案例。中文案例均由本库编写，用户实测指帖子里的经历。',
+  '「中文社区推荐与收录」只筛选中文补查中有可追溯中文荐文或清单的仓库。作者自己的介绍单列。每个新案例都有原文件和验收要点。',
   '求是 Skill 在「思维方法与决策」中。按需 Skill 保存在 packs 文件夹，复制案例后在项目中读取对应文件，不会全局生效。',
   '每张卡片都有来源链接。本库原创标记指向原始技能文件或提示词所在行。第三方原文链接到对应版本，试用任务和讲解由本库编写。',
   'Star 按 GitHub 仓库统计，排序会把未关联仓库的条目放到最后。作者推荐来自署名文章，周刊投稿可能是作者自荐，清单收录只表示列入相关目录。出处可能只介绍同仓库的一部分工具。星标和收录不代表效果实测。',
@@ -233,8 +272,9 @@ function card(i){
   box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
   if(i.source)box.append(el('code',i.optional||i.call.split(' ')[0],'cmd'));
 
-  if(i.tip&&!i.community)box.append(el('p',i.tip,'tip'));
+  if(i.tip&&!i.community&&!i.social)box.append(el('p',i.tip,'tip'));
   box.append(sourceLink(i));
+  if(i.social)box.append(discussion(i));
   if(i.repo){
     const line=el('div','','signal'),star=el('a','★ '+i.stars.toLocaleString('en-US'));
     star.href='https://github.com/'+i.repo;star.target='_blank';star.rel='noopener noreferrer';
@@ -257,8 +297,8 @@ function card(i){
   }else{
     const label=el('span','查阅于 '+i.date);
     if(i.trial && i.tip){
-      const task=button('复制试用任务',()=>clip(i.tip));task.className='task';
-      if(i.community)foot.append(button('用法与案例',()=>guide(i)),task);else foot.append(task,label);
+      const task=button(i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务',()=>clip(i.tip));task.className='task';
+      if(i.community||i.social)foot.append(button('用法与案例',()=>guide(i)),task);else foot.append(task,label);
     }else{
       const a=el('a','打开原页 ↗');a.href=i.sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
       foot.append(label,a);
@@ -291,7 +331,7 @@ for(const id of ['stars','via']){
 let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
 $('rank').onclick=()=>{byStars=!byStars;render()};
 const methodTerms={'contradiction-analysis':' 矛盾论 主要矛盾','practice-cognition':' 实践论','investigation-first':' 反对本本主义'};
-const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(i.community&&i.refs?.length?' 中文社区推荐 收录':'')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
+const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+(i.community&&i.refs?.length?' 中文社区推荐 收录':'')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
 function render(){
   [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
   $('latest').setAttribute('aria-pressed',recentOnly);
@@ -311,7 +351,7 @@ function render(){
   }
   const terms=$('q').value.trim().split(/\s+/).map(normal);
   const matching=items.filter((i,n)=>(!recentOnly||i.recent)&&(type===types[0]||i.kind===type)
-    &&(!min||i.stars>=min)&&(!via||(via==='cn' ? i.community&&i.refs?.length : i.refs?.some(r=>via==='any'||r[0]===sources[via])))
+    &&(!min||i.stars>=min)&&accepts(i,via)
     &&terms.every(t=>index[n].includes(t)));
   const hits=matching.filter(i=>cat===cats[0]||cat===i.cat);
   [...$('cats').children].forEach((b,n)=>{
@@ -319,7 +359,7 @@ function render(){
   });
   $('heading').textContent=recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
   $('empty').hidden=hits.length>0;
-  if(min||via||byStars||recentOnly)$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
+  if((min||via||byStars||recentOnly)&&hits.some(i=>i.repo))$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
   if(byStars)hits.sort((a,b)=>(b.stars??-1)-(a.stars??-1));
   else if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
   $('grid').replaceChildren(...hits.map(card));

@@ -1,7 +1,7 @@
 """Build the offline page and Markdown catalogue from local sources. Python 3.9+."""
 import argparse
 import hashlib
-from library import build_library, provenance
+from library import build_library, provenance, social_guide
 import github_stats
 import csv
 import datetime
@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = "分类 类型 名称 来源 用途 上手建议 查阅日期".split()
-TYPES = ("Skill", "Prompt库", "应用", "接口", "代码", "配套", "指南")
+TYPES = ("Skill", "Prompt库", "社区 Prompt", "应用", "接口", "代码", "配套", "指南")
 
 
 def read(path):
@@ -61,7 +61,7 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
+COMMON_FILES = ["data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
                 ".agents/skills/paired-run-audit/scripts/audit.py"]
 
@@ -71,7 +71,7 @@ def community_guide(local,tools,cats):
     repos={i['repo'] for i in items}
     covered={i['repo'] for i in items if i['refs']}
     lines=['# 中文社区补查与用例','',
-           '[在线选择](https://labixiaoq.github.io/AI-tools/?recent=1) · [只看有中文推荐或清单收录的项目](https://labixiaoq.github.io/AI-tools/?via=cn) · [检索方法与局限](reports/discovery.md) · [第三方许可](THIRD_PARTY.md)','',
+           '[在线选择](https://labixiaoq.github.io/AI-tools/?via=roundcn) · [只看有中文推荐或清单收录的项目](https://labixiaoq.github.io/AI-tools/?via=cn) · [检索方法与局限](reports/discovery.md) · [第三方许可](THIRD_PARTY.md)','',
            f'共 {len(items)} 个案例，出自 {len(repos)} 个仓库。其中 {len(covered)} 个仓库有中文推荐文章或清单记录，其他来自原仓库及作者说明。推荐可能面向整个仓库。案例由本库编写，检查项供读者试用时核对，未做效果排名。','',
            '按需 Skill 可以从项目根目录直接读取。上游 Prompt 可以打开本库文本后复制。外部项目需要读原仓库的安装说明，尤其注意脚本、账号和数据权限。','']
     for n,cat in enumerate(cats,1):
@@ -120,6 +120,7 @@ def main():
     public = [i for i in local if i.get("upstream")]
     outputs["POPULAR.md"] = github_stats.report(github_stats.attach(tools + public))
     outputs["SOURCES.md"] = provenance(local,tools)
+    outputs["GLOBAL.md"] = social_guide(local+tools, cats)
     outputs["COMMUNITY.md"] = community_guide(local,tools,cats)
     audit = "experiments/skill-audit/"
     if not base_only and (ROOT/audit/"summary.json").exists():
@@ -206,6 +207,7 @@ def main():
         starter, pages = build_library(tools, cats, True)
         pages["POPULAR.md"] = github_stats.report(github_stats.attach(tools + [i for i in starter if i.get("upstream")]))
         pages["SOURCES.md"] = provenance(starter,tools)
+        pages["GLOBAL.md"] = social_guide(starter+tools, cats)
         pages["COMMUNITY.md"] = community_guide(starter,tools,cats)
         data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")
         pages["index.html"] = portable_template.replace("__ITEMS__", data)

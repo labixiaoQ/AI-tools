@@ -12,6 +12,16 @@
 
 来源 · [上游原文 · Whaocaii/ai-game-skills](https://github.com/Whaocaii/ai-game-skills/blob/c3d7a12947c0f97fe6654573ad7bf7ce48a09817/skills/inventory-system/SKILL.md) · MIT
 
+### [Godot · 排查重复触发](../../packs/community/skills/godot-debugging/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/community/skills/godot-debugging/SKILL.md，只在本次任务中使用这个方法。Godot 4 中第一次拿金币加 1，重开关卡后每枚加 2。积分由常驻节点维护。给三个可区分的原因、每个原因一条观察方法，再给最小修复方向。`
+
+验收要点　区分重复实例、重复发射与多个监听者。没有运行日志时不能直接断言原因。
+
+来源 · [上游原文 · SufficientDaikon/godot-kit](https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md) · MIT
+
 ### [让单键玩法经得起乱按](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

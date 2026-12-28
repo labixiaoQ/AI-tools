@@ -1,6 +1,6 @@
 # 中文社区补查与用例
 
-[在线选择](https://labixiaoq.github.io/AI-tools/?recent=1) · [只看有中文推荐或清单收录的项目](https://labixiaoq.github.io/AI-tools/?via=cn) · [检索方法与局限](reports/discovery.md) · [第三方许可](THIRD_PARTY.md)
+[在线选择](https://labixiaoq.github.io/AI-tools/?via=roundcn) · [只看有中文推荐或清单收录的项目](https://labixiaoq.github.io/AI-tools/?via=cn) · [检索方法与局限](reports/discovery.md) · [第三方许可](THIRD_PARTY.md)
 
 共 70 个案例，出自 57 个仓库。其中 38 个仓库有中文推荐文章或清单记录，其他来自原仓库及作者说明。推荐可能面向整个仓库。案例由本库编写，检查项供读者试用时核对，未做效果排名。
 
