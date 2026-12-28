@@ -14,6 +14,8 @@
 
 验收要点　指出六行放大，先分表聚合再连接。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L319-L321)
+
 ### [数据方案评审](../../patterns/review_design/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -22,4 +24,4 @@
 
 验收要点　指出重复入库和迟到记录的风险。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md) · MIT

@@ -16,6 +16,8 @@
 
 验收要点　纵轴45%与40%，显示分母。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L77-L81)
+
 ### [方法图与图注](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -30,6 +32,8 @@
 
 验收要点　标签不进入推理链。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L83-L87)
+
 ### [实验日志失败归因](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -41,3 +45,5 @@
 `请使用本项目 PROMPTS.md 中的「实验日志失败归因」模板。样本7先返回空字符串，解析器随后报错，最终记0分。只有这三条记录。`
 
 验收要点　可确认解析失败，空字符串成因未知，建议补原始响应和异常状态。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L89-L91)

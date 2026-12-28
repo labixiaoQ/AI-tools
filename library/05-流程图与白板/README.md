@@ -16,6 +16,8 @@
 
 验收要点　两个分支都有终点。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L95-L99)
+
 ### [从日志还原时序图](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -30,6 +32,8 @@
 
 验收要点　保留超时和一次重试。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L101-L105)
+
 ### [流程图走查与边界测试](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -41,3 +45,5 @@
 `请使用本项目 PROMPTS.md 中的「流程图走查与边界测试」模板。提交订单后超时就重新提交，成功才退出。找出两个风险。`
 
 验收要点　指出无重试上限和重复订单，建议幂等键与终止条件。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L107-L109)

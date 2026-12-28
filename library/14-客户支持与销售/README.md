@@ -14,6 +14,8 @@
 
 验收要点　区分更新进展和修复完成。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L295-L297)
+
 ### [销售通话回看](../../patterns/analyze_sales_call/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -22,4 +24,4 @@
 
 验收要点　标出未回答的问题和跟进缺口。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md) · MIT

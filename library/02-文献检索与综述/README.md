@@ -10,7 +10,7 @@
 
 验收要点　区分首发与版本年份，指出任务范围，无法访问的出处标待核。
 
-[上游原文 · Galaxy-Dawn/claude-scholar · MIT](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md)
+来源 · [上游原文 · Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) · MIT
 
 ### [扩大检索与排除噪声](../../PROMPTS.md)
 
@@ -26,6 +26,8 @@
 
 验收要点　列出时间窗和文本检索限定词。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L35-L39)
+
 ### [相关工作证据矩阵](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -39,6 +41,8 @@
 `请使用本项目 PROMPTS.md 中的「相关工作证据矩阵」模板。只有摘要A报告准确率，摘要B报告召回率。整理对照表。`
 
 验收要点　不在两种指标间直接排名。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L41-L45)
 
 ### [查引用是否真的支持论点](../../PROMPTS.md)
 
@@ -54,6 +58,8 @@
 
 验收要点　指出实际下降20%。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L47-L51)
+
 ### [综述筛选分歧仲裁](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -65,3 +71,5 @@
 `请使用本项目 PROMPTS.md 中的「综述筛选分歧仲裁」模板。要求有随机对照。摘要只说分为两组。甲判纳入，乙判排除。`
 
 验收要点　随机分配信息不足，进入全文复核，不按票数裁决。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L53-L55)

@@ -14,6 +14,8 @@
 
 验收要点　能赶上预约，雨天方案保留返程余量。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L331-L333)
+
 ### [出发前的行李取舍](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -25,3 +27,5 @@
 `请使用本项目 PROMPTS.md 中的「出发前的行李取舍」模板。两晚出差，酒店有洗衣机，会场提供电脑，只有一个背包。`
 
 验收要点　不重复带设备，指出转接头和文件兼容性需要核实。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L335-L337)

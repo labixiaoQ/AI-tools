@@ -16,6 +16,8 @@
 
 验收要点　用有偏分布引导，不直接公布答案。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L225-L229)
+
 ### [笔记变 Anki 卡片](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -29,6 +31,8 @@
 `请使用本项目 PROMPTS.md 中的「笔记变 Anki 卡片」模板。笔记第2页写“偶数能被2整除”。输出一张TSV卡片。`
 
 验收要点　三个字段，保留页码。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L231-L235)
 
 ### [旅行安排与雨天备选](../../PROMPTS.md)
 
@@ -44,6 +48,8 @@
 
 验收要点　保留交通时间和天气备选，未查信息标待核。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L237-L241)
+
 ### [冰箱库存变菜单](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -58,6 +64,8 @@
 
 验收要点　两餐总用量不超库存。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L243-L247)
+
 ### [错题复盘与延迟复习](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -69,6 +77,8 @@
 `请使用本项目 PROMPTS.md 中的「错题复盘与延迟复习」模板。我认为先涨20%再降20%会回到原价。请用100元的例子纠错。`
 
 验收要点　指出第二次基数是120元，最终96元，迁移题不直接揭晓答案。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L249-L251)
 
 ### [搬家与家务排程](../../PROMPTS.md)
 
@@ -82,6 +92,8 @@
 
 验收要点　机洗期间可整理书桌，晾晒必须在机洗后，保留剩余时间。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L253-L255)
+
 ### [个人知识关联](../../patterns/create_idea_compass/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -90,4 +102,4 @@
 
 验收要点　区分概念的前因、用途、近似概念和对照。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md) · MIT

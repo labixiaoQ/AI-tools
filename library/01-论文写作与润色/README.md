@@ -10,6 +10,8 @@
 
 验收要点　区分10个百分点和20%相对增幅。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/paper-claim-edit/SKILL.md)
+
 ### [英文论文写作与编辑](../../.agents/skills/scientific-writing/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -18,7 +20,7 @@
 
 验收要点　保留样本量与差值，不新增显著性判断。
 
-[上游原文 · YuanZHAO321/Scientific-Writing · MIT](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md)
+来源 · [上游原文 · YuanZHAO321/Scientific-Writing](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md) · MIT
 
 ### [从实验记录写摘要](../../PROMPTS.md)
 
@@ -34,6 +36,8 @@
 
 验收要点　降幅35%，不声称精度不变。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L7-L11)
+
 ### [英文润色与 LaTeX 保真](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -47,6 +51,8 @@
 `请使用本项目 PROMPTS.md 中的「英文润色与 LaTeX 保真」模板。润色“We gets 70% on set B only.”保留百分数及only。`
 
 验收要点　修正主谓一致，不扩大测试范围。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L13-L17)
 
 ### [审稿回复与补实验](../../PROMPTS.md)
 
@@ -62,6 +68,8 @@
 
 验收要点　如实说明缺少逐次记录，不声称已检验。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L19-L23)
+
 ### [论文版本差异与回复信](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -73,6 +81,8 @@
 `请使用本项目 PROMPTS.md 中的「论文版本差异与回复信」模板。原稿写“效果更好”，修订稿写“仅在测试集A上高2分”。审稿人要求补充跨域结果。帮我写回复。`
 
 验收要点　说明范围已收窄，但尚未补跨域实验。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L25-L27)
 
 ### [复现材料缺口清单](../../PROMPTS.md)
 
@@ -86,6 +96,8 @@
 
 验收要点　包含环境、预算、评分定义，不能伪造可运行命令。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L29-L31)
+
 ### [论文去冗余辩解（中文）](../../patterns/academic-concise-zh/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -94,7 +106,7 @@
 
 验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
 
-[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt)
+来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) · MIT
 
 ### [论文去冗余辩解（英文）](../../patterns/academic-concise-en/PROMPT.md)
 
@@ -104,4 +116,4 @@
 
 验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
 
-[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt)
+来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt) · MIT

@@ -10,7 +10,7 @@
 
 验收要点　活动时间合计 35 分钟，包含检查理解和补讲条件。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md) · MIT
 
 ### [从误解出题](../../.agents/skills/quiz-generator/SKILL.md)
 
@@ -20,7 +20,7 @@
 
 验收要点　每题一个正确选项，解释干扰项误区。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md) · MIT
 
 ### [期末复习安排](../../.agents/skills/study-system/SKILL.md)
 
@@ -30,7 +30,7 @@
 
 验收要点　每天不超时且有跨日回忆练习。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md) · MIT
 
 ### [判断学生究竟错在哪](../../PROMPTS.md)
 
@@ -44,6 +44,8 @@
 
 验收要点　能用等分图解释错误，新题区分通分与分母相加。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L307-L309)
+
 ### [用故事解释概念](../../patterns/create_story_explanation/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -52,4 +54,4 @@
 
 验收要点　故事里的具体数字能复算。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md) · MIT

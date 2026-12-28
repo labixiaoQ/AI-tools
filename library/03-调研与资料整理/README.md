@@ -10,6 +10,8 @@
 
 验收要点　现有信息不足以确认。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/source-comparison/SKILL.md)
+
 ### [跨材料综合](../../.agents/skills/research-synthesis/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -18,7 +20,7 @@
 
 验收要点　辨别转载与原始证据，不把人数和操作次数相加。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md) · MIT
 
 ### [带反例的行业调研](../../PROMPTS.md)
 
@@ -34,6 +36,8 @@
 
 验收要点　分别标出证据来源和移动端限制。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L59-L63)
+
 ### [产品选型与试用计划](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -48,6 +52,8 @@
 
 验收要点　A符合，B待验，不把同步等同离线。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L65-L69)
+
 ### [产品文档变更追踪](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -59,3 +65,5 @@
 `请使用本项目 PROMPTS.md 中的「产品文档变更追踪」模板。旧说明支持批量导出，新版仅提单文件导出，未声明弃用。`
 
 验收要点　批量能力待核，建议用两个测试文件复查。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L71-L73)

@@ -10,6 +10,8 @@
 
 验收要点　总12秒，球的颜色和方向保持一致。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/shot-continuity/SKILL.md)
+
 ### [直接文生视频 · 从草图到纸飞机](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -23,6 +25,8 @@
 `请使用本项目 PROMPTS.md 中的「直接文生视频 · 从草图到纸飞机」模板。把纸飞机改为蓝色，保持六秒横屏单镜头，给出视频模型提示词。`
 
 验收要点　运动顺序和时长不变。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L155-L159)
 
 ### [直接图生视频 · 产品近景](../../PROMPTS.md)
 
@@ -38,6 +42,8 @@
 
 验收要点　需要首帧，杯身文字不能漂移。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L161-L165)
+
 ### [短片逐镜提示词](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -51,6 +57,8 @@
 `请使用本项目 PROMPTS.md 中的「短片逐镜提示词」模板。把邮递员投递明信片写成12秒横屏短片，拆为三镜。`
 
 验收要点　动作连贯且总长12秒。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L167-L171)
 
 ### [图生视频单镜头](../../PROMPTS.md)
 
@@ -66,6 +74,8 @@
 
 验收要点　第二版只比第一版多运镜。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L173-L177)
+
 ### [录屏变教程](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -80,6 +90,8 @@
 
 验收要点　两段时间与动作一一对应。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L179-L183)
+
 ### [双语字幕术语与断句](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -91,3 +103,5 @@
 `请使用本项目 PROMPTS.md 中的「双语字幕术语与断句」模板。两段分别是0到2秒的“Open the dashboard”和1.9到3秒的“Filter by seed”。术语 seed 译为随机种子。`
 
 验收要点　保留两段原时间，报告100毫秒重叠，术语一致。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L185-L187)

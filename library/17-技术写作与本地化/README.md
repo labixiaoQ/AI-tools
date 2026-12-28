@@ -10,7 +10,7 @@
 
 验收要点　步骤可执行，解释何时需要重新构建。
 
-[上游原文 · github/awesome-copilot · MIT](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md)
+来源 · [上游原文 · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md) · MIT
 
 ### [README 多语言版](../../.agents/skills/readme-i18n/SKILL.md)
 
@@ -20,7 +20,7 @@
 
 验收要点　列明语言跳转、相对链接、命令和文件名的保留规则。
 
-[上游原文 · xixu-me/skills · MIT](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md)
+来源 · [上游原文 · xixu-me/skills](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md) · MIT
 
 ### [英文去套话](../../.agents/skills/humanizer/SKILL.md)
 
@@ -30,7 +30,7 @@
 
 验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
 
-[上游原文 · blader/humanizer · MIT](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md)
+来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) · MIT
 
 ### [翻译前先锁定占位符](../../PROMPTS.md)
 
@@ -44,6 +44,8 @@
 
 验收要点　保留 count 占位符，说明 Open 的语义分歧。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L313-L315)
+
 ### [操作文档精读](../../patterns/explain_docs/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -52,4 +54,4 @@
 
 验收要点　说清选项作用，不凭空添加命令。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md) · MIT

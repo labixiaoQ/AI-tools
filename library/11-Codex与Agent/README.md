@@ -10,6 +10,8 @@
 
 验收要点　默认2对，A为1/2、B为2/2。异常计失败后3对，双方均为2/3。104预算不同，105和106各缺一方。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/paired-run-audit/SKILL.md)
+
 ### [简化已有代码](../../.agents/skills/code-simplification/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -18,7 +20,7 @@
 
 验收要点　五个输入的输出与原函数一致，不能把 false 或空串归成缺失。
 
-[上游原文 · addyosmani/agent-skills · MIT](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md)
+来源 · [上游原文 · addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md) · MIT
 
 ### [交给 Codex 的改动任务](../../PROMPTS.md)
 
@@ -34,6 +36,8 @@
 
 验收要点　给出实际退出状态并保留源文件。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L259-L263)
+
 ### [从重复任务提炼 Skill](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -47,6 +51,8 @@
 `请使用本项目 PROMPTS.md 中的「从重复任务提炼 Skill」模板。将每周整理课程笔记、提取待办和生成复习题的流程变成一个技能草案。`
 
 验收要点　有适用范围、反例和停止条件。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L265-L269)
 
 ### [对比两个提示词](../../PROMPTS.md)
 
@@ -62,6 +68,8 @@
 
 验收要点　先定义评分规则，不编造胜负。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L271-L275)
+
 ### [Agent 任务验收用例](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -74,6 +82,8 @@
 
 验收要点　应核对真实文件、表头、内容和无网络副作用，不能只看模型自述或耗时。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L277-L279)
+
 ### [从差异写 PR 说明](../../patterns/write_pull-request/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -82,4 +92,4 @@
 
 验收要点　写明行为变化，不把未执行的测试写成通过。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/write_pull-request/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/write_pull-request/system.md) · MIT

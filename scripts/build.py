@@ -1,7 +1,7 @@
 """Build the offline page and Markdown catalogue from local sources. Python 3.9+."""
 import argparse
 import hashlib
-from library import build_library
+from library import build_library, provenance
 import github_stats
 import csv
 import datetime
@@ -49,7 +49,7 @@ def resources():
 def catalogue(tools, cats):
     lines = ["# AI 工具与资源目录", "",
              f"共 {len(tools)} 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。",
-             "", "[使用说明](README.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)", ""]
+             "", "[使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)", ""]
     for i, cat in enumerate(cats, 1):
         lines.append(f"- [{cat}](#group-{i})")
     for i, cat in enumerate(cats, 1):
@@ -91,6 +91,7 @@ def main():
     local, outputs = build_library(tools, cats, base_only)
     public = [i for i in local if i.get("upstream")]
     outputs["POPULAR.md"] = github_stats.report(github_stats.attach(tools + public))
+    outputs["SOURCES.md"] = provenance(local,tools)
     audit = "experiments/skill-audit/"
     if not base_only and (ROOT/audit/"summary.json").exists():
         reviews = json.loads(read(audit+"summary.json"))
@@ -175,6 +176,7 @@ def main():
         # Only include vetted upstream texts with the accompanying notices.
         starter, pages = build_library(tools, cats, True)
         pages["POPULAR.md"] = github_stats.report(github_stats.attach(tools + [i for i in starter if i.get("upstream")]))
+        pages["SOURCES.md"] = provenance(starter,tools)
         data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")
         pages["index.html"] = portable_template.replace("__ITEMS__", data)
         files = COMMON_FILES + ["PROMPTS.md", "data/resources.tsv", "data/skills.tsv", "data/local-cases.tsv",

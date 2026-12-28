@@ -70,6 +70,11 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 .refs a{display:block;margin:6px 0;line-height:1.5;text-decoration:underline;text-underline-offset:2px}
 .meta{flex-wrap:wrap}.foot button.task{font-size:12px}
 @media(max-width:550px){#signals{gap:6px}#signals select,#signals button{padding:6px;font-size:12px}.row h2{flex-wrap:wrap}}
+.origin{display:block;margin-top:12px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.origin b{font-weight:500;color:var(--muted);margin-right:6px}
+.origin:hover{text-decoration:none}.origin:hover span{text-decoration:underline}
+#body .origin{font-size:14px;margin-top:16px}
+#legend a{display:inline-block;margin-right:8px}.signal{margin-top:8px}
 </style>
 </head>
 <body>
@@ -85,7 +90,7 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 <select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="any">有推荐或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
-<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。推荐和收录均可展开查看出处。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a></p>
+<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。推荐和收录均可展开查看出处。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a></p>
 <div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
 <footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
@@ -110,13 +115,26 @@ function detail(title,body,copy,label='复制提示词'){
   if(!$('dialog').open)$('dialog').showModal();
   $('dialog').scrollTop=0;
 }
+function sourceLink(i){
+  const a=el('a','','origin');
+  a.append(el('b','来源'),el('span',i.sourceLabel+' ↗'));
+  a.href=i.sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
+  a.title=i.sourceUrl;a.setAttribute('aria-label',i.title+' 的来源 · '+i.sourceLabel);
+  return a;
+}
 function guide(i){
   const code=i.source?'查看入口 SKILL.md':'查看提示词原文';
   detail(i.title,'');
   const body=$('body'), raw=el('details','');raw.id='raw';
   const copySample=button('复制 Codex 案例',()=>clip(i.call,copySample));copySample.id='try';
   body.append(el('h4','使用方法'),el('div',i.method),el('h4','在本项目中试用'),el('pre',i.call),
-              copySample,el('h4','验收要点'),el('div',i.expected),el('small',i.origin));
+              copySample,el('h4','验收要点'),el('div',i.expected),sourceLink(i));
+  if(i.locator)body.append(el('small','原文定位　'+i.locator));
+  if(i.upstream)body.append(el('small','原文许可　'+i.origin.split(' · ').at(-1)+'　·　中文案例由本库编写'));
+  if(i.collectionUrl&&i.collectionUrl!==i.sourceUrl){
+    const link=el('a','查看收录文件 ↗');link.href=i.collectionUrl;link.target='_blank';link.rel='noopener noreferrer';
+    body.append(document.createElement('br'),link);
+  }
   if(!i.source){
     const direct=button('复制提示词原文',()=>clip(i.copy,direct));
     direct.id='direct';copySample.before(direct);
@@ -124,10 +142,6 @@ function guide(i){
     const link=el('a','查看 Codex 使用说明 ↗');
     link.href='https://github.com/labixiaoQ/AI-tools#readme';link.target='_blank';link.rel='noopener noreferrer';
     body.append(document.createElement('br'),link);
-  }
-  if(i.upstream){
-    const a=el('a','查看上游原文 ↗');a.href=i.upstream;a.target='_blank';a.rel='noopener noreferrer';
-    body.append(document.createElement('br'),a);
   }
   if(i.paired){
     const a=i.paired,link=el('a','对照实验 · 查看三道题的两组答案 ↗');
@@ -163,6 +177,7 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  '每张卡片都有来源链接。本库原创标记指向原始技能文件或提示词所在行。第三方原文链接到对应版本，试用任务和讲解由本库编写。',
   'Star 按 GitHub 仓库统计，排序会把未关联仓库的条目放到最后。作者推荐来自署名文章，周刊投稿可能是作者自荐，清单收录只表示列入相关目录。出处可能只介绍同仓库的一部分工具。星标和收录不代表效果实测。',
   '外部项目的「复制试用任务」是本手册编写的示例，需要先打开或安装相应工具。',
   '无需下载即可查找案例和复制提示词。把提示词原文粘贴到对话框，补上自己的材料。带 $ 的调用示例需要在 Codex 中打开项目或安装对应 Skill。',
@@ -185,8 +200,9 @@ function card(i){
   if(i.recent)meta.append(el('span','新增','new'));
   box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
   if(i.source)box.append(el('code',i.call.split(' ')[0],'cmd'));
-  if(i.kind==='上游 Prompt')box.append(el('p',i.origin.split(' · ')[0],'tip'));
+
   if(i.tip)box.append(el('p',i.tip,'tip'));
+  box.append(sourceLink(i));
   if(i.repo){
     const line=el('div','','signal'),star=el('a','★ '+i.stars.toLocaleString('en-US'));
     star.href='https://github.com/'+i.repo;star.target='_blank';star.rel='noopener noreferrer';
@@ -207,15 +223,14 @@ function card(i){
     foot.append(button('用法与案例',()=>guide(i)),
                 button(i.source?'复制调用示例':'复制提示词',()=>clip(i.copy)));
   }else{
-    const u=new URL(i.url);
-    const a=el('a','查看来源 ↗');a.href=i.url;a.target='_blank';a.rel='noopener noreferrer';
-    a.setAttribute('aria-label','查看来源 '+i.title);
-    const site=el('span',u.hostname==='github.com'?u.pathname.split('/')[1]:u.hostname.replace(/^www\./,''));
-    site.title=i.url;
+    const label=el('span','查阅于 '+i.date);
     if(i.recent && i.tip){
       const task=button('复制试用任务',()=>clip(i.tip));task.className='task';
-      foot.append(task,el('span',i.date),a);
-    }else foot.append(site,el('span',i.date),a)
+      foot.append(task,label);
+    }else{
+      const a=el('a','打开原页 ↗');a.href=i.sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
+      foot.append(label,a);
+    }
   }
   box.append(el('div','','space'),foot);return box
 }

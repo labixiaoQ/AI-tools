@@ -13,3 +13,5 @@
 `请使用本项目 PROMPTS.md 中的「让单键玩法经得起乱按」模板。按住让纸船加速，放开减速，河面有随时间转向的水流。`
 
 验收要点　能解释何时有必要松手，给出可观察的试玩指标。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L325-L327)

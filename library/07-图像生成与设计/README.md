@@ -16,6 +16,8 @@
 
 验收要点　左侧可放标题，无字底图。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L131-L135)
+
 ### [活动海报的无字底图](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -29,6 +31,8 @@
 `请使用本项目 PROMPTS.md 中的「活动海报的无字底图」模板。为科普夜活动做4比5海报，右侧是银灰色望远镜，主色深蓝。只交付提示词。`
 
 验收要点　左侧留白，两版只改变色调。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L137-L141)
 
 ### [系列插图保持一致](../../PROMPTS.md)
 
@@ -44,6 +48,8 @@
 
 验收要点　固定配色与轮廓，动作有别。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L143-L147)
+
 ### [局部改图的保留清单](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -55,3 +61,5 @@
 `请使用本项目 PROMPTS.md 中的「局部改图的保留清单」模板。产品照片是窗边白色陶杯。只把背景墙改为灰蓝色，保留杯身标志与阴影。`
 
 验收要点　只修改墙面，标志、杯口角度和投影位置不变。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L149-L151)

@@ -14,6 +14,8 @@
 
 验收要点　不把团队交付写成个人独立完成。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L301-L303)
+
 ### [技术面试短答](../../patterns/answer_interview_question/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -22,7 +24,7 @@
 
 验收要点　区分做过的工作与可选方案。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/answer_interview_question/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/answer_interview_question/system.md) · MIT
 
 ### [访谈提问技巧](../../patterns/analyze_interviewer_techniques/PROMPT.md)
 
@@ -32,4 +34,4 @@
 
 验收要点　指出哪一问更能得到具体经历。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md) · MIT

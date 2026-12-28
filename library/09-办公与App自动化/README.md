@@ -16,6 +16,8 @@
 
 验收要点　负责人小李，周五是建议。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L191-L195)
+
 ### [周报与下周计划](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -29,6 +31,8 @@
 `请使用本项目 PROMPTS.md 中的「周报与下周计划」模板。本周修复2个错误，测试仍失败1项，下周计划复测。写周报。`
 
 验收要点　未完成项保留，不声称全部通过。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L197-L201)
 
 ### [表格对账](../../PROMPTS.md)
 
@@ -44,6 +48,8 @@
 
 验收要点　一处金额冲突，两条单边记录。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L203-L207)
+
 ### [设计跨 App 自动化](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -58,6 +64,8 @@
 
 验收要点　重复输入不创建第二条待办。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L209-L213)
+
 ### [群聊交接与责任确认](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -70,6 +78,8 @@
 
 验收要点　负责人乙，初稿周五，旧版不等于新稿。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L215-L217)
+
 ### [批量文件整理预演](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -81,3 +91,5 @@
 `请使用本项目 PROMPTS.md 中的「批量文件整理预演」模板。两个目录中都有报告.pdf，想统改成2026-报告.pdf并放在一处。`
 
 验收要点　识别重名冲突，提出可逆的区分方案，不实际操作。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L219-L221)

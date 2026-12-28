@@ -10,7 +10,7 @@
 
 验收要点　合并相同需求，区分出现次数与独立用户数。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md) · MIT
 
 ### [迭代取舍](../../.agents/skills/prioritize-features/SKILL.md)
 
@@ -20,7 +20,7 @@
 
 验收要点　给出容量内方案并指出影响判断所缺的数据。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) · MIT
 
 ### [关键假设排序](../../.agents/skills/prioritize-assumptions/SKILL.md)
 
@@ -30,7 +30,7 @@
 
 验收要点　区分试用意愿、购买权限和实际付费。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) · MIT
 
 ### [追问方案里的未决条件](../../.agents/skills/grilling/SKILL.md)
 
@@ -40,7 +40,7 @@
 
 验收要点　首轮问题涉及身份可见范围和申诉权限，等待回答后再定数据结构。
 
-[上游原文 · mattpocock/skills · MIT](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md)
+来源 · [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) · MIT
 
 ### [从原话写访谈追问](../../PROMPTS.md)
 
@@ -53,3 +53,5 @@
 `请使用本项目 PROMPTS.md 中的「从原话写访谈追问」模板。用户说搜索太难用，后来会先把文件名发给自己。`
 
 验收要点　问到使用场景、替代操作和损失，避免预设要增加功能。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L283-L285)

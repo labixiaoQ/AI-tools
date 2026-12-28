@@ -1,6 +1,6 @@
 # 本地技能和提示词实用手册
 
-[首页](../README.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
+[首页](../README.md) · [逐项来源](../SOURCES.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
 
 在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。
 
@@ -37,6 +37,8 @@
 
 验收要点　区分10个百分点和20%相对增幅。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/paper-claim-edit/SKILL.md)
+
 ### [英文论文写作与编辑](../.agents/skills/scientific-writing/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -45,7 +47,7 @@
 
 验收要点　保留样本量与差值，不新增显著性判断。
 
-[上游原文 · YuanZHAO321/Scientific-Writing · MIT](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md)
+来源 · [上游原文 · YuanZHAO321/Scientific-Writing](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md) · MIT
 
 ### [从实验记录写摘要](../PROMPTS.md)
 
@@ -61,6 +63,8 @@
 
 验收要点　降幅35%，不声称精度不变。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L7-L11)
+
 ### [英文润色与 LaTeX 保真](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -74,6 +78,8 @@
 `请使用本项目 PROMPTS.md 中的「英文润色与 LaTeX 保真」模板。润色“We gets 70% on set B only.”保留百分数及only。`
 
 验收要点　修正主谓一致，不扩大测试范围。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L13-L17)
 
 ### [审稿回复与补实验](../PROMPTS.md)
 
@@ -89,6 +95,8 @@
 
 验收要点　如实说明缺少逐次记录，不声称已检验。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L19-L23)
+
 ### [论文版本差异与回复信](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -100,6 +108,8 @@
 `请使用本项目 PROMPTS.md 中的「论文版本差异与回复信」模板。原稿写“效果更好”，修订稿写“仅在测试集A上高2分”。审稿人要求补充跨域结果。帮我写回复。`
 
 验收要点　说明范围已收窄，但尚未补跨域实验。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L25-L27)
 
 ### [复现材料缺口清单](../PROMPTS.md)
 
@@ -113,6 +123,8 @@
 
 验收要点　包含环境、预算、评分定义，不能伪造可运行命令。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L29-L31)
+
 ### [论文去冗余辩解（中文）](../patterns/academic-concise-zh/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -121,7 +133,7 @@
 
 验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
 
-[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt)
+来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) · MIT
 
 ### [论文去冗余辩解（英文）](../patterns/academic-concise-en/PROMPT.md)
 
@@ -131,7 +143,7 @@
 
 验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
 
-[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt)
+来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt) · MIT
 
 
 ## 文献检索与综述
@@ -144,7 +156,7 @@
 
 验收要点　区分首发与版本年份，指出任务范围，无法访问的出处标待核。
 
-[上游原文 · Galaxy-Dawn/claude-scholar · MIT](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md)
+来源 · [上游原文 · Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) · MIT
 
 ### [扩大检索与排除噪声](../PROMPTS.md)
 
@@ -160,6 +172,8 @@
 
 验收要点　列出时间窗和文本检索限定词。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L35-L39)
+
 ### [相关工作证据矩阵](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -173,6 +187,8 @@
 `请使用本项目 PROMPTS.md 中的「相关工作证据矩阵」模板。只有摘要A报告准确率，摘要B报告召回率。整理对照表。`
 
 验收要点　不在两种指标间直接排名。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L41-L45)
 
 ### [查引用是否真的支持论点](../PROMPTS.md)
 
@@ -188,6 +204,8 @@
 
 验收要点　指出实际下降20%。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L47-L51)
+
 ### [综述筛选分歧仲裁](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -200,6 +218,8 @@
 
 验收要点　随机分配信息不足，进入全文复核，不按票数裁决。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L53-L55)
+
 
 ## 调研与资料整理
 
@@ -211,6 +231,8 @@
 
 验收要点　现有信息不足以确认。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/source-comparison/SKILL.md)
+
 ### [跨材料综合](../.agents/skills/research-synthesis/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -219,7 +241,7 @@
 
 验收要点　辨别转载与原始证据，不把人数和操作次数相加。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md) · MIT
 
 ### [带反例的行业调研](../PROMPTS.md)
 
@@ -235,6 +257,8 @@
 
 验收要点　分别标出证据来源和移动端限制。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L59-L63)
+
 ### [产品选型与试用计划](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -249,6 +273,8 @@
 
 验收要点　A符合，B待验，不把同步等同离线。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L65-L69)
+
 ### [产品文档变更追踪](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -260,6 +286,8 @@
 `请使用本项目 PROMPTS.md 中的「产品文档变更追踪」模板。旧说明支持批量导出，新版仅提单文件导出，未声明弃用。`
 
 验收要点　批量能力待核，建议用两个测试文件复查。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L71-L73)
 
 
 ## 科研绘图与数据
@@ -278,6 +306,8 @@
 
 验收要点　纵轴45%与40%，显示分母。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L77-L81)
+
 ### [方法图与图注](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -292,6 +322,8 @@
 
 验收要点　标签不进入推理链。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L83-L87)
+
 ### [实验日志失败归因](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -303,6 +335,8 @@
 `请使用本项目 PROMPTS.md 中的「实验日志失败归因」模板。样本7先返回空字符串，解析器随后报错，最终记0分。只有这三条记录。`
 
 验收要点　可确认解析失败，空字符串成因未知，建议补原始响应和异常状态。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L89-L91)
 
 
 ## 流程图与白板
@@ -321,6 +355,8 @@
 
 验收要点　两个分支都有终点。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L95-L99)
+
 ### [从日志还原时序图](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -335,6 +371,8 @@
 
 验收要点　保留超时和一次重试。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L101-L105)
+
 ### [流程图走查与边界测试](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -347,6 +385,8 @@
 
 验收要点　指出无重试上限和重复订单，建议幂等键与终止条件。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L107-L109)
+
 
 ## 演示与 PPT
 
@@ -357,6 +397,8 @@
 `$figure-to-slides 请做3分钟组会逐页稿。图1展示流程，表2显示10次试验中6次成功，未设基线。`
 
 验收要点　总180秒，避免宣称超越其他方法。
+
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md)
 
 ### [论文变组会 PPT](../PROMPTS.md)
 
@@ -372,6 +414,8 @@
 
 验收要点　总180秒，图表能定位。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L113-L117)
+
 ### [汇报材料删减与答辩](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -386,6 +430,8 @@
 
 验收要点　说明保留的结果和时间分配。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L119-L123)
+
 ### [讲稿压缩与备用页](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -398,6 +444,8 @@
 
 验收要点　主讲时长之和180秒，保留证据，备份不占时间。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L125-L127)
+
 ### [瑞士网格演示](../patterns/basel/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -406,7 +454,7 @@
 
 验收要点　版面保留对齐网格，关键数字可读。
 
-[上游原文 · SlideSpeak/presentation-design-prompts · MIT](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md)
+来源 · [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md) · MIT
 
 ### [杂志数据演示](../patterns/economist-style/PROMPT.md)
 
@@ -416,7 +464,7 @@
 
 验收要点　图中读得出三地变化的方向和单位。
 
-[上游原文 · SlideSpeak/presentation-design-prompts · MIT](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md)
+来源 · [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md) · MIT
 
 
 ## 图像生成与设计
@@ -435,6 +483,8 @@
 
 验收要点　左侧可放标题，无字底图。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L131-L135)
+
 ### [活动海报的无字底图](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -448,6 +498,8 @@
 `请使用本项目 PROMPTS.md 中的「活动海报的无字底图」模板。为科普夜活动做4比5海报，右侧是银灰色望远镜，主色深蓝。只交付提示词。`
 
 验收要点　左侧留白，两版只改变色调。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L137-L141)
 
 ### [系列插图保持一致](../PROMPTS.md)
 
@@ -463,6 +515,8 @@
 
 验收要点　固定配色与轮廓，动作有别。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L143-L147)
+
 ### [局部改图的保留清单](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -475,6 +529,8 @@
 
 验收要点　只修改墙面，标志、杯口角度和投影位置不变。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L149-L151)
+
 
 ## 视频与音频
 
@@ -485,6 +541,8 @@
 `$shot-continuity 蓝色小球由左向右过桥并滚入纸盒，拆成12秒竖屏三个镜头。`
 
 验收要点　总12秒，球的颜色和方向保持一致。
+
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/shot-continuity/SKILL.md)
 
 ### [直接文生视频 · 从草图到纸飞机](../PROMPTS.md)
 
@@ -500,6 +558,8 @@
 
 验收要点　运动顺序和时长不变。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L155-L159)
+
 ### [直接图生视频 · 产品近景](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -513,6 +573,8 @@
 `请使用本项目 PROMPTS.md 中的「直接图生视频 · 产品近景」模板。参考物为蓝色保温杯，五秒近景，先只给提示词。`
 
 验收要点　需要首帧，杯身文字不能漂移。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L161-L165)
 
 ### [短片逐镜提示词](../PROMPTS.md)
 
@@ -528,6 +590,8 @@
 
 验收要点　动作连贯且总长12秒。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L167-L171)
+
 ### [图生视频单镜头](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -541,6 +605,8 @@
 `请使用本项目 PROMPTS.md 中的「图生视频单镜头」模板。参考画面是静止的橙色帐篷。只让门帘摆动，写两版五秒提示词。`
 
 验收要点　第二版只比第一版多运镜。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L173-L177)
 
 ### [录屏变教程](../PROMPTS.md)
 
@@ -556,6 +622,8 @@
 
 验收要点　两段时间与动作一一对应。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L179-L183)
+
 ### [双语字幕术语与断句](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -567,6 +635,8 @@
 `请使用本项目 PROMPTS.md 中的「双语字幕术语与断句」模板。两段分别是0到2秒的“Open the dashboard”和1.9到3秒的“Filter by seed”。术语 seed 译为随机种子。`
 
 验收要点　保留两段原时间，报告100毫秒重叠，术语一致。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L185-L187)
 
 
 ## 办公与 App 自动化
@@ -585,6 +655,8 @@
 
 验收要点　负责人小李，周五是建议。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L191-L195)
+
 ### [周报与下周计划](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -598,6 +670,8 @@
 `请使用本项目 PROMPTS.md 中的「周报与下周计划」模板。本周修复2个错误，测试仍失败1项，下周计划复测。写周报。`
 
 验收要点　未完成项保留，不声称全部通过。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L197-L201)
 
 ### [表格对账](../PROMPTS.md)
 
@@ -613,6 +687,8 @@
 
 验收要点　一处金额冲突，两条单边记录。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L203-L207)
+
 ### [设计跨 App 自动化](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -627,6 +703,8 @@
 
 验收要点　重复输入不创建第二条待办。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L209-L213)
+
 ### [群聊交接与责任确认](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -639,6 +717,8 @@
 
 验收要点　负责人乙，初稿周五，旧版不等于新稿。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L215-L217)
+
 ### [批量文件整理预演](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -650,6 +730,8 @@
 `请使用本项目 PROMPTS.md 中的「批量文件整理预演」模板。两个目录中都有报告.pdf，想统改成2026-报告.pdf并放在一处。`
 
 验收要点　识别重名冲突，提出可逆的区分方案，不实际操作。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L219-L221)
 
 
 ## 学习与生活
@@ -668,6 +750,8 @@
 
 验收要点　用有偏分布引导，不直接公布答案。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L225-L229)
+
 ### [笔记变 Anki 卡片](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -681,6 +765,8 @@
 `请使用本项目 PROMPTS.md 中的「笔记变 Anki 卡片」模板。笔记第2页写“偶数能被2整除”。输出一张TSV卡片。`
 
 验收要点　三个字段，保留页码。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L231-L235)
 
 ### [旅行安排与雨天备选](../PROMPTS.md)
 
@@ -696,6 +782,8 @@
 
 验收要点　保留交通时间和天气备选，未查信息标待核。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L237-L241)
+
 ### [冰箱库存变菜单](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -710,6 +798,8 @@
 
 验收要点　两餐总用量不超库存。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L243-L247)
+
 ### [错题复盘与延迟复习](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -721,6 +811,8 @@
 `请使用本项目 PROMPTS.md 中的「错题复盘与延迟复习」模板。我认为先涨20%再降20%会回到原价。请用100元的例子纠错。`
 
 验收要点　指出第二次基数是120元，最终96元，迁移题不直接揭晓答案。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L249-L251)
 
 ### [搬家与家务排程](../PROMPTS.md)
 
@@ -734,6 +826,8 @@
 
 验收要点　机洗期间可整理书桌，晾晒必须在机洗后，保留剩余时间。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L253-L255)
+
 ### [个人知识关联](../patterns/create_idea_compass/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -742,7 +836,7 @@
 
 验收要点　区分概念的前因、用途、近似概念和对照。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md) · MIT
 
 
 ## Codex 与 Agent
@@ -755,6 +849,8 @@
 
 验收要点　默认2对，A为1/2、B为2/2。异常计失败后3对，双方均为2/3。104预算不同，105和106各缺一方。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/paired-run-audit/SKILL.md)
+
 ### [简化已有代码](../.agents/skills/code-simplification/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。
@@ -763,7 +859,7 @@
 
 验收要点　五个输入的输出与原函数一致，不能把 false 或空串归成缺失。
 
-[上游原文 · addyosmani/agent-skills · MIT](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md)
+来源 · [上游原文 · addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md) · MIT
 
 ### [交给 Codex 的改动任务](../PROMPTS.md)
 
@@ -779,6 +875,8 @@
 
 验收要点　给出实际退出状态并保留源文件。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L259-L263)
+
 ### [从重复任务提炼 Skill](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -792,6 +890,8 @@
 `请使用本项目 PROMPTS.md 中的「从重复任务提炼 Skill」模板。将每周整理课程笔记、提取待办和生成复习题的流程变成一个技能草案。`
 
 验收要点　有适用范围、反例和停止条件。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L265-L269)
 
 ### [对比两个提示词](../PROMPTS.md)
 
@@ -807,6 +907,8 @@
 
 验收要点　先定义评分规则，不编造胜负。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L271-L275)
+
 ### [Agent 任务验收用例](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -819,6 +921,8 @@
 
 验收要点　应核对真实文件、表头、内容和无网络副作用，不能只看模型自述或耗时。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L277-L279)
+
 ### [从差异写 PR 说明](../patterns/write_pull-request/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -827,7 +931,7 @@
 
 验收要点　写明行为变化，不把未执行的测试写成通过。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/write_pull-request/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/write_pull-request/system.md) · MIT
 
 
 ## 产品与用户研究
@@ -840,7 +944,7 @@
 
 验收要点　合并相同需求，区分出现次数与独立用户数。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md) · MIT
 
 ### [迭代取舍](../.agents/skills/prioritize-features/SKILL.md)
 
@@ -850,7 +954,7 @@
 
 验收要点　给出容量内方案并指出影响判断所缺的数据。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) · MIT
 
 ### [关键假设排序](../.agents/skills/prioritize-assumptions/SKILL.md)
 
@@ -860,7 +964,7 @@
 
 验收要点　区分试用意愿、购买权限和实际付费。
 
-[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
+来源 · [上游原文 · phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) · MIT
 
 ### [追问方案里的未决条件](../.agents/skills/grilling/SKILL.md)
 
@@ -870,7 +974,7 @@
 
 验收要点　首轮问题涉及身份可见范围和申诉权限，等待回答后再定数据结构。
 
-[上游原文 · mattpocock/skills · MIT](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md)
+来源 · [上游原文 · mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) · MIT
 
 ### [从原话写访谈追问](../PROMPTS.md)
 
@@ -884,6 +988,8 @@
 
 验收要点　问到使用场景、替代操作和损失，避免预设要增加功能。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L283-L285)
+
 
 ## 市场与内容运营
 
@@ -895,7 +1001,7 @@
 
 验收要点　列出真实时间点，不补嘉宾履历和外链。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md) · MIT
 
 ### [读者通讯草稿](../.agents/skills/email-newsletter-pro/SKILL.md)
 
@@ -905,7 +1011,7 @@
 
 验收要点　主题与预览互补，行动明确，未发送。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md) · MIT
 
 ### [活动复盘中的分母](../PROMPTS.md)
 
@@ -919,6 +1025,8 @@
 
 验收要点　不把访问次数当作独立人数，不断言渠道因果效果。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L289-L291)
+
 ### [中文文章摘记](../patterns/chinese_article_summary/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -927,7 +1035,7 @@
 
 验收要点　保留试点范围和时限。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/chinese_article_summary/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/chinese_article_summary/system.md) · MIT
 
 ### [通讯单条选稿](../patterns/create_newsletter_entry/PROMPT.md)
 
@@ -937,7 +1045,7 @@
 
 验收要点　只写一条，保留移动端限制。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_newsletter_entry/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_newsletter_entry/system.md) · MIT
 
 ### [长通讯选读](../patterns/summarize_newsletter/PROMPT.md)
 
@@ -947,7 +1055,7 @@
 
 验收要点　保留重要动态，避免把推广话术当成事实。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md) · MIT
 
 
 ## 客户支持与销售
@@ -964,6 +1072,8 @@
 
 验收要点　区分更新进展和修复完成。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L295-L297)
+
 ### [销售通话回看](../patterns/analyze_sales_call/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -972,7 +1082,7 @@
 
 验收要点　标出未回答的问题和跟进缺口。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md) · MIT
 
 
 ## 求职与团队协作
@@ -989,6 +1099,8 @@
 
 验收要点　不把团队交付写成个人独立完成。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L301-L303)
+
 ### [技术面试短答](../patterns/answer_interview_question/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -997,7 +1109,7 @@
 
 验收要点　区分做过的工作与可选方案。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/answer_interview_question/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/answer_interview_question/system.md) · MIT
 
 ### [访谈提问技巧](../patterns/analyze_interviewer_techniques/PROMPT.md)
 
@@ -1007,7 +1119,7 @@
 
 验收要点　指出哪一问更能得到具体经历。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md) · MIT
 
 
 ## 教学与课程设计
@@ -1020,7 +1132,7 @@
 
 验收要点　活动时间合计 35 分钟，包含检查理解和补讲条件。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md) · MIT
 
 ### [从误解出题](../.agents/skills/quiz-generator/SKILL.md)
 
@@ -1030,7 +1142,7 @@
 
 验收要点　每题一个正确选项，解释干扰项误区。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md) · MIT
 
 ### [期末复习安排](../.agents/skills/study-system/SKILL.md)
 
@@ -1040,7 +1152,7 @@
 
 验收要点　每天不超时且有跨日回忆练习。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md) · MIT
 
 ### [判断学生究竟错在哪](../PROMPTS.md)
 
@@ -1054,6 +1166,8 @@
 
 验收要点　能用等分图解释错误，新题区分通分与分母相加。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L307-L309)
+
 ### [用故事解释概念](../patterns/create_story_explanation/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -1062,7 +1176,7 @@
 
 验收要点　故事里的具体数字能复算。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md) · MIT
 
 
 ## 技术写作与本地化
@@ -1075,7 +1189,7 @@
 
 验收要点　步骤可执行，解释何时需要重新构建。
 
-[上游原文 · github/awesome-copilot · MIT](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md)
+来源 · [上游原文 · github/awesome-copilot](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md) · MIT
 
 ### [README 多语言版](../.agents/skills/readme-i18n/SKILL.md)
 
@@ -1085,7 +1199,7 @@
 
 验收要点　列明语言跳转、相对链接、命令和文件名的保留规则。
 
-[上游原文 · xixu-me/skills · MIT](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md)
+来源 · [上游原文 · xixu-me/skills](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md) · MIT
 
 ### [英文去套话](../.agents/skills/humanizer/SKILL.md)
 
@@ -1095,7 +1209,7 @@
 
 验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
 
-[上游原文 · blader/humanizer · MIT](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md)
+来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) · MIT
 
 ### [翻译前先锁定占位符](../PROMPTS.md)
 
@@ -1109,6 +1223,8 @@
 
 验收要点　保留 count 占位符，说明 Open 的语义分歧。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L313-L315)
+
 ### [操作文档精读](../patterns/explain_docs/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -1117,7 +1233,7 @@
 
 验收要点　说清选项作用，不凭空添加命令。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md) · MIT
 
 
 ## 数据工程与 SQL
@@ -1134,6 +1250,8 @@
 
 验收要点　指出六行放大，先分表聚合再连接。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L319-L321)
+
 ### [数据方案评审](../patterns/review_design/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -1142,7 +1260,7 @@
 
 验收要点　指出重复入库和迟到记录的风险。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md) · MIT
 
 
 ## 游戏设计与开发
@@ -1159,6 +1277,8 @@
 
 验收要点　能解释何时有必要松手，给出可观察的试玩指标。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L325-L327)
+
 
 ## 旅行与日常规划
 
@@ -1174,6 +1294,8 @@
 
 验收要点　能赶上预约，雨天方案保留返程余量。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L331-L333)
+
 ### [出发前的行李取舍](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -1185,3 +1307,5 @@
 `请使用本项目 PROMPTS.md 中的「出发前的行李取舍」模板。两晚出差，酒店有洗衣机，会场提供电脑，只有一个背包。`
 
 验收要点　不重复带设备，指出转接头和文件兼容性需要核实。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L335-L337)

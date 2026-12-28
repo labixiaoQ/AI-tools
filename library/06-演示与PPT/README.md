@@ -10,6 +10,8 @@
 
 验收要点　总180秒，避免宣称超越其他方法。
 
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md)
+
 ### [论文变组会 PPT](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -23,6 +25,8 @@
 `请使用本项目 PROMPTS.md 中的「论文变组会 PPT」模板。三分钟组会分享，图1是方法，表2是延迟从30ms降到20ms。`
 
 验收要点　总180秒，图表能定位。
+
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L113-L117)
 
 ### [汇报材料删减与答辩](../../PROMPTS.md)
 
@@ -38,6 +42,8 @@
 
 验收要点　说明保留的结果和时间分配。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L119-L123)
+
 ### [讲稿压缩与备用页](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -50,6 +56,8 @@
 
 验收要点　主讲时长之和180秒，保留证据，备份不占时间。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L125-L127)
+
 ### [瑞士网格演示](../../patterns/basel/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -58,7 +66,7 @@
 
 验收要点　版面保留对齐网格，关键数字可读。
 
-[上游原文 · SlideSpeak/presentation-design-prompts · MIT](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md)
+来源 · [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md) · MIT
 
 ### [杂志数据演示](../../patterns/economist-style/PROMPT.md)
 
@@ -68,4 +76,4 @@
 
 验收要点　图中读得出三地变化的方向和单位。
 
-[上游原文 · SlideSpeak/presentation-design-prompts · MIT](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md)
+来源 · [上游原文 · SlideSpeak/presentation-design-prompts](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md) · MIT

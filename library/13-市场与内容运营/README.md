@@ -10,7 +10,7 @@
 
 验收要点　列出真实时间点，不补嘉宾履历和外链。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md) · MIT
 
 ### [读者通讯草稿](../../.agents/skills/email-newsletter-pro/SKILL.md)
 
@@ -20,7 +20,7 @@
 
 验收要点　主题与预览互补，行动明确，未发送。
 
-[上游原文 · SkillMedev/skills · MIT](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md)
+来源 · [上游原文 · SkillMedev/skills](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md) · MIT
 
 ### [活动复盘中的分母](../../PROMPTS.md)
 
@@ -34,6 +34,8 @@
 
 验收要点　不把访问次数当作独立人数，不断言渠道因果效果。
 
+来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L289-L291)
+
 ### [中文文章摘记](../../patterns/chinese_article_summary/PROMPT.md)
 
 复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
@@ -42,7 +44,7 @@
 
 验收要点　保留试点范围和时限。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/chinese_article_summary/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/chinese_article_summary/system.md) · MIT
 
 ### [通讯单条选稿](../../patterns/create_newsletter_entry/PROMPT.md)
 
@@ -52,7 +54,7 @@
 
 验收要点　只写一条，保留移动端限制。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_newsletter_entry/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_newsletter_entry/system.md) · MIT
 
 ### [长通讯选读](../../patterns/summarize_newsletter/PROMPT.md)
 
@@ -62,4 +64,4 @@
 
 验收要点　保留重要动态，避免把推广话术当成事实。
 
-[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md)
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md) · MIT
