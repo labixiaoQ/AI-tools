@@ -1,0 +1,11 @@
+variant,task,seed,budget,status
+A,forest,101,200,success
+B,forest,101,200,success
+A,forest,102,200,failure
+B,forest,102,200,success
+A,forest,103,200,success
+B,forest,103,200,timeout
+A,forest,104,100,failure
+B,forest,104,200,success
+A,forest,105,200,error
+B,forest,106,200,failure

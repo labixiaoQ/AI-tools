@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+.env
+.env.*
+.venv/
+experiments/
+data/sources.json
+data/imports.tsv
+data/prompt-cases.tsv
+.agents/skills/kit-*/

@@ -1,0 +1,45 @@
+[返回总目录](../README.md)
+
+## 产品与用户研究
+
+### [功能反馈归并](../../.agents/skills/analyze-feature-requests/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$analyze-feature-requests 工单 01 想批量下载，02 想一键打包，03 要管理访问权限。01 和 02 来自同一人。`
+
+验收要点　合并相同需求，区分出现次数与独立用户数。
+
+[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md)
+
+### [迭代取舍](../../.agents/skills/prioritize-features/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$prioritize-features 团队下周有 5 人日。批量导出需要 4 天，修复登录失败需要 2 天，颜色主题需要 1 天。已知目标是降低登录流失。`
+
+验收要点　给出容量内方案并指出影响判断所缺的数据。
+
+[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md)
+
+### [关键假设排序](../../.agents/skills/prioritize-assumptions/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$prioritize-assumptions 想做团队付费版，目前只有 3 位个人用户口头表示愿意试。哪些假设值得先验证？`
+
+验收要点　区分试用意愿、购买权限和实际付费。
+
+[上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
+
+### [从原话写访谈追问](../../PROMPTS.md)
+
+替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
+
+> 我想查清【问题】。根据【用户原话】写一轮十分钟访谈。每次只问一件事，先让对方回忆最近一次经历。指出哪些词会诱导对方附和，再给可替换的问法。
+
+**Codex 示例**
+
+`请使用本项目 PROMPTS.md 中的「从原话写访谈追问」模板。用户说搜索太难用，后来会先把文件名发给自己。`
+
+验收要点　问到使用场景、替代操作和损失，避免预设要增加功能。

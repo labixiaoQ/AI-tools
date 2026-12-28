@@ -1,0 +1,25 @@
+[返回总目录](../README.md)
+
+## 客户支持与销售
+
+### [给等待中的客户回信](../../PROMPTS.md)
+
+替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
+
+> 把【工单和已确认进展】写成一封能直接发给客户的短邮件。先回答对方最关心的一件事，交代现在能用的替代办法和下一次更新时间。修复时间没确认就别承诺。只交付草稿。
+
+**Codex 示例**
+
+`请使用本项目 PROMPTS.md 中的「给等待中的客户回信」模板。导出失败，已复现。分批下载暂时可用，周四下午同步进展。`
+
+验收要点　区分更新进展和修复完成。
+
+### [销售通话回看](../../patterns/analyze_sales_call/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/analyze_sales_call/PROMPT.md 中的完整提示词，用于下面的材料。客户问能否本地部署。销售说会回去确认，随后介绍了价格，未约时间。`
+
+验收要点　标出未回答的问题和跟进缺口。
+
+[上游原文 · danielmiessler/Fabric · MIT](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md)

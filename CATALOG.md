@@ -1,0 +1,327 @@
+# AI 工具与资源目录
+
+共 161 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
+
+[使用说明](README.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)
+
+- [论文写作与润色](#group-1)
+- [文献检索与综述](#group-2)
+- [调研与资料整理](#group-3)
+- [科研绘图与数据](#group-4)
+- [流程图与白板](#group-5)
+- [演示与 PPT](#group-6)
+- [图像生成与设计](#group-7)
+- [视频与音频](#group-8)
+- [办公与 App 自动化](#group-9)
+- [学习与生活](#group-10)
+- [Codex 与 Agent](#group-11)
+- [产品与用户研究](#group-12)
+- [市场与内容运营](#group-13)
+- [客户支持与销售](#group-14)
+- [求职与团队协作](#group-15)
+- [教学与课程设计](#group-16)
+- [技术写作与本地化](#group-17)
+- [数据工程与 SQL](#group-18)
+- [游戏设计与开发](#group-19)
+- [旅行与日常规划](#group-20)
+
+<a id="group-1"></a>
+
+## 论文写作与润色
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [AI Research Writing](https://github.com/Leey21/awesome-ai-research-writing) | Prompt库 | 中英互译、润色和图注模板 | 先挑一段含公式的原文，检查数字、转义和术语能否保留。 | 2026-12-27 |
+| [Codex 中文论文写作](https://github.com/Findddx/codex-cn-paper-skills) | Skill | 中文论文论证和 Word 工作流 | 先看 chinese-academic-writing-cn，选一节检查论据是否支持结论。 | 2026-12-27 |
+| [ML Paper Writing](https://github.com/Hoemr/ml-paper-writing) | Skill | 机器学习论文起草和改稿 | 先给方法、对照组和已完成实验，缺失结果留空。 | 2026-12-27 |
+| [学术科研工作流](https://github.com/zLanqing/codex-claude-academic-skills) | Skill | 阅读报告、写作与科研计算 | 按交付物选一个子目录，先用公开论文测试输出。 | 2026-12-27 |
+| [GPT Academic](https://github.com/binary-husky/gpt_academic) | 应用 | PDF 阅读与 LaTeX 工程翻译 | 按项目说明配置模型，复制一章测试交叉引用。 | 2026-12-27 |
+| [Overleaf AI](https://www.overleaf.com/about/ai-features) | 应用 | 在 LaTeX 编辑器里处理语言问题 | 只选摘要，保留源码差异再合并。 | 2026-12-27 |
+| [Paperpal](https://paperpal.com/) | 应用 | 检查学术英语的语法和表达 | 逐条接受建议，特别检查 may、only 和否定词。 | 2026-12-27 |
+| [DeepL Write](https://www.deepl.com/write) | 应用 | 比较英文措辞与语气 | 对照两种改法，保留原段落的限定条件。 | 2026-12-27 |
+| [Academic Phrasebank](https://www.phrasebank.manchester.ac.uk/) | 配套 | 按论文段落功能查英文表达 | 找讨论局限的句式，再让模型用自己的证据改写。 | 2026-12-27 |
+| [K-Dense Peer Review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md) | Skill | 在投稿前从实验设计、证据和复现条件审阅自己的稿件 | 按主张列出证据和缺口，区分影响主结论的主要问题和表述问题。 | 2026-12-28 |
+
+<a id="group-2"></a>
+
+## 文献检索与综述
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Literature Review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md) | Skill | 查看综述检索、筛选与综合步骤 | 先制定纳排标准，用三篇已知文献检验召回。 | 2026-12-27 |
+| [Elicit](https://elicit.com/) | 应用 | 检索论文并按问题抽取信息 | 把样本、基线、指标设为列，抽查原文表格。 | 2026-12-27 |
+| [Consensus](https://consensus.app/) | 应用 | 从研究问题进入文献证据 | 用疑问句检索，分别打开支持和反对的研究。 | 2026-12-27 |
+| [Connected Papers](https://www.connectedpapers.com/) | 应用 | 从种子论文探索相似研究 | 输入标题或 DOI，挑一个陌生分支追读，相近不等于互引。 | 2026-12-27 |
+| [ResearchRabbit](https://www.researchrabbit.ai/) | 应用 | 用论文集合发现相关作者与工作 | 先建核心论文集，再检查推荐中漏掉的方向。 | 2026-12-27 |
+| [Scite](https://scite.ai/) | 应用 | 检查一篇论文被怎样引用 | 查看引用上下文，再读被引论文的原结论。 | 2026-12-27 |
+| [Zotero](https://www.zotero.org/) | 配套 | 管理论文与参考文献 | 先清理重复条目，再导出 BibTeX 交给模型排查缺项。 | 2026-12-27 |
+| [OpenAlex](https://openalex.org/) | 接口 | 按作者、机构和年份整理研究记录 | 先查同名作者的标识，再汇总论文列表。 | 2026-12-27 |
+| [Crossref REST API](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) | 接口 | 按 DOI 核验标题和出版信息 | 让 Codex 对比 BibTeX 与元数据，保留差异表。 | 2026-12-27 |
+| [K-Dense Citation Management](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md) | Skill | 核对 DOI、参考文献字段与重复条目 | 保留引用键，先区分格式错误、疑似重复和元数据冲突。 | 2026-12-28 |
+| [Crossref Simple Text Query](https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/) | 配套 | 批量为参考文献匹配候选 DOI | 先用三条完整书目试查，核实标题、作者和年份后再写入文献库。 | 2026-12-28 |
+| [ASReview](https://asreview.nl/) | 应用 | 用主动学习安排综述筛选顺序 | 先写纳排准则，用已知相关和无关文献校验，保留停止规则。 | 2026-12-28 |
+| [Rayyan](https://www.rayyan.ai/) | 应用 | 协作筛查综述文献并整理排除理由 | 先用一小批摘要统一两名筛选者的纳排口径。 | 2026-12-28 |
+
+<a id="group-3"></a>
+
+## 调研与资料整理
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Deep Research](https://github.com/AnEntrypoint/deep-research) | Skill | 把一个问题整理成带出处的报告 | 限定时间和市场，逐条打开报告中的来源。 | 2026-12-27 |
+| [Perplexity](https://www.perplexity.ai/) | 应用 | 快速定位网页来源和不同说法 | 把关键说法追溯到发布方页面，记录生效日期。 | 2026-12-27 |
+| [Gemini Notebook（NotebookLM）](https://notebooklm.google/) | 应用 | 围绕给定材料问答与对读 | 上传可分享的材料，追问每处冲突出自哪份文件。 | 2026-12-27 |
+| [Tavily](https://docs.tavily.com/) | 接口 | 给 Agent 接入网页检索 | 先限定站点和结果数，保留原始网址供复查。 | 2026-12-27 |
+| [Firecrawl](https://docs.firecrawl.dev/) | 接口 | 把公开网页转成可读文本 | 先抽查一页的表格和脚注，再决定是否批量处理。 | 2026-12-27 |
+| [MarkItDown](https://github.com/microsoft/markitdown) | 代码 | 把办公文件转成 Markdown | 先转换一份副本，检查标题层级和表格列。 | 2026-12-27 |
+| [Docling](https://github.com/docling-project/docling) | 代码 | 解析含版面和表格的复杂文档 | 抽查双栏页面阅读顺序，再让模型提取证据。 | 2026-12-27 |
+| [Fabric Patterns](https://github.com/danielmiessler/Fabric) | Prompt库 | 按任务从 Fabric 原文模板中选择资料分析、授课练习或视听整理方法 | 按编号取一条模板，区分模板示例与真实输入。 | 2026-12-28 |
+| [Zotero Web API](https://www.zotero.org/support/dev/web_api/v3/start) | 接口 | 让助手读取授权范围内的文献条目 | 先在公开样例库验证字段和分页，不把私有访问令牌贴进聊天。 | 2026-12-28 |
+| [SkillMedev · Research Synthesis](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md) | Skill | 整理跨来源证据和分歧 | 给三份材料，检查其中两份是否都在引用同一份原始调查。 | 2026-12-28 |
+
+<a id="group-4"></a>
+
+## 科研绘图与数据
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Academic Diagram Skill](https://github.com/plbbl/academic-diagram-skill) | Skill | 规划可编辑的论文架构图 | 先列模块和连接方向，要求保留可修改的源文件。 | 2026-12-27 |
+| [Matplotlib](https://matplotlib.org/) | 代码 | 从实验数据绘制可复现的论文图 | 给 CSV 和目标栏宽，让 Codex 输出脚本及 PDF、SVG。 | 2026-12-27 |
+| [Seaborn](https://seaborn.pydata.org/) | 代码 | 对比多组实验分布 | 给逐次运行数据，先画原始点再决定汇总方式。 | 2026-12-27 |
+| [SciencePlots](https://github.com/garrettj403/SciencePlots) | 代码 | 统一 Matplotlib 的论文图样式 | 先测试字体和 LaTeX 依赖，按实际印刷尺寸看可读性。 | 2026-12-27 |
+| [Plotly.py](https://github.com/plotly/plotly.py) | 代码 | 交互检查异常点与实验轨迹 | 把 run ID 加到悬停信息，再导出 HTML 供排查。 | 2026-12-27 |
+| [Vega-Lite](https://vega.github.io/vega-lite/) | 代码 | 用 JSON 描述可复用的数据图 | 明确字段类型、排序和聚合，先用小样本查结果。 | 2026-12-27 |
+| [BioRender](https://www.biorender.com/) | 配套 | 用科学图标组织研究示意图 | 让模型先写图层清单，投稿前核对素材授权。 | 2026-12-27 |
+| [Anthropic Explore Data](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/explore-data/SKILL.md) | Skill | 在分析前识别行粒度、重复键、空值和异常覆盖范围 | 先定义一行指什么，再检查候选主键、重复与缺失。 | 2026-12-28 |
+| [Anthropic Validate Data](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/validate-data/SKILL.md) | Skill | 独立复算结论，排查分母、权重与样本选择偏差 | 先复原作者的公式和统计总体，再从原始数字独立计算，说明不同口径回答的问题。 | 2026-12-28 |
+| [Anthropic Build Dashboard](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/build-dashboard/SKILL.md) | Skill | 把小型结果表整理成可交互的单文件 HTML 汇报 | 指定一个决策问题和分母，先复算总计。 | 2026-12-28 |
+
+<a id="group-5"></a>
+
+## 流程图与白板
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Mermaid JS for Agents](https://github.com/henryennis/mermaid-js-for-agents) | Skill | 为 Agent 提供 Mermaid 绘制与修复流程 | 贴上报错和原图源码，要求保留已有节点关系。 | 2026-12-27 |
+| [Mermaid Live Editor](https://mermaid.live/) | 配套 | 预览模型输出的流程图和时序图 | 粘贴不带代码围栏的 Mermaid，逐条走通异常分支。 | 2026-12-27 |
+| [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli) | 代码 | 将 mmd 批量渲染成 SVG 等格式 | 让 Codex 先渲染一张样例，确认字体再批处理。 | 2026-12-27 |
+| [draw.io](https://www.drawio.com/) | 配套 | 手动精修可编辑的架构图 | 让模型给出节点和分组，导入或重绘后保存源文件。 | 2026-12-27 |
+| [PlantUML](https://plantuml.com/) | 配套 | 从文本渲染 UML 与时序图 | 把接口日志抽象成参与者和消息，再生成源码。 | 2026-12-27 |
+| [Eraser AI](https://www.eraser.io/ai) | 应用 | 由文字描述生成技术图 | 提供服务边界和数据流，标出未确认的依赖。 | 2026-12-27 |
+| [Napkin AI](https://www.napkin.ai/) | 应用 | 把一段解释转为演示图 | 一次粘贴一个观点，检查并列项是否被误画成因果。 | 2026-12-27 |
+| [FigJam AI](https://www.figma.com/figjam/ai/) | 应用 | 梳理讨论便签与脑暴主题 | 先匿名化记录，核对聚类有没有吞掉少数意见。 | 2026-12-27 |
+| [OpenAI Gantt Visualization](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md) | Skill | 把工期、里程碑与前后依赖转成可读的时间表 | 确认日历单位、起止口径与依赖类型。 | 2026-12-28 |
+| [Baoyu Diagram](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-diagram/SKILL.md) | Skill | 同一张技术图同时用于白底文档和深色投影 | 先列对象和关系，用同一组坐标与主题变量管理两套颜色。 | 2026-12-28 |
+| [Markmap](https://markmap.js.org/) | 配套 | 把 Markdown 层级转为可展开的思维导图 | 用不含敏感内容的三级大纲测试，分支过长时拆成子图。 | 2026-12-28 |
+
+<a id="group-6"></a>
+
+## 演示与 PPT
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Anthropic PPTX](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) | Skill | 参考 PPTX 创建与编辑流程 | 先读依赖和许可，用两页样稿检查可编辑性。 | 2026-12-27 |
+| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Skill | 让代码助手制作网页演示 | 给演讲时长和大纲，先预览封面、图表和长标题。 | 2026-12-27 |
+| [Gamma](https://gamma.app/) | 应用 | 从提纲快速组织演示初稿 | 按页给结论和依据，导出后复核换行。 | 2026-12-27 |
+| [Canva AI Presentations](https://www.canva.com/create/ai-presentations/) | 应用 | 用模板排版演讲稿与视觉素材 | 先给受众和视觉风格，再替换为自己的数据图。 | 2026-12-27 |
+| [iSlide](https://www.islide.cc/) | 应用 | 制作中文 PPT 并调整版式 | 先试一页密集内容，检查中文字体和留白。 | 2026-12-27 |
+| [Marp](https://marp.app/) | 代码 | 用 Markdown 维护可版本管理的幻灯片 | 让模型按一页一个观点拆分，预览分页。 | 2026-12-27 |
+| [Slidev](https://sli.dev/) | 代码 | 技术分享中的代码讲解和交互演示 | 把代码拆成逐步讲解的段落，现场前离线试播。 | 2026-12-27 |
+| [PptxGenJS](https://gitbrent.github.io/PptxGenJS/) | 代码 | 用 JavaScript 批量生成可编辑的 PPTX | 给母版尺寸和表格字段，先验证一页图表没有溢出。 | 2026-12-27 |
+| [Baoyu Slide Deck](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md) | Skill | 设计风格连贯的图像式讲稿与逐页生图提示词 | 先确定叙事和统一视觉规范，再为每页写主图、留白、标题和讲稿。 | 2026-12-28 |
+
+<a id="group-7"></a>
+
+## 图像生成与设计
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Nano Banana Prompts](https://github.com/ych-chen/awesome-nano-banana-prompts) | Prompt库 | 对照预览图研究提示词写法 | 挑相近构图，只改光线或视角一个变量做对照。 | 2026-12-27 |
+| [Midjourney Prompt Basics](https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics) | 指南 | 学习如何描述图像主题与风格 | 先写主体、环境和光线，再逐步加细节。 | 2026-12-27 |
+| [Adobe Firefly](https://www.adobe.com/products/firefly.html) | 应用 | 为海报生成素材或调整局部画面 | 先画主体与留白区，标题用排版工具另加。 | 2026-12-27 |
+| [即梦 AI](https://jimeng.jianying.com/) | 应用 | 用中文构思图片和短片素材 | 先确定一张参考图，再尝试延续场景的镜头。 | 2026-12-27 |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 代码 | 通过节点组织图像及视频生成流程 | 先确认模型许可与显存需求，保存工作流和随机种子。 | 2026-12-27 |
+| [ComfyUI 工作流模板](https://github.com/Comfy-Org/workflow_templates) | 配套 | 按任务查节点连接样例 | 检查缺失的模型和节点后再运行样例。 | 2026-12-27 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Skill | 为应用界面选择视觉规范 | 给产品类型和使用者，先评估一个主页面。 | 2026-12-27 |
+| [Baoyu Infographic](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-infographic/SKILL.md) | Skill | 把一组数字或观点转成有层次的信息图方案 | 先核算数字并标出单位，再选布局与视觉风格。 | 2026-12-28 |
+
+<a id="group-8"></a>
+
+## 视频与音频
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [可灵 Kling AI](https://app.klingai.com/global/) | 应用 | 从文本或参考画面生成短视频 | 保持主体和机位不变，先验证一个动作的连贯性。 | 2026-12-27 |
+| [Seedance Prompt](https://github.com/bytedance/agentkit-samples/blob/main/skills/byted-sol-seedance-prompt/SKILL.md) | Skill | 参考字节跳动示例写中文视频提示词 | 给主体、时长和运镜，让助手先交付单镜头提示词。 | 2026-12-27 |
+| [Storyboard Scavenger](https://github.com/ouxxyy/storyboard-scavenger) | Skill | 将故事拆成镜头与视频生成提示词 | 先拆三个连续动作，核对主体、视线和方向。 | 2026-12-27 |
+| [Remotion Skills](https://www.remotion.dev/docs/agents/skills) | Skill | 让编程助手用 React 制作可复现视频 | 在 Remotion 项目中先预览一段数据动画，确认帧率。 | 2026-12-27 |
+| [Runway Gen-4 提示指南](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide) | 指南 | 学习图生视频的运动描述 | 从参考图出发，先只描述主体运动，再加镜头运动。 | 2026-12-27 |
+| [Whisper](https://github.com/openai/whisper) | 代码 | 本地转录、生成字幕草稿 | 用有权处理的短录音测试，校正专名与时间码。 | 2026-12-27 |
+| [Descript](https://www.descript.com/) | 应用 | 按转录文本编辑音视频 | 先复制项目，试删一处停顿并试听衔接。 | 2026-12-27 |
+| [Remotion Captions](https://github.com/remotion-dev/skills/blob/main/skills/remotion-captions/SKILL.md) | Skill | 把带时间码的字幕转换为 Remotion Caption 数据 | 逐条解析 SRT，保留原始文字及必要空格。 | 2026-12-28 |
+| [QC Video](https://github.com/ddfzhh/qc-video/blob/main/SKILL.md) | Skill | 定位异常黑场、画面冻结或静音的可疑时间段 | 区分用户提供的扫描日志和真实扫描。 | 2026-12-28 |
+
+<a id="group-9"></a>
+
+## 办公与 App 自动化
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Anthropic DOCX](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md) | Skill | 参考 Word 文档处理与排版流程 | 用副本测试标题、编号和修订记录。 | 2026-12-27 |
+| [Anthropic XLSX](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md) | Skill | 参考表格分析、公式与校验流程 | 先定义口径，抽三行手算核对公式。 | 2026-12-27 |
+| [Anthropic PDF](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md) | Skill | 参考 PDF 提取与合并流程 | 先区分扫描件和文字层，再挑一页测试。 | 2026-12-27 |
+| [飞书妙记](https://www.feishu.cn/product/minutes) | 应用 | 将会议录音转为可复核的文字记录 | 在参会者知情同意后转录，对照原话核实负责人。 | 2026-12-27 |
+| [飞书 CLI](https://github.com/larksuite/cli) | 接口 | 让助手连接飞书业务功能 | 先用只读权限列出指定文档信息，写入另行确认。 | 2026-12-27 |
+| [Notion AI](https://www.notion.com/product/ai) | 应用 | 从团队资料提炼决策和任务 | 限定项目页面，要求每个决定附来源页。 | 2026-12-27 |
+| [WPS AI](https://www.wps.ai/) | 应用 | 办公文档、表格和演示辅助 | 用一份脱敏报告测试总结，逐项核对数字。 | 2026-12-27 |
+| [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot) | 应用 | 围绕办公材料生成摘要和草稿 | 先指定一份文件和收件人角色，检查遗漏再发送。 | 2026-12-27 |
+| [Google Workspace AI](https://workspace.google.com/solutions/ai/) | 应用 | 从邮件和文档整理工作进展 | 限定日期与文件范围，输出待回复事项。 | 2026-12-27 |
+| [n8n](https://n8n.io/) | 应用 | 编排跨应用工作流 | 先手动触发，从样例输入生成摘要，关闭外发节点。 | 2026-12-27 |
+| [Zapier AI](https://zapier.com/ai) | 应用 | 连接不同 App 的事件与操作 | 用测试记录跑通一次草稿流程，检查是否重复触发。 | 2026-12-27 |
+| [飞书站会工作流](https://github.com/larksuite/cli/blob/main/skills/lark-workflow-standup-report/SKILL.md) | Skill | 用当天会议与个人待办查找时间冲突和截止风险 | 先看同目录 shared.md。 | 2026-12-28 |
+| [GWS Gmail Triage](https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-triage/SKILL.md) | Skill | 按邮件摘要分流待回复事项和资讯 | 先读同目录 shared.md。 | 2026-12-28 |
+| [GWS Meeting Prep](https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-meeting-prep/SKILL.md) | Skill | 从会议详情中提取决策问题、参会角色和缺失材料 | 先读同目录 shared.md。 | 2026-12-28 |
+| [Google 官方 Workspace CLI](https://developers.google.com/workspace/guides/workspace-cli) | 指南 | 核对 Google 官方命令与认证说明 | 先确认安装的是官方 gwscli 还是社区 gws，两套命令按各自说明使用。 | 2026-12-28 |
+
+<a id="group-10"></a>
+
+## 学习与生活
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | Skill | 用 Agent 整理 Markdown 笔记和画布 | 先给三篇副本，检查双链和属性是否保留。 | 2026-12-27 |
+| [Khanmigo](https://www.khanmigo.ai/) | 应用 | 通过追问辅导概念和解题过程 | 先给自己的解法，请它只提示最早出错的一步。 | 2026-12-27 |
+| [Anki](https://apps.ankiweb.net/) | 配套 | 把模型生成的问答卡用于间隔复习 | 先导入五条 TSV，检查字段、编码和答案。 | 2026-12-27 |
+| [沉浸式翻译](https://immersivetranslate.com/zh-Hans/) | 应用 | 对照阅读网页、PDF 和字幕 | 固定术语译法，遇到否定或限定条件回读原文。 | 2026-12-27 |
+| [Goblin Tools](https://goblin.tools/) | 应用 | 把日常大任务拆成可以执行的小步 | 输入搬家或整理房间，按实际精力再细分第一步。 | 2026-12-27 |
+| [豆包](https://www.doubao.com/) | 应用 | 中文场景对话与口语练习 | 说明场景、水平和纠错节奏，每轮只练一句。 | 2026-12-27 |
+| [Kimi](https://www.kimi.com/) | 应用 | 用中文整理材料与备选方案 | 粘贴两份产品说明，按硬约束筛选并标出未知项。 | 2026-12-27 |
+| [HowToCook](https://github.com/Anduin2017/HowToCook) | 配套 | 给模型提供中文菜谱参考 | 选几份菜谱，按冰箱库存、厨具和人数合并采购单。 | 2026-12-27 |
+| [Hello Agents](https://github.com/datawhalechina/hello-agents) | 指南 | 中文智能体原理与实践课程 | 选一个最小案例，记录模型何时调用工具和停止。 | 2026-12-27 |
+| [Obsidian Bases](https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/obsidian-bases/SKILL.md) | Skill | 用 Obsidian Bases 维护课程阅读进度和复习队列 | 确认文件夹和属性类型。 | 2026-12-28 |
+
+<a id="group-11"></a>
+
+## Codex 与 Agent
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Codex Skills](https://developers.openai.com/codex/skills/) | 指南 | 了解项目技能的目录、触发和调用 | 先读本库的 SKILL.md，再从项目目录发起一次小任务。 | 2026-12-27 |
+| [AGENTS.md](https://developers.openai.com/codex/guides/agents-md/) | 指南 | 给项目保留稳定的协作规则 | 写清生成命令和验收方式，避免写入密钥。 | 2026-12-27 |
+| [Codex MCP](https://developers.openai.com/codex/mcp/) | 指南 | 把外部工具接入 Codex | 先核实服务端来源和权限范围，用只读查询测试。 | 2026-12-27 |
+| [Agent Skills 规范](https://agentskills.io/specification) | 指南 | 了解跨工具技能文件格式 | 检查目录名、触发描述、相对路径和依赖。 | 2026-12-27 |
+| [OpenAI Skills](https://github.com/openai/skills) | Skill | 查找 Codex 的技能示例与目录 | 先看仓库当前维护说明，按任务审阅单个技能。 | 2026-12-27 |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Skill | 参考技能结构、文档和创意工作流 | 逐项看依赖和授权，迁移时替换平台特有工具。 | 2026-12-27 |
+| [AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Skill | 检索机器学习研究与工程技能 | 只选当前实验相关的子技能，核对框架版本。 | 2026-12-27 |
+| [Superpowers](https://github.com/obra/superpowers) | Skill | 研究从需求澄清到测试的开发流程 | 先对小修复试用测试驱动步骤，检查是否改变全局行为。 | 2026-12-27 |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 接口 | 使助手按权限读取仓库与议题 | 限定仓库，先整理未关闭问题，不修改状态。 | 2026-12-27 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 接口 | 让 Agent 操作浏览器测试页面 | 先用测试页面核对表单和导航，避免连接私人登录态。 | 2026-12-27 |
+| [Dify](https://github.com/langgenius/dify) | 应用 | 搭建带知识检索的模型应用 | 用公开测试文档搭一条问答流程，加入无答案样例。 | 2026-12-27 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | 应用 | 集中管理模型对话和工具 | 在相同材料上比较两个模型，记录具体错误。 | 2026-12-27 |
+| [Ollama](https://github.com/ollama/ollama) | 代码 | 在本机运行支持的模型 | 按内存选择小模型，核实实际使用的是本地端点。 | 2026-12-27 |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 应用 | 给模型服务提供自托管对话界面 | 先连接测试端点，检查用户隔离和数据去向。 | 2026-12-27 |
+| [prompts.chat](https://github.com/f/prompts.chat) | Prompt库 | 按角色和任务浏览社区提示词 | 删去无关角色设定，补上自己的输入和验收条件。 | 2026-12-27 |
+| [LangGPT](https://github.com/langgptai/LangGPT) | Prompt库 | 参考中文结构化提示词 | 把高频任务写成目标、输入、约束、输出和示例。 | 2026-12-27 |
+| [提示工程指南](https://www.promptingguide.ai/zh) | 指南 | 查找中文提示技巧与概念 | 用同一测试集对比零样本与少样本提示。 | 2026-12-27 |
+| [交互式提示工程教程](https://github.com/anthropics/prompt-eng-interactive-tutorial) | 指南 | 用练习学习编写和调试提示词 | 先做输入分隔练习，检查引用材料有没有被当成指令。 | 2026-12-27 |
+| [Inspect Analyzing Logs](https://github.com/meridianlabs-ai/inspect-skills/blob/main/plugins/inspect-skills/skills/analyzing-logs/SKILL.md) | Skill | 定位模型评测中的失败样本、错误类型和预算差异 | 单日志先看样本事件，多日志按任务、样本、版本和预算对齐。 | 2026-12-28 |
+| [Promptfoo](https://www.promptfoo.dev/docs/getting-started/) | 代码 | 为不同提示词配置相同的输入与断言 | 先用少量脱敏案例设计精确匹配和格式检查，核对模型调用成本。 | 2026-12-28 |
+| [Inspect AI](https://inspect.aisi.org.uk/) | 代码 | 组织模型评测任务、评分器与运行日志 | 先检查任务定义和既有日志，区分任务失败、超时与评分错误。 | 2026-12-28 |
+
+<a id="group-12"></a>
+
+## 产品与用户研究
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Write Spec](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/write-spec/SKILL.md) | Skill | 把需求写成团队可讨论的规格 | 给出目标用户、失败路径和暂时不做的功能，检查是否可验收。 | 2026-12-28 |
+| [Roadmap Update](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/roadmap-update/SKILL.md) | Skill | 更新产品路线图与交付风险 | 给出三个里程碑及延期原因，标清哪些日期尚未承诺。 | 2026-12-28 |
+| [User Research](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/user-research/SKILL.md) | Skill | 围绕真实使用经历规划研究 | 先写一次失败操作的访谈提纲，避开诱导性问法。 | 2026-12-28 |
+| [Design Critique](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/design-critique/SKILL.md) | Skill | 审视交互界面与视觉层次 | 给出匿名截图和任务，要求按影响排序并指明所在位置。 | 2026-12-28 |
+| [PM Skills · 需求归类](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md) | Skill | 按用户问题归纳功能请求 | 保留请求编号，检查一个客户重复反馈是否影响排名。 | 2026-12-28 |
+| [PM Skills · 功能排序](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | Skill | 比较影响、投入与风险 | 设置一周可用工时，注明哪些工作量只是估计。 | 2026-12-28 |
+| [PM Skills · 假设排序](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) | Skill | 优先验证决定成败的假设 | 挑出证据最薄弱且后果最严重的一项，给出验证方法。 | 2026-12-28 |
+
+<a id="group-13"></a>
+
+## 市场与内容运营
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Marketing Skills · 页面文案](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md) | Skill | 撰写落地页和行动文案 | 提供产品限制与一个真实用户问题，避免捏造客户推荐。 | 2026-12-28 |
+| [Marketing Skills · 文案编辑](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copy-editing/SKILL.md) | Skill | 分轮检查卖点、具体性与语气 | 给出一段现有文案，只改表达，保留价格和承诺边界。 | 2026-12-28 |
+| [Marketing Skills · 搜索审查](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md) | Skill | 梳理页面被发现和索引的障碍 | 用自己站点的页面和导出数据，区分观测结果与推断。 | 2026-12-28 |
+| [Podcast Show Notes](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md) | Skill | 将录音转写变成节目简介和时间轴 | 给带时间码的转写，用原音频复核章节起点。 | 2026-12-28 |
+| [Email Newsletter Pro](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md) | Skill | 组织周期邮件的标题、预览和正文 | 列出读者和唯一行动目标，先看草稿，不发送。 | 2026-12-28 |
+
+<a id="group-14"></a>
+
+## 客户支持与销售
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Draft Response](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/draft-response/SKILL.md) | Skill | 拟客户问题回复 | 给脱敏来信和服务范围，确认没有许诺未知修复日期。 | 2026-12-28 |
+| [KB Article](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/kb-article/SKILL.md) | Skill | 从已解决工单沉淀帮助文档 | 提供症状与已验证办法，用新账号走一次操作。 | 2026-12-28 |
+| [Call Prep](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep/SKILL.md) | Skill | 准备客户沟通议题和待核实事项 | 先只给去标识化的会议记录，按实际授权接入相关工具。 | 2026-12-28 |
+
+<a id="group-15"></a>
+
+## 求职与团队协作
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Onboarding](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/onboarding/SKILL.md) | Skill | 规划新人第一周与后续目标 | 列出可用权限和导师安排，区分等待开通与可以先做的事项。 | 2026-12-28 |
+| [Interview Prep](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/interview-prep/SKILL.md) | Skill | 准备结构化面试的提问顺序 | 依据岗位任务设计追问和可观察的证据，人工评估。 | 2026-12-28 |
+| [Resume Writer](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/resume-writer/SKILL.md) | Skill | 根据经历草稿整理简历 | 给出真实职责与可核对的业绩，导出文档需相应文件工具。 | 2026-12-28 |
+
+<a id="group-16"></a>
+
+## 教学与课程设计
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Lesson Plan Builder](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md) | Skill | 设计单次课程及课堂反馈 | 给出先修知识、课时和人数，核对各环节用时总和。 | 2026-12-28 |
+| [Quiz Generator](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md) | Skill | 从易错概念设计干扰项与解析 | 提供一段教材和两个常见误解，检查每道题能否唯一作答。 | 2026-12-28 |
+| [Study System](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md) | Skill | 将教学大纲变成复习日程 | 填入考试日、可用时间与薄弱项，预留错题回访时间。 | 2026-12-28 |
+| [Productivity Teach](https://github.com/themusebook/skills/blob/ba1d289a171fecc0e9a5cab88f62cf14a5301acf/skills/productivity/teach/SKILL.md) | Skill | 围绕学习动机构建个人课程 | 在独立目录试用，先读将创建的学习档案说明。 | 2026-12-28 |
+
+<a id="group-17"></a>
+
+## 技术写作与本地化
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [GitHub · Documentation Writer](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md) | Skill | 按 Diátaxis 区分教程、操作、参考和解释 | 给出一项命令和受众，先决定读者想完成什么。 | 2026-12-28 |
+| [README i18n](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md) | Skill | 本地化项目说明并保留代码和链接 | 在副本中生成另一个语言版本，核对命令行参数。 | 2026-12-28 |
+| [i18next Localization](https://github.com/i18next/i18next-cli/blob/6b3cd1a7c41ae7b2ef60f2bb330d16379d6166eb/skills/i18next-localization/SKILL.md) | Skill | 处理应用翻译键和语言资源 | 需 i18next 工具链，先在测试分支检查缺失键和复数形式。 | 2026-12-28 |
+| [Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | Skill | 按界面指南检查网页实现 | 提供一个组件，复查键盘操作、语义和提示文案。 | 2026-12-28 |
+
+<a id="group-18"></a>
+
+## 数据工程与 SQL
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [DuckDB Query](https://github.com/duckdb/duckdb-skills/blob/44dfbbb414e54187964a2212eae28495f6ae21d9/skills/query/SKILL.md) | Skill | 查询本地表格和列式数据 | 安装 DuckDB 后先抽样看列类型，再统计去重前后的行数。 | 2026-12-28 |
+| [dbt Analytics Engineering](https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/using-dbt-for-analytics-engineering/SKILL.md) | Skill | 维护 dbt 模型、测试与文档 | 在开发环境指定目标模型，先看依赖范围再执行构建。 | 2026-12-28 |
+| [dbt 数据问答](https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md) | Skill | 从业务问题定位指标和模型 | 先问清活跃用户的时间窗口，使用只读账号核实口径。 | 2026-12-28 |
+| [BigQuery Basics](https://github.com/google/skills/blob/d2539b36e10eaa0bdf82cd317e7c2474e36b86a1/skills/cloud/bigquery-basics/SKILL.md) | Skill | 探索云端表结构并编写查询 | 需要云项目权限，先确认扫描量和费用限制。 | 2026-12-28 |
+
+<a id="group-19"></a>
+
+## 游戏设计与开发
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Designing Mini Games](https://github.com/abagames/agentic-gamedev-skills/blob/85d072d6237d8b4531fcdb31ca6fe3d413d11200/plugins/godot-mini-game-builder/skills/designing-mini-games/SKILL.md) | Skill | 设计原创小游戏规则与难度曲线 | 给定一个按键和一局时长，排查只按住就能通关的策略。 | 2026-12-28 |
+| [Godot Skill](https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/skill/godot/SKILL.md) | Skill | 围绕 Godot 项目执行开发任务 | 检查引擎版本，在空目录阅读并检查脚手架脚本再使用。 | 2026-12-28 |
+
+<a id="group-20"></a>
+
+## 旅行与日常规划
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [Interactive Trip Planner](https://github.com/XiangXuX/codex.skills/blob/9d73740143f2bde013af848c07250990e8e3d814/interactive-trip-planner/SKILL.md) | Skill | 分轮确认偏好和旅行路线 | 用虚构出发地和预算先试一日游，另查最新开放时间。 | 2026-12-28 |
+| [Travel Planner](https://github.com/auldsyababua/instructor-workflow/blob/92702083b86145c72775c7d031acc26890192896/skills/travel-planner/SKILL.md) | Skill | 按交通、预算和节奏组织行程 | 先指定每日步行上限，隐去证件和真实订单号。 | 2026-12-28 |
+| [Tour Report](https://github.com/pjt222/agent-almanac/blob/1e3697e34537ac0755a669ee0ec364f879b69163/skills/generate-tour-report/SKILL.md) | Skill | 用 Quarto 组织地图和逐日行程 | 输入脱敏地点与日期，配置 Quarto 后再生成 HTML。 | 2026-12-28 |

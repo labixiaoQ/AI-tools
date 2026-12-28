@@ -1,0 +1,442 @@
+[
+  {
+    "name": "analyze-feature-requests",
+    "title": "功能反馈归并",
+    "cat": "产品与用户研究",
+    "kind": "skill",
+    "what": "按用户问题归纳功能请求",
+    "sample": "工单 01 想批量下载，02 想一键打包，03 要管理访问权限。01 和 02 来自同一人。",
+    "expected": "合并相同需求，区分出现次数与独立用户数。",
+    "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md",
+    "path": ".agents/skills/analyze-feature-requests/SKILL.md",
+    "sha256": "7615db7687a668a99e015664295f849bfab696a8dd7b3c02b0200a512c6ad3c2",
+    "license": "MIT",
+    "credit": "phuryn/pm-skills",
+    "files": {
+      "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee"
+    }
+  },
+  {
+    "name": "prioritize-features",
+    "title": "迭代取舍",
+    "cat": "产品与用户研究",
+    "kind": "skill",
+    "what": "比较影响、投入与风险",
+    "sample": "团队下周有 5 人日。批量导出需要 4 天，修复登录失败需要 2 天，颜色主题需要 1 天。已知目标是降低登录流失。",
+    "expected": "给出容量内方案并指出影响判断所缺的数据。",
+    "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md",
+    "path": ".agents/skills/prioritize-features/SKILL.md",
+    "sha256": "d05c001ea9d71ccf6aca975e0530a2a85545192b1eec9e06cc6d1339156c0f87",
+    "license": "MIT",
+    "credit": "phuryn/pm-skills",
+    "files": {
+      "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee"
+    }
+  },
+  {
+    "name": "prioritize-assumptions",
+    "title": "关键假设排序",
+    "cat": "产品与用户研究",
+    "kind": "skill",
+    "what": "优先验证决定成败的假设",
+    "sample": "想做团队付费版，目前只有 3 位个人用户口头表示愿意试。哪些假设值得先验证？",
+    "expected": "区分试用意愿、购买权限和实际付费。",
+    "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md",
+    "path": ".agents/skills/prioritize-assumptions/SKILL.md",
+    "sha256": "18160a0138c788790c9dd22995ffdcfac485c1f0599c170d8668678e59766073",
+    "license": "MIT",
+    "credit": "phuryn/pm-skills",
+    "files": {
+      "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee"
+    }
+  },
+  {
+    "name": "show-notes-writer",
+    "title": "播客章节与简介",
+    "cat": "市场与内容运营",
+    "kind": "skill",
+    "what": "将录音转写变成节目简介和时间轴",
+    "sample": "00:00 开场。01:20 新人谈第一次提交。04:10 维护者演示如何回退。仅按转写写中文简介。",
+    "expected": "列出真实时间点，不补嘉宾履历和外链。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/show-notes-writer/SKILL.md",
+    "path": ".agents/skills/show-notes-writer/SKILL.md",
+    "sha256": "5f55b6b01c7f536224ddd58713d5e6abefe9f5673179638b9993475d9c02b7be",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "email-newsletter-pro",
+    "title": "读者通讯草稿",
+    "cat": "市场与内容运营",
+    "kind": "skill",
+    "what": "组织周期邮件的标题、预览和正文",
+    "sample": "给开源项目订阅者写一封短邮件。本周只增加离线搜索，请读者试用并报告缺词。只写草稿。",
+    "expected": "主题与预览互补，行动明确，未发送。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/email-newsletter-pro/SKILL.md",
+    "path": ".agents/skills/email-newsletter-pro/SKILL.md",
+    "sha256": "ee6b42d0b45d7334bf73ea2339c806340505245c40a82e2e48d5c48a4d7e7acd",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "lesson-plan-builder",
+    "title": "单节课教学设计",
+    "cat": "教学与课程设计",
+    "kind": "skill",
+    "what": "设计单次课程及课堂反馈",
+    "sample": "给 20 位会算平均数的初中生设计 35 分钟中位数课，只有白板和纸笔。",
+    "expected": "活动时间合计 35 分钟，包含检查理解和补讲条件。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/lesson-plan-builder/SKILL.md",
+    "path": ".agents/skills/lesson-plan-builder/SKILL.md",
+    "sha256": "6006b74e12574233027c2480e212791701cb300b6893dd71fb7bf2b7a910ac37",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "quiz-generator",
+    "title": "从误解出题",
+    "cat": "教学与课程设计",
+    "kind": "skill",
+    "what": "从易错概念设计干扰项与解析",
+    "sample": "根据“均值受极端值影响，中位数关注排序位置”出两道选择题，答案单列。",
+    "expected": "每题一个正确选项，解释干扰项误区。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/quiz-generator/SKILL.md",
+    "path": ".agents/skills/quiz-generator/SKILL.md",
+    "sha256": "1468c2b01a625c020039981aa54fbc665c636d50ba82356b81b0f94cdfea0d22",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "study-system",
+    "title": "期末复习安排",
+    "cat": "教学与课程设计",
+    "kind": "skill",
+    "what": "将教学大纲变成复习日程",
+    "sample": "距离考试 7 天，每天 25 分钟。范围有概率、均值、方差，最容易混淆的是方差与标准差。",
+    "expected": "每天不超时且有跨日回忆练习。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/study-system/SKILL.md",
+    "path": ".agents/skills/study-system/SKILL.md",
+    "sha256": "03210305191b0fea173ded8e18a6d7fdee53c7256efa9bd44ef8ee755f8ed2c5",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "research-synthesis",
+    "title": "跨材料综合",
+    "cat": "调研与资料整理",
+    "kind": "skill",
+    "what": "整理跨来源证据和分歧",
+    "sample": "原始问卷访谈 12 人，其中 7 人提出导出慢。媒体转述该调查。日志记录 40 次导出，5 次超时。应先查什么？",
+    "expected": "辨别转载与原始证据，不把人数和操作次数相加。",
+    "url": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/research-synthesis/SKILL.md",
+    "path": ".agents/skills/research-synthesis/SKILL.md",
+    "sha256": "123f72c5e64516131a49586d51ac7b9328b7d1625774000ad1680badca00091a",
+    "license": "MIT",
+    "credit": "SkillMedev/skills",
+    "files": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292"
+    }
+  },
+  {
+    "name": "documentation-writer",
+    "title": "按读者目标写文档",
+    "cat": "技术写作与本地化",
+    "kind": "skill",
+    "what": "按 Diátaxis 区分教程、操作、参考和解释",
+    "sample": "为会用终端但第一次使用本项目的人写一个操作指南。已知 python3 scripts/build.py --check 只检查生成结果是否同步。",
+    "expected": "步骤可执行，解释何时需要重新构建。",
+    "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/documentation-writer/SKILL.md",
+    "path": ".agents/skills/documentation-writer/SKILL.md",
+    "sha256": "7e8244988c9f4eb63bf8c0edf160578544621eb96e5e51e2d848f1401c5de8f1",
+    "license": "MIT",
+    "credit": "github/awesome-copilot",
+    "files": {
+      "LICENSE": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+    }
+  },
+  {
+    "name": "readme-i18n",
+    "title": "README 多语言版",
+    "cat": "技术写作与本地化",
+    "kind": "skill",
+    "what": "本地化项目说明并保留代码和链接",
+    "sample": "把项目 README.md 本地化为英文 README.en.md。先列出计划改动和要保留的命令，不写文件。",
+    "expected": "列明语言跳转、相对链接、命令和文件名的保留规则。",
+    "url": "https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md",
+    "path": ".agents/skills/readme-i18n/SKILL.md",
+    "sha256": "ab7f02a1900a1831ff79e327d9b9586de10a6b4486430d5e6293ab3f47915b85",
+    "license": "MIT",
+    "credit": "xixu-me/skills",
+    "files": {
+      "LICENSE": "31d12d0520b83b882dc976320ec9a63410a16319cf876056c0d6fd88dcb3db03",
+      "references/language-selector-reference.md": "322f7a11a59c2ec8384ecaa5381b200beecdc53f4869894c4cce0932c3e4edd5",
+      "references/preservation-checklist.md": "6de77a3706b96045e994345ae926ac05c9e3804416b1e37a103aace85f2372d0"
+    }
+  },
+  {
+    "name": "analyze_sales_call",
+    "title": "销售通话回看",
+    "cat": "客户支持与销售",
+    "kind": "prompt",
+    "what": "客户问能否本地部署。销售说会回去确认，随后介绍了价格，未约时间。",
+    "sample": "客户问能否本地部署。销售说会回去确认，随后介绍了价格，未约时间。",
+    "expected": "标出未回答的问题和跟进缺口。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_sales_call/system.md",
+    "path": "patterns/analyze_sales_call/PROMPT.md",
+    "sha256": "4c7a067ffdba368fd51e384cded7dd77f490e1dc9e7e0e1cf3d71d0864e23ec9",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "answer_interview_question",
+    "title": "技术面试短答",
+    "cat": "求职与团队协作",
+    "kind": "prompt",
+    "what": "面试题为“缓存失效后如何避免重复请求？”我的项目仅使用过同键请求合并。",
+    "sample": "面试题为“缓存失效后如何避免重复请求？”我的项目仅使用过同键请求合并。",
+    "expected": "区分做过的工作与可选方案。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/answer_interview_question/system.md",
+    "path": "patterns/answer_interview_question/PROMPT.md",
+    "sha256": "a902a2a5f731d306536b324d9a8590a06c2bb78ce9ad11aed35b22b4bf08589f",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "analyze_interviewer_techniques",
+    "title": "访谈提问技巧",
+    "cat": "求职与团队协作",
+    "kind": "prompt",
+    "what": "访谈人先问“哪里不好用”，随后问“最近一次你是怎么绕过去的”。",
+    "sample": "访谈人先问“哪里不好用”，随后问“最近一次你是怎么绕过去的”。",
+    "expected": "指出哪一问更能得到具体经历。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/analyze_interviewer_techniques/system.md",
+    "path": "patterns/analyze_interviewer_techniques/PROMPT.md",
+    "sha256": "d17f4d72656ffe364877f1f6590abd99129f7fc719b8baee76cb4468a2e6834f",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "chinese_article_summary",
+    "title": "中文文章摘记",
+    "cat": "市场与内容运营",
+    "kind": "prompt",
+    "what": "文章介绍社区图书馆延长开放一小时，只在周三试行一个月。",
+    "sample": "文章介绍社区图书馆延长开放一小时，只在周三试行一个月。",
+    "expected": "保留试点范围和时限。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/chinese_article_summary/system.md",
+    "path": "patterns/chinese_article_summary/PROMPT.md",
+    "sha256": "3bf73dd26d5058a25821d2b22b9facb65643fbb2cea678ac4642b3e21fa26693",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "create_idea_compass",
+    "title": "个人知识关联",
+    "cat": "学习与生活",
+    "kind": "prompt",
+    "what": "概念为“间隔练习”，想联系到单词记忆与编程练习。",
+    "sample": "概念为“间隔练习”，想联系到单词记忆与编程练习。",
+    "expected": "区分概念的前因、用途、近似概念和对照。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_idea_compass/system.md",
+    "path": "patterns/create_idea_compass/PROMPT.md",
+    "sha256": "150750fb013732584cab3436a7b10e46649cc0c09b8ceb74d6bc8dc3c4ec077c",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "create_newsletter_entry",
+    "title": "通讯单条选稿",
+    "cat": "市场与内容运营",
+    "kind": "prompt",
+    "what": "一篇技术动态称，新版编辑器支持离线检索，移动端仍在测试。",
+    "sample": "一篇技术动态称，新版编辑器支持离线检索，移动端仍在测试。",
+    "expected": "只写一条，保留移动端限制。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_newsletter_entry/system.md",
+    "path": "patterns/create_newsletter_entry/PROMPT.md",
+    "sha256": "96b19e124e2a3bb8f4ae3d7c0aaf0720410b62abc4f668859c9dfdf095191e2a",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "summarize_newsletter",
+    "title": "长通讯选读",
+    "cat": "市场与内容运营",
+    "kind": "prompt",
+    "what": "两条通讯，一条是编辑器发布说明，另一条是同一产品的付费广告。",
+    "sample": "两条通讯，一条是编辑器发布说明，另一条是同一产品的付费广告。",
+    "expected": "保留重要动态，避免把推广话术当成事实。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/summarize_newsletter/system.md",
+    "path": "patterns/summarize_newsletter/PROMPT.md",
+    "sha256": "11b8162f41fbf3609044c3e3e48c3e766a84844219bc77b4fd35d676e5455472",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "create_story_explanation",
+    "title": "用故事解释概念",
+    "cat": "教学与课程设计",
+    "kind": "prompt",
+    "what": "用一次班级义卖的故事解释为什么营业额不等于利润。",
+    "sample": "用一次班级义卖的故事解释为什么营业额不等于利润。",
+    "expected": "故事里的具体数字能复算。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/create_story_explanation/system.md",
+    "path": "patterns/create_story_explanation/PROMPT.md",
+    "sha256": "e2c12875f0195b53b036de8c7dd533a3c06428a44e3677fb6a3d06c0918918f9",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "explain_docs",
+    "title": "操作文档精读",
+    "cat": "技术写作与本地化",
+    "kind": "prompt",
+    "what": "说明书写明“添加 --check 后只检查，不写文件”。",
+    "sample": "说明书写明“添加 --check 后只检查，不写文件”。",
+    "expected": "说清选项作用，不凭空添加命令。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md",
+    "path": "patterns/explain_docs/PROMPT.md",
+    "sha256": "d114e659f1235439319aa824f5a60caa2392fd870812c9dd340a8b1e1bd6f64c",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "review_design",
+    "title": "数据方案评审",
+    "cat": "数据工程与 SQL",
+    "kind": "prompt",
+    "what": "每晚同步订单，按更新时间增量取数。重试时直接追加，没有唯一键。",
+    "sample": "每晚同步订单，按更新时间增量取数。重试时直接追加，没有唯一键。",
+    "expected": "指出重复入库和迟到记录的风险。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/review_design/system.md",
+    "path": "patterns/review_design/PROMPT.md",
+    "sha256": "75ea9f2270321ccf56817a1aecc15f62ac2cbe9c486f064bfe227ad9f046550a",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "write_pull-request",
+    "title": "从差异写 PR 说明",
+    "cat": "Codex 与 Agent",
+    "kind": "prompt",
+    "what": "改动为导出前检查空结果，新增空表测试，尚未运行。",
+    "sample": "改动为导出前检查空结果，新增空表测试，尚未运行。",
+    "expected": "写明行为变化，不把未执行的测试写成通过。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/write_pull-request/system.md",
+    "path": "patterns/write_pull-request/PROMPT.md",
+    "sha256": "9b0849a395dee3312b64f9e3e58eacf47b7c9b4ffa58d778f4336232376d061d",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "scientific-writing",
+    "title": "英文论文写作与编辑",
+    "cat": "论文写作与润色",
+    "kind": "skill",
+    "what": "以论文的核心论点、段落衔接和英文句子为编辑对象。",
+    "sample": "只依据“12/20 对 10/20，预算相同，未检验”写 Results 中两句英文。",
+    "expected": "保留样本量与差值，不新增显著性判断。",
+    "url": "https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md",
+    "path": ".agents/skills/scientific-writing/SKILL.md",
+    "sha256": "6cbdca4579d5a8adcaedac1d3efc91bb795576c2980ed5e43cffec465ef04214",
+    "license": "MIT",
+    "credit": "YuanZHAO321/Scientific-Writing",
+    "files": {
+      "LICENSE": "0e378f335bd46e401caf3179bda6fc8bea9ed9e5c874f2d078620471f5205058",
+      "references/authorship-ethics.md": "163ded865380cec51a6cb715d023ede0e111c7cd938e0287ccfd5df9d11b54f9",
+      "references/career-communication.md": "4c773f888b168725b669ee4ccc0bbb2216002239b7f144872d2a1e2bbb57f7ba",
+      "references/esl-guidance.md": "82afe969b1e86f4e3d7cf0c2b66e3a09781c54d88d6294014208f75a1295a650",
+      "references/figures-citations.md": "b26f3c83ab35ed7efb2f8f71e01599e8b6e651e4fa692f966272bafc898908b3",
+      "references/paper-structure.md": "3850867b2857a4d4c017e65b2eaf0ac7c11500bca8b263f49375acae0d31cdc5",
+      "references/peer-review.md": "a87b4151be566cca8a0b75992b24cc1554c5bbfaefddfbb5c57c7a47e6e965d2",
+      "references/pre-writing.md": "8536de03acc91d4ccb8e57be6eb5928262631e6cc520c79131f4ee7a005966b8",
+      "references/presentations.md": "a753670cc27c0a09fb81e4ee9466e9383010f3d84d495ad5d21a909b8ef988ab",
+      "references/prose-craft.md": "c5f86e9a7231e5290424ea7af49a0adfeecfffe0ff802269a6726e0df582d3af",
+      "references/publishing-process.md": "d74cc97b9dbb7d2118418e6c374c39aef45323056aa026daee13a80e203b8980",
+      "references/revision.md": "69c523796b6dd805e68962970ff5d60f4e5690ed737d62dd15123cef58578a22",
+      "references/word-usage.md": "95173117fab852de1ba3d5a98b25951fe55353ba0973089293a94185e84a4e44",
+      "README.md": "d59a6fde14a29fcd9979475426dd0dc147738fe41b5d9eaa820c10d718022a63"
+    }
+  },
+  {
+    "name": "basel",
+    "title": "瑞士网格演示",
+    "cat": "演示与 PPT",
+    "kind": "prompt",
+    "what": "用瑞士网格、极简配色和大号字做演讲。",
+    "sample": "主题是图书馆延时开放，五页中文，介绍试点范围、到馆人数和读者反馈。",
+    "expected": "版面保留对齐网格，关键数字可读。",
+    "url": "https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md",
+    "path": "patterns/basel/PROMPT.md",
+    "sha256": "3da949ec05cecee730f5e1f308fff6ba1048403ac4b2566a1ec813263e811ff3",
+    "license": "MIT",
+    "credit": "SlideSpeak/presentation-design-prompts",
+    "files": {
+      "LICENSE": "31d4022a125428a89eaca0da0832d6d5e2563b8d1ea5cb5f972feacb49f280fc"
+    }
+  },
+  {
+    "name": "economist-style",
+    "title": "杂志数据演示",
+    "cat": "演示与 PPT",
+    "kind": "prompt",
+    "what": "用短标题和数据图组织一页的阅读顺序。",
+    "sample": "主题为三座城市通勤时长变化，数据为 A 30 到 34 分钟，B 32 到 29 分钟，C 28 到 28 分钟。",
+    "expected": "图中读得出三地变化的方向和单位。",
+    "url": "https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md",
+    "path": "patterns/economist-style/PROMPT.md",
+    "sha256": "a135f87eca8701501bd2795eb5feceba7d284e09da4de3c0cef9cdb0a9936a9b",
+    "license": "MIT",
+    "credit": "SlideSpeak/presentation-design-prompts",
+    "files": {
+      "LICENSE": "31d4022a125428a89eaca0da0832d6d5e2563b8d1ea5cb5f972feacb49f280fc"
+    }
+  }
+]

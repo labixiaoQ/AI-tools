@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>AI 工具手册 · 工具、提示词与 Skill</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f2;color:#1c342f;font:15px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--green:#0f6552;--edge:#dde3da;--muted:#596e68}
+button,input{color:inherit;font:inherit}button,a{touch-action:manipulation}button{border:0;background:none;cursor:pointer}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #d78135;outline-offset:3px}.wrap{max-width:1460px;margin:auto;padding:0 5%}
+header{background:#103f36;color:#fff;padding:28px 0 35px}header .top,.hero,footer,.foot,.meta,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top{color:#deeee5;font-size:13px;letter-spacing:1px}.brand{display:flex;align-items:center;gap:10px;font-weight:650}svg{display:block;flex-shrink:0}
+#help{color:#ecf7e5;border:1px solid #7ba197;border-radius:30px;padding:5px 16px}#help:hover{background:#275448}
+.hero{margin-top:24px;gap:32px}h1{font-size:clamp(32px,3.4vw,49px);line-height:1.24;letter-spacing:-1.5px;margin:0 0 9px}.hero p{margin:0;color:#c3dbcd;font-size:14px}
+.search{width:48%;display:flex;align-items:center;background:white;color:#334640;padding:0 16px;gap:12px;border-radius:12px;box-shadow:0 4px 10px #09272024}
+.search:focus-within{box-shadow:0 0 0 3px #b9dd94}#q{min-width:0;outline:none;border:0;width:100%;font-size:16px;padding:17px 0;background:none}
+kbd{padding:1px 9px;border:1px solid var(--edge);border-radius:5px;color:var(--muted)}
+main.wrap{display:grid;grid-template-columns:212px minmax(0,1fr);gap:34px;margin:34px auto}
+aside{align-self:start;position:sticky;top:16px;max-height:calc(100vh - 24px);overflow:auto}
+.label{font-size:12px;letter-spacing:2px;color:var(--muted);padding:6px 12px 12px;font-weight:650}
+nav button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:8px;text-align:left;white-space:nowrap;font-size:14px;margin:1px 0}
+nav button small{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums;color:#597269}
+button:hover{background:#eaf0e9}nav [aria-pressed=true]{background:#dceadf;font-weight:650;color:#105745}
+#types{display:flex;flex-wrap:wrap;gap:7px}
+#types button{background:#fff;border:1px solid var(--edge);padding:6px 13px;border-radius:24px;font-size:13px}
+#types [aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}#types button:hover{border-color:var(--green)}
+.row{margin:24px 0 14px}.row h2{font-size:20px;margin:0;letter-spacing:-.3px}.row span{font-size:13px;color:var(--muted);font-weight:400;margin-left:10px}
+#reset{color:var(--green);font-size:13px;white-space:nowrap}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,295px),1fr));gap:15px}
+article{min-width:0;background:#fff;padding:20px;border:1px solid var(--edge);border-radius:12px;display:flex;flex-direction:column;overflow-wrap:anywhere;transition:border-color .15s}
+article:hover{border-color:#91b5a3}.meta{justify-content:start;gap:9px;color:var(--muted);font-size:12px}.tag{padding:2px 8px;border-radius:5px;font-weight:650;color:#145849;background:#e2f1e8}
+[data-type="提示词"] .tag,[data-type="Prompt库"] .tag{color:#924e1b;background:#fff0d9}
+[data-type*="Skill"] .tag{color:#4d4692;background:#eeebff}
+[data-type="接口"] .tag,[data-type="代码"] .tag{color:#325889;background:#e5f1fc}
+h3{font-size:18px;margin:13px 0 6px;line-height:1.4}article p{margin:0;font-size:14px}
+.tip{font-size:13px;margin:7px 0 0;color:var(--muted)}.foot{border-top:1px solid #edf0eb;padding-top:13px;color:var(--muted);font-size:12px}
+.space{flex:1;min-height:18px}.foot a,.foot button{white-space:nowrap;font-size:13px;color:var(--green);font-weight:650;padding:2px 0}.foot button:hover{background:none;text-decoration:underline}
+.foot span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#empty{padding:42px 0;color:var(--muted)}
+footer.wrap{font-size:13px;color:var(--muted);margin:35px auto 50px;justify-content:start}
+dialog{border:1px solid var(--edge);border-radius:16px;padding:25px 28px;width:min(610px,94vw);max-height:86vh;color:#203b33}
+dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .row{margin:0 0 15px}#body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}#close{font-size:24px}
+#copy{background:var(--green);color:white;padding:9px 20px;border-radius:8px;margin-top:18px}#message{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#133f35;color:white;border-radius:10px;padding:10px 18px}
+@media(max-width:950px){main.wrap{grid-template-columns:1fr;gap:16px;margin-top:18px}aside{position:static;max-height:none}nav{display:flex;gap:6px;overflow:auto;padding-bottom:8px}nav button{background:#e9eee8;width:auto}nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--green)}.label{display:none}.hero{align-items:stretch;flex-direction:column;gap:20px}.search{width:100%}header{padding:18px 0 24px}.hero{margin-top:18px}kbd{display:none}.row{margin-top:16px}#types button{padding:5px 11px}}
+@media(max-width:550px){.wrap{padding:0 4%}.hero p{font-size:13px}article{padding:17px}.row h2{font-size:17px}footer.wrap{align-items:start}#types{gap:5px}}
+.cmd{display:block;color:#4f6a60;font:12px/1.5 ui-monospace,monospace;margin-top:10px;word-break:break-word}
+[data-type="上游 Prompt"] .tag{background:#fff0d9;color:#924e1b}
+.foot{flex-wrap:wrap}.foot button{font-size:13px}
+#body{font-size:15px}dialog h4{margin-bottom:6px;font-size:14px;color:#396156}
+#try{color:var(--green);margin:6px 0 4px;background:#eaf3ed;padding:10px 14px;border-radius:9px;font-weight:600}
+#raw{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}summary{cursor:pointer;font-size:14px;color:var(--green);font-weight:600}
+#raw pre, #body pre{background:#f4f6f3;padding:14px;white-space:pre-wrap;font:14px/1.65 system-ui;overflow-wrap:anywhere;border-radius:8px;margin:6px 0}
+#body small{color:var(--muted);display:block;font-size:12px;margin-top:18px}
+#types #latest{color:#804515;background:#fff4e1;border-color:#ecd3b1}
+#types #latest[aria-pressed=true]{background:#894d1b;color:white;border-color:#894d1b}
+.new{margin-left:auto;color:#8c4c14;font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="brand"><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#c4ef99" stroke-width="2.4" stroke-linejoin="round"><path d="M2 7 15 1 28 7 15 13Z" fill="#c4ef99"/><path d="M2 13 15 19 28 13M2 19 15 25 28 19"/></svg>工作 · 学习 · 生活</div><button id="help">使用说明</button></div>
+<div class="hero"><div><h1>AI Tools · 工具手册</h1><p id="stats"></p></div>
+<label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索工具、任务或提示词" placeholder="搜索课件、简历、SQL、PPT…"><kbd>/</kbd></label></div>
+</div></header>
+<main class="wrap"><aside><div class="label">按任务浏览</div><nav id="cats" aria-label="任务分类"></nav></aside>
+<section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div><div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
+<div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
+<footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
+<dialog id="dialog" aria-labelledby="title"><div class="row"><h2 id="title"></h2><button aria-label="关闭" id="close">×</button></div><div id="body"></div><button id="copy">复制</button></dialog>
+<div id="message" role="status" hidden></div>
+<script>
+'use strict';
+const items=__ITEMS__;
+const $=id=>document.getElementById(id);
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e};
+const button=(label,fn)=>{const b=el('button',label);b.onclick=fn;return b};
+const cats=['全部任务',...new Set(items.map(i=>i.cat))];
+const types=['全部类型','本地 Skill',...(items.some(i=>i.kind==='上游 Prompt')?['上游 Prompt']:[]),'提示词',...new Set(items.filter(i=>!i.copy).map(i=>i.kind))];
+let cat=cats[0],type=types[0],timer,recentOnly=false;
+$('latest').onclick=()=>{recentOnly=!recentOnly;render()};
+const count=fn=>items.filter(fn).length;
+$('stats').textContent=count(i=>i.source)+' 个本地 Skill　·　'+count(i=>i.copy&&!i.source)+' 条提示词　·　'+count(i=>!i.copy)+' 个外部条目';
+function detail(title,body,copy,label='复制提示词'){
+  $('title').textContent=title;$('body').textContent=body;
+  $('copy').hidden=!copy;$('copy').textContent=label;
+  $('copy').onclick=()=>clip(copy);
+  if(!$('dialog').open)$('dialog').showModal();
+  $('dialog').scrollTop=0;
+}
+function guide(i){
+  const code=i.source?'查看入口 SKILL.md':'查看提示词原文';
+  detail(i.title,'');
+  const body=$('body'), raw=el('details','');raw.id='raw';
+  const copySample=button('复制 Codex 案例',()=>clip(i.call,copySample));copySample.id='try';
+  body.append(el('h4','使用方法'),el('div',i.method),el('h4','在本项目中试用'),el('pre',i.call),
+              copySample,el('h4','验收要点'),el('div',i.expected),el('small',i.origin));
+  if(i.upstream){
+    const a=el('a','查看上游原文 ↗');a.href=i.upstream;a.target='_blank';a.rel='noopener noreferrer';
+    body.append(document.createElement('br'),a);
+  }
+  if(i.paired){
+    const a=i.paired,link=el('a','对照实验 · 查看三道题的两组答案 ↗');
+    link.href='reports/技能对比实验.html#'+a.name;link.target='_blank';link.rel='noopener noreferrer';
+    body.append(el('h4','初次对照 · '+a.tag+' · '+a.action),el('div','首轮无技能 → 原版技能　'+a.score.join(' → ')+' / 9'),el('p',a.advice),link);
+  }
+  if(i.audit){
+    const a=i.audit, evidence=el('details','');
+    body.append(el('h4','单例实测 · 2026-12-28'),el('div','首轮'+a.first+'。'+a.note));
+    evidence.append(el('summary','查看本题最新回答与文件'),el('pre',a.answer));
+    for(const name of [...a.files,'meta.json']){
+      const link=el('a',name==='meta.json'?'查看题目与运行记录':name);
+      link.href=a.folder+name;link.target='_blank';link.rel='noopener';
+      evidence.append(link,document.createElement('br'));
+    }
+    body.append(evidence);
+  }
+  const copyRaw=button(i.source?'复制入口文件':'复制提示词原文',()=>clip(i.source||i.copy,copyRaw));
+  raw.append(el('summary',code),el('pre',i.source||i.copy),copyRaw);body.append(raw);
+  if(i.guide)body.append(el('small','本地说明文件　'+i.guide));
+  if(i.url)body.append(el('small','技能入口　'+i.url));
+}
+async function clip(value,target){
+  try{
+    await navigator.clipboard.writeText(value);
+    if($('dialog').open){(target||$('copy')).textContent='已复制';return}
+    clearTimeout(timer);$('message').textContent='已复制到剪贴板';$('message').hidden=false;
+    timer=setTimeout(()=>$('message').hidden=true,1800)
+  }catch{
+    detail('请手动复制以下内容',value);
+    const sel=window.getSelection();sel.removeAllRanges();sel.selectAllChildren($('body'));
+  }
+}
+$('close').onclick=()=>$('dialog').close();
+$('help').onclick=()=>detail('如何使用这本手册',[
+  '「本轮新增」可与任务、类型和关键词一起筛选。案例中的预期结果供试用时核对。',
+  '可以离线搜索，打开外部来源需要联网。按 / 聚焦搜索框，多个关键词用空格分开。手机上可横向滑动任务栏。',
+  '提示词 · 查看全文或直接复制，替换【】中的内容。需要联网或读文件时请使用有对应能力的助手。',
+  '本地 Skill · 查看并复制完整 SKILL.md。配套目录已放在 .agents/skills/ 下。在本项目中打开 Codex CLI 或 IDE，确认技能可见后再复制调用示例。单独转发这个网页不会安装技能。',
+  '上游 Prompt · 选自原项目的文本，点「用法与案例」可复制中文调用示例。案例仅为演示输入。',
+  'Skill 和 Prompt库 · 由外部项目提供。阅读依赖、脚本、权限和许可证后再使用。应用可以从产品入口了解，接口和代码通常需要配置，配套指可与模型搭配的工具或资料。',
+  '日期代表来源查阅时间。收录不等于实测、免费或兼容所有模型。请勿直接上传未获授权的材料。'
+].join('\n\n'));
+for(const name of cats){
+  const b=button(name,()=>{cat=name;render()});b.append(el('small',count(i=>name===cats[0]||name===i.cat)));$('cats').append(b)
+}
+const displayNames={'提示词':'原创 Prompt','Skill':'外部 Skill','Prompt库':'外部 Prompt 库'};
+for(const name of types)$('types').append(button(displayNames[name]||name,()=>{type=name;render()}));
+function card(i){
+  const box=el('article','');box.dataset.type=i.kind;
+  const meta=el('div','','meta');meta.append(el('span',i.kind,'tag'),el('span',i.cat));
+  if(i.recent)meta.append(el('span','新增','new'));
+  box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
+  if(i.source)box.append(el('code',i.call.split(' ')[0],'cmd'));
+  if(i.kind==='上游 Prompt')box.append(el('p',i.origin.split(' · ')[0],'tip'));
+  if(i.tip)box.append(el('p',i.tip,'tip'));
+  const foot=el('div','','foot');
+  if(i.copy){
+    foot.append(button('用法与案例',()=>guide(i)),
+                button(i.source?'复制调用示例':'复制提示词',()=>clip(i.copy)));
+  }else{
+    const u=new URL(i.url);
+    const a=el('a','查看来源 ↗');a.href=i.url;a.target='_blank';a.rel='noopener noreferrer';
+    a.setAttribute('aria-label','查看来源 '+i.title);
+    const site=el('span',u.hostname==='github.com'?u.pathname.split('/')[1]:u.hostname.replace(/^www\./,''));
+    site.title=i.url;foot.append(site,el('span',i.date),a)
+  }
+  box.append(el('div','','space'),foot);return box
+}
+const normal=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
+const aliases={
+ '论文写作与润色':'论文润色 论文写作 学术写作 改稿',
+ '文献检索与综述':'文献调研 文献搜索 找论文 综述',
+ '科研绘图与数据':'画图 论文画图 科研画图 数据可视化',
+ '流程图与白板':'画图 画流程图 架构图',
+ '图像生成与设计':'画图 生图 绘画 绘图 文生图 图片生成',
+ '演示与 PPT':'幻灯片 做PPT 汇报',
+ '视频与音频':'视频生成 做视频',
+ 'Codex 与 Agent':'智能体 harness'
+};
+const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
+function render(){
+  [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
+  $('latest').setAttribute('aria-pressed',recentOnly);
+  [...$('types').children].slice(1).forEach((b,n)=>b.setAttribute('aria-pressed',types[n]===type));
+  const terms=$('q').value.trim().split(/\s+/).map(normal);
+  const hits=items.filter((i,n)=>(!recentOnly||i.recent)&&(cat===cats[0]||cat===i.cat)&&(type===types[0]||i.kind===type)
+    &&terms.every(t=>index[n].includes(t)));
+  [...$('cats').children].forEach((b,n)=>{
+    b.querySelector('small').textContent=items.filter((i,j)=>(!recentOnly||i.recent)
+      &&(!n||i.cat===cats[n])&&(type===types[0]||i.kind===type)&&terms.every(t=>index[j].includes(t))).length;
+  });
+  $('heading').textContent=recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
+  $('empty').hidden=hits.length>0;
+  if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
+  $('grid').replaceChildren(...hits.map(card));
+}
+$('reset').onclick=()=>{recentOnly=false;cat=cats[0];type=types[0];$('q').value='';$('cats').scrollLeft=0;render()};
+$('q').oninput=render;
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog').open&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
+render();
+</script>
+</body>
+</html>
