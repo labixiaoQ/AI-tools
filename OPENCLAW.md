@@ -1,6 +1,8 @@
 # OpenClaw 早期技能与使用案例
 
-[在线查早期 66 个案例](https://labixiaoq.github.io/AI-tools/?via=early) · [52 个早期内置](https://labixiaoq.github.io/AI-tools/?via=bundled) · [14 个 ClawHub 社区技能](https://labixiaoq.github.io/AI-tools/?via=earlyhub) · [54 份可复制原文](https://labixiaoq.github.io/AI-tools/?via=earlycopy) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)
+> 本文为历史调研档案，保留原始统计和试用记录。当前展示的条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。
+
+[早期案例](https://labixiaoq.github.io/AI-tools/?via=early) · [早期内置](https://labixiaoq.github.io/AI-tools/?via=bundled) · [早期 ClawHub](https://labixiaoq.github.io/AI-tools/?via=earlyhub) · [可复制原文](https://labixiaoq.github.io/AI-tools/?via=earlycopy) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)
 
 在主站搜 OpenClaw、Open Claw、Clawdbot、Moltbot 或小龙虾。想试试它能不能解决手头的问题，点「用法与案例」复制中文输入。已下载仓库时，可在根目录用「复制 Codex 调用」让它先读对应文件。需要运行外部程序的任务还要单独准备环境和授权。
 

@@ -1,5 +1,6 @@
 """Build the offline page and Markdown catalogue from local sources. Python 3.9+."""
 import argparse
+import curation
 import hashlib
 from library import build_library, provenance, social_guide
 import github_stats
@@ -47,22 +48,7 @@ def resources():
         yield dict(cat=cat, kind=kind, title=title, url=url, what=what, tip=tip, date=date)
 
 
-def catalogue(tools, cats):
-    lines = ["# AI 工具与资源目录", "",
-             f"共 {len(tools)} 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。",
-             "", "[使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)", ""]
-    for i, cat in enumerate(cats, 1):
-        lines.append(f"- [{cat}](#group-{i})")
-    for i, cat in enumerate(cats, 1):
-        lines.extend(["", f'<a id="group-{i}"></a>', "", f"## {cat}", "",
-                      "| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |", "|---|---|---|---|---|"])
-        for t in tools:
-            if t['cat'] == cat:
-                lines.append("| [{title}]({url}) | {kind} | {what} | {tip} | {date} |".format(**t))
-    return "\n".join(lines) + "\n"
-
-
-COMMON_FILES = ["CLAWHUB.md", "data/clawhub-files.json", "openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
+COMMON_FILES = ["data/curation.tsv", "scripts/curation.py", "CLAWHUB.md", "data/clawhub-files.json", "openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
                 "packs/openclaw/bundled/LICENSE", "packs/openclaw/bundled/skill-creator/license.txt", "packs/openclaw/hub/LICENSE",
                 "scripts/fieldnotes.py", "data/fieldnotes.json", "data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
@@ -159,7 +145,7 @@ def main():
             if r and r["entry"]==hashlib.sha256(item['source'].encode()).hexdigest():
                 item["paired"]=dict(r,name=name)
     items = local + tools
-    payload = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    cards = curation.curate(items)
     template = read("scripts/template.html")
     check(template.count("__ITEMS__") == 1, "模板缺少数据占位符")
     delivery = ROOT/"experiments/deliverables"
@@ -171,8 +157,7 @@ def main():
     fresh = ROOT/"reports/原版技能盲评.html"
     if not base_only and fresh.is_file():
         template = template.replace('<section><p style="margin:0 0 16px">','<section><p style="margin:0 0 16px"><a style="color:#176147;font-weight:700" href="reports/原版技能盲评.html">原版 Skill 与 Prompt 盲评 ↗</a>　')
-    outputs.update({"index.html": template.replace("__ITEMS__", payload),
-               "CATALOG.md": catalogue(tools, cats)})
+    outputs.update(curation.publish(cards,cats,template))
     for filename, content in outputs.items():
         dest = ROOT / filename
         if args.check:
@@ -219,10 +204,9 @@ def main():
         pages["FIELDNOTES.md"] = fieldnotes.report(starter+tools, cats)
         pages["GLOBAL.md"] = social_guide(starter+tools, cats)
         pages["COMMUNITY.md"] = community_guide(starter,tools,cats)
-        data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")
-        pages["index.html"] = portable_template.replace("__ITEMS__", data)
+        pages.update(curation.publish(curation.curate(starter+tools),cats,portable_template))
         files = COMMON_FILES + ["PROMPTS.md", "data/resources.tsv", "data/skills.tsv", "data/local-cases.tsv",
-                 "scripts/build.py", "scripts/library.py", "scripts/template.html", "CATALOG.md",
+                 "scripts/build.py", "scripts/library.py", "scripts/template.html",
                  *(t["url"] for t in starter if t.get("source"))]
         pages["README.md"] = read("README.md").split("<!-- LOCAL -->")[0].rstrip()+"\n"
         with zipfile.ZipFile(ROOT/"AI-toolkit.zip", "w", zipfile.ZIP_DEFLATED) as z:
@@ -230,7 +214,7 @@ def main():
                 z.write(ROOT/f, "AI-toolkit/"+f)
             for f,s in pages.items():
                 z.writestr("AI-toolkit/"+f,s)
-    print({"外部资源":len(tools), **{k:sum(i["kind"]==k for i in local)
+    print({"精选":sum(c["section"]=="main" for c in cards), "工具导航":sum(c["section"]=="tools" for c in cards), "外部来源记录":len(tools), **{k:sum(i["kind"]==k for i in local)
               for k in ("本地 Skill","按需 Skill","上游 Prompt","提示词")}})
 
 

@@ -23,9 +23,6 @@ aside{align-self:start;position:sticky;top:16px;max-height:calc(100vh - 24px);ov
 nav button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:8px;text-align:left;white-space:nowrap;font-size:14px;margin:1px 0}
 nav button small{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums;color:#597269}
 button:hover{background:#eaf0e9}nav [aria-pressed=true]{background:#dceadf;font-weight:650;color:#105745}
-#types{display:flex;flex-wrap:wrap;gap:7px}
-#types button{background:#fff;border:1px solid var(--edge);padding:6px 13px;border-radius:24px;font-size:13px}
-#types [aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}#types button:hover{border-color:var(--green)}
 .row{margin:24px 0 14px}.row h2{font-size:20px;margin:0;letter-spacing:-.3px}.row span{font-size:13px;color:var(--muted);font-weight:400;margin-left:10px}
 #reset{color:var(--green);font-size:13px;white-space:nowrap}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,295px),1fr));gap:15px}
@@ -43,7 +40,7 @@ footer.wrap{font-size:13px;color:var(--muted);margin:35px auto 50px;justify-cont
 dialog{border:1px solid var(--edge);border-radius:16px;padding:25px 28px;width:min(610px,94vw);max-height:86vh;color:#203b33}
 dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .row{margin:0 0 15px}#body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}#close{font-size:24px}
 #copy{background:var(--green);color:white;padding:9px 20px;border-radius:8px;margin-top:18px}#message{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#133f35;color:white;border-radius:10px;padding:10px 18px}
-@media(max-width:950px){main.wrap{grid-template-columns:1fr;gap:16px;margin-top:18px}aside{position:static;max-height:none}nav{display:flex;gap:6px;overflow:auto;padding-bottom:8px}nav button{background:#e9eee8;width:auto}nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--green)}.label{display:none}.hero{align-items:stretch;flex-direction:column;gap:20px}.search{width:100%}header{padding:18px 0 24px}.hero{margin-top:18px}kbd{display:none}.row{margin-top:16px}#types button{padding:5px 11px}}
+@media(max-width:950px){main.wrap{grid-template-columns:1fr;gap:16px;margin-top:18px}aside{position:static;max-height:none}nav{display:flex;gap:6px;overflow:auto;padding-bottom:8px}nav button{background:#e9eee8;width:auto}nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--green)}.label{display:none}.hero{align-items:stretch;flex-direction:column;gap:20px}.search{width:100%}header{padding:18px 0 24px}.hero{margin-top:18px}kbd{display:none}.row{margin-top:16px}}
 @media(max-width:550px){.wrap{padding:0 4%}.hero p{font-size:13px}article{padding:17px}.row h2{font-size:17px}footer.wrap{align-items:start}#types{gap:5px}}
 .cmd{display:block;color:#4f6a60;font:12px/1.5 ui-monospace,monospace;margin-top:10px;word-break:break-word}
 [data-type="上游 Prompt"] .tag{background:#fff0d9;color:#924e1b}
@@ -54,8 +51,6 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 #raw{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}summary{cursor:pointer;font-size:14px;color:var(--green);font-weight:600}
 #raw pre, #body pre{background:#f4f6f3;padding:14px;white-space:pre-wrap;font:14px/1.65 system-ui;overflow-wrap:anywhere;border-radius:8px;margin:6px 0}
 #body small{color:var(--muted);display:block;font-size:12px;margin-top:18px}
-#types #latest{color:#804515;background:#fff4e1;border-color:#ecd3b1}
-#types #latest[aria-pressed=true]{background:#894d1b;color:white;border-color:#894d1b}
 .new{margin-left:auto;color:#8c4c14;font-size:12px}
 #signals{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
 #signals select,#signals button{font:inherit;font-size:13px;line-height:1.5;color:#144e40;border:1px solid #cbdad2;background:white;border-radius:8px;padding:7px 10px;min-height:37px;max-width:100%}
@@ -75,8 +70,6 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 .origin:hover{text-decoration:none}.origin:hover span{text-decoration:underline}
 #body .origin{font-size:14px;margin-top:16px}
 #legend a{display:inline-block;margin-right:8px}.signal{margin-top:8px}
-@media(max-width:550px){#stats{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 20px}#stats span{white-space:nowrap}}
-@media(min-width:551px){#stats span+span::before{content:"　·　"}}
 .discussion{font-size:13px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
 #body .discussion{color:inherit;font-size:inherit}
 #body .discussion a{font-size:14px}
@@ -87,11 +80,56 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 .fieldinfo{font-size:12px;color:#176147;margin-top:9px;font-weight:600}
 #body #direct{background:var(--green);color:white}
 #body #direct:hover{background:#103f36}
-.clawnav{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;background:#e8f1e5;border-radius:9px;margin:12px 0 0;padding:9px 14px;font-size:14px}
-.clawnav a{font-weight:600}.risk{color:#914412;font-size:14px}#body a:not(.origin){text-decoration:underline;text-underline-offset:3px}
-.clawnav.archive{margin-top:4px;background:none;font-size:13px;padding-top:2px;padding-bottom:2px}
+.risk{color:#914412;font-size:14px}#body a:not(.origin){text-decoration:underline;text-underline-offset:3px}
 #body #invoke{background:var(--green);color:white}
 #body a{overflow-wrap:anywhere}#body p{margin:.55em 0}#heading{flex-wrap:wrap}
+/* Two destinations, with a shared query and independent results. */
+header{padding:24px 0 0}
+.hero{margin:25px 0 23px}
+#stats{display:block}
+#sections{display:flex;align-items:center;gap:28px;overflow-x:auto}
+#sections a{display:flex;gap:8px;align-items:center;color:#c2d6cc;font-size:15px;white-space:nowrap;padding:8px 0 13px;font-weight:600;border-bottom:3px solid transparent}
+#sections a[aria-current=page]{color:white;border-color:#c4ef99}
+#sections a:hover{color:#fff;text-decoration:none}
+#sections a:focus-visible{outline-offset:-1px}
+#sections span{font-size:12px;font-weight:550;border-radius:12px;padding:1px 8px;background:#29574d;color:#e9f1ec;font-variant-numeric:tabular-nums}
+#sections [aria-current] span{background:#c4ef99;color:#163e32}
+#signals{margin:0;gap:8px}
+#signals #latest{color:#285348}
+#signals #latest[aria-pressed=true]{background:#deeee5;border-color:#75a591}
+#topics{font-size:13px;margin-top:12px;color:var(--muted)}
+#topics summary{width:fit-content}
+#topics a{display:inline-block;margin:6px 12px 0 0}
+#topics a:hover{text-decoration:underline}
+#jump{margin-left:auto;font-weight:600;font-size:13px}
+#jump[hidden],#sections [hidden]{display:none}
+.row{margin:18px 0 14px}
+#empty{padding:20px 0}
+#reset{padding:3px 0}
+#heading{overflow-wrap:anywhere}
+article .picker{display:flex;align-items:center;gap:7px;margin-bottom:10px;background:#edf5ee;padding:6px 8px;border-radius:7px;min-width:0}
+.picker span{font-size:12px;color:#426457;white-space:nowrap}
+.picker select{flex:1;min-width:0;max-width:100%;background:transparent;border:0;font:600 13px/1.5 system-ui;color:#125841;cursor:pointer;padding:3px 0}
+article .alias{color:var(--green);font-size:12px;margin:8px 0 0}
+#body .another{margin:6px 0 0 0;background:#eaf3ed;color:var(--green);padding:6px 12px;border-radius:7px}
+#body .also{border-left:3px solid #a6c7ab;padding:0 0 0 12px}
+#body .also h4{margin-top:12px}
+#grid[data-view="tools"] article{border-top:3px solid #85b29e}
+#grid[data-view="tools"] h3{font-size:19px}
+#grid[data-view="tools"] .foot a{padding:6px 12px;background:#eaf3ed;border-radius:7px}
+#grid[data-view="tools"] .foot{padding-top:10px}
+@media(max-width:760px){
+ #signals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #signals #via{grid-column:1/-1;grid-row:2}
+ #signals>*{min-width:0}
+ .row{flex-wrap:wrap;gap:8px}#jump{order:3;width:100%}
+ #sections{gap:16px}#sections a{font-size:14px;padding-bottom:10px}
+ .hero{margin:18px 0;gap:16px}header{padding-top:16px}
+ #grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,268px),1fr))}
+ #heading{font-size:18px}
+}
+
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -99,19 +137,22 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 <div class="top"><div class="brand"><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#c4ef99" stroke-width="2.4" stroke-linejoin="round"><path d="M2 7 15 1 28 7 15 13Z" fill="#c4ef99"/><path d="M2 13 15 19 28 13M2 19 15 25 28 19"/></svg>工作 · 学习 · 生活</div><div class="links"><a href="https://github.com/labixiaoQ/AI-tools" rel="noopener noreferrer" target="_blank">GitHub ↗</a><button id="help">使用说明</button></div></div>
 <div class="hero"><div><h1>AI Tools · 工具手册</h1><p id="stats"></p></div>
 <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索工具、任务或提示词" placeholder="搜索课件、简历、SQL、PPT…"><kbd>/</kbd></label></div>
-</div></header>
+<div id="sections" role="navigation" aria-label="切换目录"></div></div></header>
 <main class="wrap"><aside><div class="label">按任务浏览</div><nav id="cats" aria-label="任务分类"></nav></aside>
-<section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div>
+<section><div id="types"></div>
 <div id="signals" role="group" aria-label="按仓库与社区出处筛选">
+<select id="kind" aria-label="类型"><option value="">全部类型</option></select>
+<button id="latest" aria-pressed="false">本轮新增</button>
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
-<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="focus">ClawHub · 本轮选用</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有案例验证</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="focus">ClawHub · 专题</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有检查记录</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
-<div class="clawnav"><b>ClawHub</b><a href="?via=hubpick">优先试用 10 项</a><a href="?via=focus">按下载量看 36 项</a><a href="?via=hubdirect">Codex 直接读原文</a><a href="?via=voices">社区反馈</a><a href="?via=hubtests">案例与验证</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/CLAWHUB.md" target="_blank" rel="noopener noreferrer">筛选依据 ↗</a></div>
-<div class="clawnav archive"><b>OpenClaw</b><a href="?via=openclaw">92 个用法与案例</a><a href="?via=clawcopy">72 份可复制原文</a><a href="openclaw.html">检索早期 3,002 条记录 →</a></div>
+<details id="topics"><summary>专题入口与来源说明</summary>
+<a href="?via=field">多帖讨论与原文</a><a href="?via=hubpick">ClawHub 优先试用</a><a href="?via=openclaw">OpenClaw</a><a href="?via=hubtests">案例检查记录</a><a href="openclaw.html">早期历史索引</a>
 <p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择「多帖讨论」可复制原文、查看用户反馈。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
-<div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
-<div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
+</details>
+<div class="row"><h2 id="heading" aria-live="polite"></h2><a id="jump" hidden></a><button id="reset">清除筛选</button></div>
+<div id="grid"></div><div id="empty" hidden>当前目录没有匹配项。试试切换目录或清除筛选。</div></section></main>
 <footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
 <dialog id="dialog" aria-labelledby="title"><div class="row"><h2 id="title"></h2><button aria-label="关闭" id="close">×</button></div><div id="body"></div><button id="copy">复制</button></dialog>
 <div id="message" role="status" hidden></div>
@@ -121,15 +162,28 @@ const items=__ITEMS__;
 const $=id=>document.getElementById(id);
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e};
 const button=(label,fn)=>{const b=el('button',label);b.onclick=fn;return b};
+const parts=root=>[root,...(root.variants||[])];
+const all=items.flatMap(parts);
 const cats=['全部任务',...new Set(items.map(i=>i.cat))];
-const types=['全部类型','本地 Skill','按需 Skill',...(items.some(i=>i.kind==='上游 Prompt')?['上游 Prompt']:[]),'提示词',...new Set(items.filter(i=>!i.copy).map(i=>i.kind))];
-let cat=cats[0],type=types[0],timer,recentOnly=false;
+const views={main:'精选手册',tools:'工具导航',local:'本地扩展'};
+const args=new URLSearchParams(location.search);
+let view=items.some(i=>i.section===args.get('view'))?args.get('view'):'main';
+let cat=cats[Number(args.get('group'))]||cats[0],timer,recentOnly=args.get('recent')==='1';
+const types=[...new Set(all.map(i=>i.kind))];
+const displayNames={'提示词':'原创 Prompt','Skill':'外部 Skill','Prompt库':'外部 Prompt 库'};
+for(const name of types)$('kind').add(new Option(displayNames[name]||name,name));
+for(const id of ['stars','via','kind']){
+  const select=$(id);
+  if([...select.options].some(o=>o.value===args.get(id)))select.value=args.get(id);
+  select.onchange=render;
+}
+if(args.has('q'))$('q').value=args.get('q').slice(0,200);
 $('latest').onclick=()=>{recentOnly=!recentOnly;render()};
-const count=fn=>items.filter(fn).length;
-$('stats').textContent=count(i=>i.source&&!i.optional)+' 个本地 Skill　·　'+count(i=>i.optional)+' 个按需 Skill　·　'+count(i=>i.copy&&!i.source)+' 条提示词　·　'+count(i=>!i.copy)+' 个外部条目';
-{
-  const values=$('stats').textContent.split('　·　');
-  $('stats').replaceChildren(...values.map(v=>el('span',v)));
+const tabs=new Map();
+for(const [s,name] of Object.entries(views)){
+  if(!items.some(r=>r.section===s))continue;
+  const a=el('a',name);
+  a.id='view-'+s;a.append(el('span',''));tabs.set(s,a);$('sections').append(a);
 }
 function detail(title,body,copy,label='复制提示词'){
   $('title').textContent=title;$('body').textContent=body;
@@ -323,6 +377,12 @@ function guide(i,previous=false){
   body.append(el('h4','使用方法'),el('div',i.method),el('h4','在本项目中试用'),el('pre',i.call),
               copySample,el('h4','验收要点'),el('div',i.expected),sourceLink(i));
   addEvidence(body,i);
+  for(const c of i.moreCases||[]){
+    const panel=el('div','','also');
+    const copy=button('复制补充案例',()=>clip(c.tip,copy));copy.className='another';
+    panel.append(el('h4','补充案例 · '+c.title),el('pre',c.tip),copy);
+    body.append(panel);
+  }
   if(i.locator)body.append(el('small','原文定位　'+i.locator));
   if(i.upstream)body.append(el('small','原文许可　'+i.origin.split(' · ').at(-1)+'　·　中文案例由本库编写'));
   if(i.collectionUrl&&i.collectionUrl!==i.sourceUrl){
@@ -371,6 +431,8 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  '精选手册按任务收录用法与案例。工具导航单独收录应用、库、接口和配套资料。切换时保留搜索和筛选，点清除筛选回到当前目录的全部条目。',
+  '一张卡片可以有多个版本。用标题下的下拉框切换对应的原文、案例和来源。搜索子项名称也可以直接找到它。同一上游文件的另一个案例合并在详情中。',
   '「多处推荐或试用」只保留至少两处推荐或用户试用反馈，包含负面评价，排除单纯转载和清单。',
   '选择「多帖讨论 · 可复制原文」查看有多处材料的工具。「含用户试用结果」包括失败和负面反馈。复制原文会保留英文占位符和示例。复制 Codex 调用需要先打开本库目录。',
   '在来源筛选中选择 Reddit 或 X，点击讨论链接查看原帖。社区 Prompt 可以复制中文案例。中文案例均由本库编写，用户实测指帖子里的经历。',
@@ -389,10 +451,9 @@ $('help').onclick=()=>detail('如何使用这本手册',[
   '日期代表来源查阅时间。收录不等于实测、免费或兼容所有模型。请勿直接上传未获授权的材料。'
 ].join('\n\n'));
 for(const name of cats){
-  const b=button(name,()=>{cat=name;render()});b.append(el('small',count(i=>name===cats[0]||name===i.cat)));$('cats').append(b)
+  const b=button(name,()=>{cat=name;render()});
+  b.append(el('small',''));$('cats').append(b);
 }
-const displayNames={'提示词':'原创 Prompt','Skill':'外部 Skill','Prompt库':'外部 Prompt 库'};
-for(const name of types)$('types').append(button(displayNames[name]||name,()=>{type=name;render()}));
 function card(i){
   const box=el('article','');box.dataset.type=i.kind;
   const meta=el('div','','meta');meta.append(el('span',i.kind,'tag'),el('span',i.cat));
@@ -401,7 +462,7 @@ function card(i){
   if(i.source)box.append(el('code',i.optional||i.call.split(' ')[0],'cmd'));
 
   if(i.tip&&!i.claw&&!i.community&&!i.social&&!i.posts)box.append(el('p',i.tip,'tip'));
-  box.append(sourceLink(i));
+  if(view!=='tools'||i.copy||i.claw||i.posts||i.trial)box.append(sourceLink(i));
   if(i.claw){
     const c=i.claw;
     if(c.review){
@@ -444,7 +505,7 @@ function card(i){
       if(i.community||i.social)foot.append(button('用法与案例',()=>guide(i)),task);else foot.append(task,label);
     }else{
       const a=el('a','打开原页 ↗');a.href=i.sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
-      foot.append(label,a);
+      foot.append(view==='tools'&&!i.repo?el('span',i.sourceLabel):label,a);
     }
   }
   box.append(el('div','','space'),foot);return box
@@ -460,57 +521,106 @@ const aliases={
  '视频与音频':'视频生成 做视频',
  'Codex 与 Agent':'智能体 harness'
 };
-$('asof').textContent=items.find(i=>i.asof)?.asof||'—';
+$('asof').textContent=all.find(i=>i.asof)?.asof||'—';
 const sources={author:'作者推荐',weekly:'周刊投稿',list:'清单收录'};
-const args=new URLSearchParams(location.search);
-recentOnly=args.get('recent')==='1';
-if(args.has('q'))$('q').value=args.get('q').slice(0,160);
-cat=cats[Number(args.get('group'))]||cats[0];
-for(const id of ['stars','via']){
-  const select=$(id);
-  if([...select.options].some(o=>o.value===args.get(id)))select.value=args.get(id);
-  select.onchange=render;
-}
 let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
 $('rank').onclick=()=>{byStars=!byStars;render()};
 const methodTerms={'contradiction-analysis':' 矛盾论 主要矛盾','practice-cognition':' 实践论','investigation-first':' 反对本本主义'};
-const index=items.map(({audit,paired,entryText,clawText,claw,posts,...i})=>normal(Object.values(i).join(' ')+(claw?' OpenClaw open claw 龙虾 小龙虾 Clawdbot Moltbot '+claw.slug+' '+(claw.owner?'ClawHub '+claw.owner:'官方内置'):'')+(posts?' '+posts.map(p=>[p.label,p.note,p.tag].join(' ')).join(' '):'')+(i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+(i.community&&i.refs?.length?' 中文社区推荐 收录':'')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
-function render(){
-  [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
-  $('latest').setAttribute('aria-pressed',recentOnly);
-  [...$('types').children].slice(1).forEach((b,n)=>b.setAttribute('aria-pressed',types[n]===type));
-  const min=Number($('stars').value),via=$('via').value;
-  $('stars').classList.toggle('on',!!min);$('via').classList.toggle('on',!!via);
-  $('rank').setAttribute('aria-pressed',byStars);
-  if(location.protocol==='https:'||location.protocol==='http:'){
-    const u=new URL(location.href);
-    for(const [k,v] of [['recent',recentOnly?'1':''],['group',cats.indexOf(cat)],['stars',min],['via',via],['sort',byStars?'stars':min?'default':'']]){
-      if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);
-    }
-    if(u.searchParams.has('q')){
-      if(u.searchParams.get('q')!==$('q').value)u.searchParams.delete('q');
-    }
-    if(u.href!==location.href)history.replaceState(null,'',u);
-  }
-  const terms=$('q').value.trim().split(/\s+/).map(normal);
-  const matching=items.filter((i,n)=>(!recentOnly||i.recent)&&(type===types[0]||i.kind===type)
-    &&(!min||i.stars>=min)&&accepts(i,via)
-    &&terms.every(t=>index[n].includes(t)));
-  const hits=matching.filter(i=>cat===cats[0]||cat===i.cat);
-  [...$('cats').children].forEach((b,n)=>{
-    b.querySelector('small').textContent=n?matching.filter(i=>i.cat===cats[n]).length:matching.length;
-  });
-  $('heading').textContent=via&&cat===cats[0]&&!recentOnly?$('via').selectedOptions[0].textContent:recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
-  $('empty').hidden=hits.length>0;
-  if((min||via||byStars||recentOnly)&&hits.some(i=>i.repo))$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
-  if(['field','repeat','results'].includes(via)&&!byStars)hits.sort((a,b)=>Number(b.repeat)-Number(a.repeat)||Number(b.observed)-Number(a.observed));
-  if(['focus','hubpick','voices','hubtests','hubdirect','hub'].includes(via)&&!byStars)
-    hits.sort((a,b)=>(b.claw.review?.downloads??b.claw.downloads)-(a.claw.review?.downloads??a.claw.downloads));
-  if(byStars)hits.sort((a,b)=>(b.stars??-1)-(a.stars??-1));
-  else if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
-  $('grid').replaceChildren(...hits.map(card));
+function wordIndex({audit,paired,entryText,clawText,variants,moreCases,section,claw,posts,...i}){
+  return normal(Object.values(i).join(' ')+
+    (claw?' OpenClaw open claw 龙虾 小龙虾 Clawdbot Moltbot '+claw.slug+' '+(claw.owner?'ClawHub '+claw.owner:'官方内置'):'')+
+    (posts?' '+posts.map(p=>[p.label,p.note,p.tag].join(' ')).join(' '):'')+
+    (moreCases?' '+moreCases.map(c=>c.title+' '+c.tip).join(' '):'')+
+    (i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+
+    (i.community&&i.refs?.length?' 中文社区推荐 收录':'')+
+    (i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+
+    (methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':''));
 }
-$('reset').onclick=()=>{$('stars').value='0';$('via').value='';byStars=false;recentOnly=false;cat=cats[0];type=types[0];$('q').value='';$('cats').scrollLeft=0;render()};
+const index=new Map(all.map(i=>[i,wordIndex(i)]));
+function groupCard(root,active){
+  const box=card(active);
+  if(root.display)box.querySelector('h3').textContent=root.display;
+  if(root.variants){
+    const options=parts(root),picker=el('label','','picker'),select=el('select','');
+    select.setAttribute('aria-label','切换版本或用法 · '+(root.display||root.title));
+    options.forEach((item,n)=>select.add(new Option(item.title,n)));
+    select.selectedIndex=options.indexOf(active);
+    select.onchange=()=>{
+      const next=groupCard(root,options[select.selectedIndex]);
+      box.replaceWith(next);next.querySelector('select').focus({preventScroll:true});
+    };
+    picker.append(el('span',options.length+' 项'),select);
+    box.querySelector('h3').after(picker);
+  }
+  if(active.moreCases)box.querySelector('.space').before(el('div','含补充案例 · '+active.moreCases.map(c=>c.title).join('、'),'alias'));
+  return box;
+}
+function render(){
+  const min=Number($('stars').value),via=$('via').value,kind=$('kind').value;
+  const query=$('q').value.trim(),terms=query.split(/\s+/).map(normal);
+  const score=i=>Number(!!query&&normal(i.display||'')===normal(query))*16+Number(normal(i.title)===normal(query))*8+Number(normal(i.title).includes(normal(query)))*4+
+    Number(i.moreCases?.some(c=>normal(c.title).includes(normal(query)))||false)*2+Number(normal(i.title).includes(terms[0]));
+  const order=(a,b)=>{
+    if(byStars)return (b.stars??-1)-(a.stars??-1);
+    if(terms[0]&&score(a)!==score(b))return score(b)-score(a);
+    if(['field','repeat','results'].includes(via))return Number(b.repeat)-Number(a.repeat)||Number(b.observed)-Number(a.observed);
+    if(['focus','hubpick','voices','hubtests','hubdirect','hub'].includes(via))
+      return (b.claw.review?.downloads??b.claw.downloads)-(a.claw.review?.downloads??a.claw.downloads);
+    return 0;
+  };
+  // Apply every constraint to the same member, then count a family only once.
+  const matches=[];
+  for(const root of items){
+    const hit=parts(root).filter(i=>(!recentOnly||i.recent)&&(!kind||i.kind===kind)&&(!min||i.stars>=min)&&accepts(i,via)
+      &&terms.every(t=>index.get(i).includes(t)||normal(root.display||'').includes(t)));
+    if(hit.length)matches.push({root,hit:hit.sort(order)});
+  }
+  const visible=matches.map(({root,hit})=>({root,i:hit.find(v=>cat===cats[0]||root.cat===cat||((via||query||kind)&&v.cat===cat))})).filter(g=>g.i);
+  const count=s=>visible.filter(g=>g.root.section===s).length;
+  if(firstRender&&!args.has('view')){
+    const exact=visible.find(g=>normal(g.root.display||g.root.title)===normal(query)||normal(g.i.title)===normal(query));
+    if(query&&exact)view=exact.root.section;
+    else if(!count('main')&&count('tools'))view='tools';
+  }
+  firstRender=false;
+  const subset=matches.filter(g=>g.root.section===view);
+  const hits=visible.filter(g=>g.root.section===view);
+  $('latest').setAttribute('aria-pressed',recentOnly);
+  $('rank').setAttribute('aria-pressed',byStars);
+  for(const id of ['kind','stars','via'])$(id).classList.toggle('on',!['','0'].includes($(id).value));
+  const u=new URL(location.href);
+  for(const [k,v] of [['q',query],['recent',recentOnly?'1':''],['group',cats.indexOf(cat)],['kind',kind],['stars',min],['via',via],['sort',byStars?'stars':min?'default':''],['view',view==='main'?'':view]]){
+    if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);
+  }
+  if((location.protocol==='https:'||location.protocol==='http:')&&u.href!==location.href)history.replaceState(null,'',u);
+  for(const [s,a] of tabs){
+    const link=new URL(u);link.searchParams.set('view',s);a.href=link.href;
+    if(s===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    a.querySelector('span').textContent=count(s);
+  }
+  const other=view==='tools'?'main':'tools';
+  const jump=$('jump');
+  jump.hidden=!count(other)||!(query||via||min||recentOnly||kind||cat!==cats[0]);
+  jump.href=tabs.get(other).href;jump.textContent=views[other]+'另有 '+count(other)+' 项 →';
+  $('stats').textContent=({main:'按任务找 Skill、提示词和可复用的案例',tools:'按用途查找应用、代码库、接口和配套文档',local:'仅在本机保留的扩展技能与上游提示词'})[view];
+  document.title=views[view]+' · AI Tools';
+  document.querySelector('h1').textContent='AI Tools · '+views[view];
+  $('q').placeholder=view==='tools'?'搜索 Zotero、绘图库、API…':'搜索论文润色、流程图、PPT…';
+  $('grid').dataset.view=view;
+  [...$('cats').children].forEach((b,n)=>{
+    b.setAttribute('aria-pressed',cats[n]===cat);
+    const num=n?subset.filter(g=>g.root.cat===cats[n]||((via||query||kind)&&g.hit.some(i=>i.cat===cats[n]))).length:subset.length;
+    b.querySelector('small').textContent=num;
+    b.hidden=!!n&&!num&&cat!==cats[n];
+  });
+  $('heading').textContent=via&&cat===cats[0]&&!recentOnly?$('via').selectedOptions[0].textContent:recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat===cats[0]?(view==='tools'?'全部工具':'全部任务'):cat;
+  $('heading').append(el('span',hits.length+' 项'));
+  $('empty').hidden=!!hits.length;
+  hits.sort((a,b)=>order(a.i,b.i));
+  $('grid').replaceChildren(...hits.map(({root,i})=>groupCard(root,i)));
+}
+let firstRender=true;
+$('reset').onclick=()=>{$('stars').value='0';$('via').value='';$('kind').value='';byStars=false;recentOnly=false;cat=cats[0];$('q').value='';$('cats').scrollLeft=0;render()};
 $('q').oninput=render;
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog').open&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
 render();

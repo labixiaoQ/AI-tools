@@ -1,0 +1,571 @@
+标题	处理	归入	组名
+论文保真编辑	精选	-	论文保真编辑与结论核对
+英文论文写作与编辑	精选	-	-
+说人话 · 按原稿修订	精选	-	-
+Humanizer 中文版	精选	-	-
+从实验记录写摘要	精选	-	-
+英文润色与 LaTeX 保真	精选	-	-
+审稿回复与补实验	精选	-	-
+论文版本差异与回复信	精选	-	-
+复现材料缺口清单	精选	-	-
+论文去冗余辩解（中文）	精选	-	论文去冗余辩解 · 中英文
+论文去冗余辩解（英文）	归组	论文去冗余辩解（中文）	-
+AI 写作导师 · 先评再改	精选	-	-
+期刊评阅 · 核对证据是否足够	精选	-	-
+核验论文引用	精选	-	核验论文引用与论点
+批判性整合综述	精选	-	-
+扩大检索与排除噪声	精选	-	-
+相关工作证据矩阵	精选	-	-
+查引用是否真的支持论点	归组	核验论文引用	-
+综述筛选分歧仲裁	精选	-	-
+多来源证据对比	精选	-	-
+跨材料综合	精选	-	-
+带反例的行业调研	精选	-	-
+产品选型与试用计划	精选	-	-
+产品文档变更追踪	精选	-	-
+Fabric · 提取长访谈中的观点	精选	-	-
+从 CSV 画论文结果图	精选	-	-
+方法图与图注	精选	-	-
+实验日志失败归因	精选	-	-
+如何展示一组偏态数据	精选	-	-
+FlowMotion 口述转流程	精选	-	-
+业务流程转 Mermaid	精选	-	Mermaid 流程图与导出
+从日志还原时序图	精选	-	-
+流程图走查与边界测试	精选	-	-
+信息图转可编辑 SVG	精选	-	-
+Graphviz · 生成可编辑关系图	精选	-	-
+论文图表转演示	精选	-	-
+论文变组会 PPT	精选	-	-
+汇报材料删减与答辩	精选	-	限时汇报与答辩
+讲稿压缩与备用页	归组	汇报材料删减与答辩	-
+瑞士网格演示	精选	-	-
+杂志数据演示	精选	-	-
+直接生图 · 校园读书会海报	精选	-	-
+活动海报的无字底图	精选	-	-
+系列插图保持一致	精选	-	-
+局部改图的保留清单	精选	-	局部改图与保留要求
+Midjourney 场景描述生成器	精选	-	-
+连续分镜设计	精选	-	-
+直接文生视频 · 从草图到纸飞机	精选	-	-
+直接图生视频 · 产品近景	精选	-	-
+短片逐镜提示词	精选	-	-
+图生视频单镜头	精选	-	-
+录屏变教程	精选	-	-
+双语字幕术语与断句	精选	-	字幕与视频时间线
+产品标志一镜到底	精选	-	-
+Fabric · 视频转录稿摘要	精选	-	-
+会议纪要转行动项	精选	-	会议纪要与待办
+周报与下周计划	精选	-	周报与下周计划
+表格对账	精选	-	-
+设计跨 App 自动化	精选	-	跨应用自动化与工时估算
+群聊交接与责任确认	精选	-	-
+批量文件整理预演	精选	-	-
+把临时做法写成 SOP	精选	-	-
+会议记录里的待办与疑问	归组	会议纪要转行动项	-
+文本表格练习	撤下	-	-
+苏格拉底式陪练	精选	-	-
+笔记变 Anki 卡片	精选	-	主动回忆与 Anki 卡片
+旅行安排与雨天备选	归组	下雨也能走的半日行程	-
+冰箱库存变菜单	精选	-	-
+错题复盘与延迟复习	精选	-	错题复盘与复习
+搬家与家务排程	精选	-	-
+个人知识关联	精选	-	-
+家庭收纳规划	精选	-	-
+英语口语纠错陪练	精选	-	-
+配对实验复核	精选	-	-
+按任务选用 ClawHub 原版	精选	-	-
+简化已有代码	精选	-	简化代码 · Addy Osmani
+交给 Codex 的改动任务	精选	-	Codex 开发任务与 Superpowers
+从重复任务提炼 Skill	精选	-	-
+对比两个提示词	精选	-	-
+Agent 任务验收用例	精选	-	-
+从差异写 PR 说明	精选	-	-
+功能反馈归并	精选	-	用户反馈与需求归并
+迭代取舍	精选	-	-
+关键假设排序	精选	-	-
+追问方案里的未决条件	精选	-	方案追问 · Matt Pocock
+上线前的失败预演	精选	-	-
+从原话写访谈追问	精选	-	-
+用户反馈归纳	归组	功能反馈归并	-
+播客章节与简介	精选	-	-
+读者通讯草稿	精选	-	-
+活动复盘中的分母	精选	-	-
+中文文章摘记	精选	-	-
+通讯单条选稿	精选	-	-
+长通讯选读	精选	-	-
+长文改小红书草稿	精选	-	-
+给等待中的客户回信	归组	客服回复与升级判断	-
+销售通话回看	精选	-	-
+客服回复与升级判断	精选	-	客服回复与升级判断
+售前需求访谈教练	精选	-	-
+客户材料转方案初稿	精选	-	-
+把经历写成可追问的简历	精选	-	按岗位修改简历
+技术面试短答	精选	-	-
+访谈提问技巧	精选	-	-
+简历项目深挖提问	精选	-	-
+岗位模拟面试官	精选	-	逐题模拟面试
+单节课教学设计	精选	-	-
+从误解出题	精选	-	-
+期末复习安排	精选	-	-
+判断学生究竟错在哪	精选	-	-
+用故事解释概念	精选	-	-
+讲义转课后作业	精选	-	-
+数学教师 · 从错误解法入手	精选	-	-
+按读者目标写文档	精选	-	-
+README 多语言版	精选	-	-
+英文去套话	精选	-	英文去套话 · Humanizer
+翻译前先锁定占位符	精选	-	-
+操作文档精读	精选	-	-
+英文翻译与表达改进	精选	-	-
+dbt · 从 SQL 补字段说明	精选	-	-
+检查表连接后的重复计数	精选	-	-
+数据方案评审	精选	-	-
+从表结构写 SQL	精选	-	-
+数据管道设计评审	精选	-	-
+游戏背包与物品交易	精选	-	-
+Godot · 排查重复触发	精选	-	-
+让单键玩法经得起乱按	精选	-	-
+关卡设计师	精选	-	-
+带老人和孩子的慢旅行	精选	-	-
+下雨也能走的半日行程	精选	-	旅行安排与雨天备选
+出发前的行李取舍	精选	-	轻装出行与行李取舍
+旅行规划输入模板	精选	-	-
+旅行向导 · 限定附近去处	精选	-	-
+求是 · 实事求是 · 方法入口	精选	-	求是 Skill
+求是 · 调查研究	归组	求是 · 实事求是 · 方法入口	-
+求是 · 矛盾分析法	归组	求是 · 实事求是 · 方法入口	-
+求是 · 实践认识论	归组	求是 · 实事求是 · 方法入口	-
+求是 · 群众路线	归组	求是 · 实事求是 · 方法入口	-
+求是 · 批评与自我批评	归组	求是 · 实事求是 · 方法入口	-
+求是 · 持久战略	归组	求是 · 实事求是 · 方法入口	-
+求是 · 集中兵力	归组	求是 · 实事求是 · 方法入口	-
+求是 · 星火燎原	归组	求是 · 实事求是 · 方法入口	-
+求是 · 统筹兼顾	归组	求是 · 实事求是 · 方法入口	-
+求是 · 工作流组合	归组	求是 · 实事求是 · 方法入口	-
+购物决策清单	精选	-	-
+辩论者 · 分开陈述双方的论据	精选	-	-
+苏格拉底式逐句追问	精选	-	-
+AI Research Writing	导航	-	-
+Codex 中文论文写作	待补	-	-
+ML Paper Writing	待补	-	-
+学术科研工作流	导航	-	-
+GPT Academic	导航	-	-
+Overleaf AI	导航	-	-
+Paperpal	导航	-	-
+DeepL Write	导航	-	-
+Academic Phrasebank	导航	-	-
+Literature Review	精选	-	-
+Elicit	导航	-	-
+Consensus	导航	-	-
+Connected Papers	导航	-	-
+ResearchRabbit	导航	-	-
+Scite	导航	-	-
+Zotero	导航	-	Zotero 文献管理
+OpenAlex	导航	-	-
+Crossref REST API	导航	-	Crossref 书目查询
+Deep Research	导航	-	-
+Perplexity	导航	-	-
+Gemini Notebook（NotebookLM）	导航	-	-
+Tavily	归组	用 Tavily 查证版本变化 · openclaw-tavily-search	-
+Firecrawl	导航	-	-
+MarkItDown	导航	-	MarkItDown 文档转换
+Docling	导航	-	-
+Academic Diagram Skill	待补	-	-
+Matplotlib	导航	-	-
+Seaborn	导航	-	-
+SciencePlots	导航	-	-
+Plotly.py	导航	-	-
+Vega-Lite	导航	-	-
+BioRender	导航	-	-
+Mermaid JS for Agents	待补	-	-
+Mermaid Live Editor	归组	业务流程转 Mermaid	-
+Mermaid CLI	归组	业务流程转 Mermaid	-
+draw.io	归组	Draw.io 可编辑流程图	-
+PlantUML	导航	-	-
+Eraser AI	导航	-	-
+Napkin AI	导航	-	-
+FigJam AI	导航	-	-
+Anthropic PPTX	精选	-	-
+Frontend Slides	精选	-	-
+Gamma	导航	-	-
+Canva AI Presentations	导航	-	-
+iSlide	导航	-	-
+Marp	导航	-	-
+Slidev	导航	-	Slidev 网页演示
+PptxGenJS	导航	-	-
+Nano Banana Prompts	导航	-	-
+Midjourney Prompt Basics	导航	-	-
+Adobe Firefly	导航	-	-
+即梦 AI	导航	-	-
+ComfyUI	导航	-	ComfyUI 与工作流模板
+ComfyUI 工作流模板	归组	ComfyUI	-
+UI UX Pro Max	待补	-	-
+可灵 Kling AI	导航	-	-
+Seedance Prompt	待补	-	-
+Storyboard Scavenger	导航	-	-
+Remotion Skills	待补	-	-
+Runway Gen-4 提示指南	导航	-	-
+Whisper	归组	本地录音转写 · openai-whisper	-
+Descript	导航	-	-
+Anthropic DOCX	待补	-	-
+Anthropic XLSX	待补	-	-
+Anthropic PDF	待补	-	-
+飞书妙记	导航	-	-
+飞书 CLI	导航	-	-
+Notion AI	导航	-	-
+WPS AI	导航	-	-
+Microsoft 365 Copilot	导航	-	-
+Google Workspace AI	导航	-	-
+n8n	导航	-	n8n 自动化与模板
+Zapier AI	导航	-	-
+Obsidian Skills	导航	-	Obsidian 笔记与回顾
+Khanmigo	导航	-	-
+Anki	导航	-	-
+沉浸式翻译	导航	-	-
+Goblin Tools	导航	-	-
+豆包	导航	-	-
+Kimi	导航	-	-
+HowToCook	导航	-	-
+Hello Agents	导航	-	-
+Codex Skills	导航	-	-
+AGENTS.md	导航	-	-
+Codex MCP	导航	-	-
+Agent Skills 规范	导航	-	-
+OpenAI Skills	导航	-	-
+Anthropic Skills	导航	-	-
+AI Research SKILLs	导航	-	-
+Superpowers	待补	-	-
+GitHub MCP Server	导航	-	-
+Playwright MCP	导航	-	-
+Dify	导航	-	-
+Cherry Studio	导航	-	-
+Ollama	导航	-	-
+Open WebUI	导航	-	-
+prompts.chat	导航	-	-
+LangGPT	导航	-	-
+提示工程指南	导航	-	-
+交互式提示工程教程	导航	-	-
+K-Dense Citation Management	待补	-	-
+K-Dense Peer Review	待补	-	-
+Anthropic Explore Data	待补	-	-
+Anthropic Validate Data	待补	-	-
+Anthropic Build Dashboard	待补	-	-
+OpenAI Gantt Visualization	待补	-	-
+Baoyu Diagram	待补	-	-
+Baoyu Infographic	待补	-	-
+Baoyu Slide Deck	待补	-	-
+Remotion Captions	归组	双语字幕术语与断句	-
+QC Video	待补	-	-
+飞书站会工作流	待补	-	-
+GWS Gmail Triage	待补	-	-
+GWS Meeting Prep	待补	-	-
+Obsidian Bases	归组	Obsidian Skills	-
+Inspect Analyzing Logs	导航	-	-
+Fabric Patterns	导航	-	-
+Crossref Simple Text Query	归组	Crossref REST API	-
+ASReview	导航	-	-
+Rayyan	导航	-	-
+Zotero Web API	归组	Zotero	-
+Markmap	导航	-	-
+Google 官方 Workspace CLI	导航	-	-
+Promptfoo	导航	-	-
+Inspect AI	导航	-	-
+Write Spec	导航	-	-
+Roadmap Update	导航	-	-
+User Research	导航	-	-
+Design Critique	导航	-	-
+PM Skills · 需求归类	同源	功能反馈归并	-
+PM Skills · 功能排序	同源	迭代取舍	-
+PM Skills · 假设排序	同源	关键假设排序	-
+Marketing Skills · 页面文案	精选	-	-
+Marketing Skills · 文案编辑	导航	-	-
+Marketing Skills · 搜索审查	导航	-	-
+Podcast Show Notes	同源	播客章节与简介	-
+Email Newsletter Pro	同源	读者通讯草稿	-
+Draft Response	归组	客服回复与升级判断	-
+KB Article	导航	-	-
+Call Prep	待补	-	-
+Onboarding	导航	-	-
+Interview Prep	导航	-	-
+Resume Writer	归组	把经历写成可追问的简历	-
+Lesson Plan Builder	同源	单节课教学设计	-
+Quiz Generator	同源	从误解出题	-
+Study System	同源	期末复习安排	-
+Productivity Teach	待补	-	-
+GitHub · Documentation Writer	同源	按读者目标写文档	-
+README i18n	同源	README 多语言版	-
+i18next Localization	导航	-	-
+Web Design Guidelines	导航	-	-
+DuckDB Query	导航	-	-
+dbt Analytics Engineering	导航	-	-
+dbt 数据问答	导航	-	-
+BigQuery Basics	导航	-	-
+Designing Mini Games	导航	-	-
+Godot Skill	导航	-	-
+Interactive Trip Planner	导航	-	-
+Travel Planner	导航	-	-
+Tour Report	导航	-	-
+SkillMedev · Research Synthesis	同源	跨材料综合	-
+ARS · Claude Code	归组	ARS · Codex	-
+ARS · Codex	精选	-	ARS 学术研究 · Codex 与 Claude Code
+Anti-Defensive Writing	归组	论文去冗余辩解（中文）	-
+Claude Scholar	精选	-	-
+Nature Skills	精选	-	-
+Humanizer	归组	英文去套话	-
+PaperOrchestra	精选	-	-
+PaperBanana	精选	-	-
+ML Visuals	精选	-	-
+Last30Days	精选	-	Last30Days 近期社区调研
+DeerFlow	精选	-	-
+Deep Research · dzhng	精选	-	-
+GPT Researcher	精选	-	-
+DeepTutor	精选	-	-
+Open Notebook	精选	-	-
+归藏 PPT	精选	-	-
+Banana Slides	精选	-	-
+GenOffice	精选	-	-
+Visual Explainer	精选	-	-
+Open Slide	精选	-	-
+HTML PPT Studio	精选	-	-
+Codex PPT · 整页生图	精选	-	-
+NotebookLM 演示提示词	精选	-	-
+Diagram Design	精选	-	-
+Next AI Draw.io	归组	Draw.io 可编辑流程图	-
+Fireworks Tech Graph	导航	-	-
+Architecture Diagram Generator	导航	-	-
+HyperFrames	精选	-	-
+Toonflow	精选	-	-
+GPT Image 案例集	精选	-	-
+Nano Banana Pro 图例库	精选	-	-
+Taste Skill	精选	-	-
+Impeccable	精选	-	-
+Open Design	精选	-	-
+Career Ops	精选	-	-
+Matt Pocock Skills	归组	追问方案里的未决条件	-
+Addy Osmani Agent Skills	归组	简化已有代码	-
+gstack	精选	-	-
+Karpathy 编程原则整理	精选	-	-
+Prompt Optimizer	精选	-	-
+Mr. Ranedeer	导航	-	-
+Composio Skills 清单	导航	-	-
+Awesome LLM Apps	导航	-	-
+Claude Code Game Studios	导航	-	-
+Autoresearch	精选	-	-
+Graphify	导航	-	-
+Vercel Skills CLI	导航	-	-
+n8n 工作流模板	归组	n8n	-
+Awesome Claude Code	导航	-	-
+Awesome Agent Skills · libukai	导航	-	-
+游戏开发 Agent Skills 索引	导航	-	-
+PaddleOCR	精选	-	OCR 识别与复核
+MinerU	精选	-	-
+PDFMathTranslate	精选	-	-
+LightRAG	导航	-	-
+RAGFlow	导航	-	-
+PPT Master	精选	-	-
+PPTAgent	精选	-	-
+AI Job Search	导航	-	-
+MoneyPrinterTurbo	导航	-	-
+求是 Skill（Qiushi）	归组	求是 · 实事求是 · 方法入口	-
+毛选 Skill · leezythu	精选	-	-
+AcademicForge	导航	-	-
+AIscientists Prompts	导航	-	-
+实事求是 · Seek Truth from Facts	精选	-	-
+李继刚 · 圆桌讨论	精选	-	-
+李继刚 · 本质提取器	精选	-	-
+CC Thinking Skills	精选	-	-
+Thinking Partner	精选	-	-
+Yao Crux · 找关键分歧	精选	-	-
+Consulting Skills	导航	-	-
+LLM Wiki · 个人知识库	导航	-	-
+Wonderful Prompts 中文精选	导航	-	-
+Oral Paper Skill	精选	-	-
+First Principles · 追问前提	精选	-	-
+毛选长征机	精选	-	-
+批判性思维教练	精选	-	-
+审稿回复前的证据梳理	精选	-	-
+Paper Proof 投稿前复核	精选	-	-
+知网检索 · CNKI Search	精选	-	-
+Wenxian 文献标识转 BibTeX	精选	-	-
+最近 30 天 · 中文社区	归组	Last30Days	-
+Benchmark 评测协议调研	精选	-	-
+花叔 · 研究报告编排	精选	-	-
+OpenTikZ 论文矢量图	精选	-	-
+CCF-Figure 科研配图	精选	-	-
+Academic Figure · 方法图	精选	-	-
+Draw.io 可编辑流程图	精选	-	draw.io 可编辑流程图
+从截图重建 draw.io	精选	-	-
+Academic PPTX 学术报告	精选	-	-
+手绘技术演示页	精选	-	-
+可编辑毕业答辩 PPTX	精选	-	-
+大师 PPT · 浏览器排版	精选	-	-
+归藏 · 材质插画	精选	-	-
+极简小志海报	精选	-	-
+城市天气卡片提示词	精选	-	-
+归藏 · 软件更新视频	精选	-	-
+手绘日记分镜	精选	-	-
+纸片拼贴视频	精选	-	-
+花叔 Excel · 脏表核账	精选	-	-
+费曼式学习追问	精选	-	-
+跨会话考试复习	精选	-	-
+从代码仓库整理 Skill	精选	-	-
+把手册变成按需指南	精选	-	-
+Rust 编程陪练	精选	-	-
+用户访谈教学	精选	-	-
+假设地图	精选	-	-
+归藏 · 多平台图文卡片	精选	-	-
+长文章拆成社媒短帖	精选	-	-
+Cordys CRM 销售跟进	精选	-	-
+真实面试复盘	精选	-	-
+面试工具箱 · 逐轮演练	精选	-	-
+初中语文 · 预判误解	精选	-	-
+数学课堂即时检查	精选	-	-
+中文技术文档与界面文案	精选	-	-
+长文翻译与术语表	精选	-	-
+简化技术英语 ASD-STE100	精选	-	-
+SQL 列级血缘追踪	精选	-	-
+阿里云数据分析任务编排	精选	-	-
+迷宫挖掘小游戏提示词	精选	-	-
+把行程放到地图上	精选	-	-
+逆向推演与激励检查	精选	-	-
+用极端情境检查计划	精选	-	-
+LaTeX 交叉引用排错	精选	-	-
+删掉论文开头的空话	精选	-	-
+Lit Fetch Ladder · 文献归档	精选	-	-
+读摘要 · 从类比回到术语	精选	-	-
+四轮调研 · 把争议留在报告里	精选	-	-
+同行基准 · 先选可比对象	精选	-	-
+Matplotlib · 单栏小图	精选	-	-
+Iris · 科研图色觉检查	精选	-	-
+Archify · 交互时序图	精选	-	-
+Penciled · 铅笔风架构草图	精选	-	-
+SenseNova · 逐页报告提纲	精选	-	-
+Slidev · 幻灯片排版复查	归组	Slidev	-
+演示蓝图 · 先决定听众要做什么	精选	-	-
+产品图 · 白底与使用场景	精选	-	-
+空间效果图 · 按层加描述	精选	-	-
+自有视频拆镜与剪辑计划	精选	-	-
+Veo · 同首帧试两种运镜	精选	-	-
+Excel Audit · 查公式断点	精选	-	-
+Excel · 跨表查找重名键	精选	-	-
+错题日志 · 记录当时怎么想的	归组	错题复盘与延迟复习	-
+主动回忆卡与复习日程	归组	笔记变 Anki 卡片	-
+Claude 到 Codex · 技能迁移清单	精选	-	-
+把陌生代码讲成 HTML 导览	精选	-	-
+Clarity · 从回放定位卡点	精选	-	-
+写文章前先找证据缺口	精选	-	-
+从产品事实提炼卖点	精选	-	-
+销售初访 · 从真实流程追问	精选	-	-
+一星评价 · 公开回应与私下排查	精选	-	-
+面试准备 · 找回真实经历	精选	-	-
+求职 · 从经历反查岗位名	精选	-	-
+低成本体验课 · 材料受限时备课	精选	-	-
+同一概念设计三层解释	精选	-	-
+技术翻译 · 暂存不确定术语	精选	-	-
+论文中译英 · 直译、诊断与重写	精选	-	-
+dbt · 给边界情况补单测	精选	-	-
+Game Studios · 数值平衡检查	精选	-	-
+行李清单 · 只带一个小包	归组	出发前的行李取舍	-
+旅行备用路线 · 下雨或闭馆	归组	下雨也能走的半日行程	-
+反方审查 · 找出推理断点	精选	-	-
+决策利弊 · 找到改选的临界点	精选	-	-
+Superpowers · 先定产品边界	归组	交给 Codex 的改动任务	-
+Superpowers · 把规格写成实施计划	归组	交给 Codex 的改动任务	-
+Superpowers · 从复现到根因	归组	交给 Codex 的改动任务	-
+Superpowers · 先写会失败的测试	归组	交给 Codex 的改动任务	-
+Matt Pocock · 诊断间歇故障	精选	-	-
+Matt Pocock · 按行为逐项测试	精选	-	-
+K-Dense · 科研方法示意图	精选	-	-
+K-Dense · 成对数据可视化	精选	-	-
+长文与播客摘要 · summarize	精选	-	-
+Google 邮件、日程与云盘 · gog	精选	-	-
+GitHub 合并前检查 · github	精选	-	-
+按模型核对使用量 · model-usage	精选	-	-
+Obsidian 昨日笔记回顾 · obsidian	归组	Obsidian Skills	-
+从备忘录整理会议决定 · apple-notes	导航	-	-
+提醒事项排期 · apple-reminders	导航	-	-
+RSS 与技术博客追踪 · blogwatcher	精选	-	-
+按步行范围筛选地点 · goplaces	导航	-	查找会场附近的地点
+按邮件线程找待办 · himalaya	导航	-	-
+图片生成与局部修改 · nano-banana-pro	归组	局部改图的保留清单	-
+按页修改 PDF · nano-pdf	精选	-	-
+Notion 项目数据库复核 · notion	精选	-	-
+本地录音转写 · openai-whisper	精选	-	Whisper 录音转写
+音频频谱检查 · songsee	导航	-	-
+Things 3 任务整理 · things-mac	导航	-	-
+Trello 看板交接 · trello	导航	-	-
+视频定点抽帧 · video-frames	精选	-	-
+按时间段看天气 · weather	撤下	-	-
+回查历史会话中的决定 · session-logs	精选	-	-
+Slack 讨论串交接 · slack	导航	-	-
+自我改进与纠错记录 · self-improving-agent	待补	-	-
+主动助手与任务恢复 · proactive-agent	暂缓	-	-
+安装前审阅技能 · skill-vetter	精选	-	-
+用关系图组织项目记忆 · ontology	暂缓	-	-
+长任务记忆快照 · memory-manager	暂缓	-	-
+项目知识上下文 · byterover	暂缓	-	-
+中英文多引擎检索 · multi-search-engine	暂缓	-	-
+Tavily AI 搜索 · tavily	归组	用 Tavily 查证版本变化 · openclaw-tavily-search	-
+Brave Search 网页检索 · brave-search	暂缓	-	-
+Hacker News 社区跟踪 · hackernews	导航	-	-
+arXiv 论文追踪 · arxiv-watcher	暂缓	-	-
+YouTube 字幕精读 · youtube-watcher	精选	-	-
+YouTube 公开视频数据 · youtube-analytics	精选	-	-
+浏览器任务验收 · browser-use	暂缓	-	-
+核对密码库访问范围 · 1password	待补	-	-
+在 Bear 找回散落的读书笔记 · bear-notes	导航	-	-
+BluOS 多房间播放状态 · blucli	撤下	-	-
+在 BlueBubbles 核对消息回复 · bluebubbles	撤下	-	-
+从自有摄像头抽取观察帧 · camsnap	撤下	-	-
+把 HTML 看板放到演示设备 · canvas	导航	-	-
+查找技能和比较版本 · clawhub	导航	-	-
+把独立开发任务交给 Codex · coding-agent	精选	-	-
+整理 Discord 反馈串 · discord	导航	-	-
+核对 Eight Sleep 设备日程 · eightctl	撤下	-	-
+复核历史订单与再次下单 · food-order	撤下	-	-
+用 Gemini CLI 交叉检查摘要 · gemini	撤下	-	-
+为教程挑选动图关键帧 · gifgrep	撤下	-	-
+整理 OpenClaw 主机维护清单 · healthcheck	导航	-	-
+在 iMessage 历史里找最终约定 · imsg	导航	-	-
+检索会场附近的午餐地点 · local-places	归组	按步行范围筛选地点 · goplaces	-
+核对 MCP 工具说明 · mcporter	导航	-	-
+批量生成同主题视觉草图 · openai-image-gen	精选	-	-
+用云端接口转写录音 · openai-whisper-api	归组	本地录音转写 · openai-whisper	-
+核对 Hue 灯光场景 · openhue	撤下	-	-
+给第二个模型准备最小材料包 · oracle	导航	-	-
+跟踪外卖订单状态 · ordercli	撤下	-	-
+检查 macOS 界面操作 · peekaboo	待补	-	-
+为短视频准备旁白试听 · sag	归组	离线朗读学习卡片 · sherpa-onnx-tts	-
+离线朗读学习卡片 · sherpa-onnx-tts	导航	-	语音合成与朗读
+把重复任务写成可复用技能 · skill-creator	精选	-	-
+查找 Sonos 房间分组问题 · sonoscli	撤下	-	-
+整理播客播放队列 · spotify-player	撤下	-	-
+查看后台作业进度 · tmux	导航	-	-
+起草电话通知和确认流程 · voice-call	撤下	-	-
+按日期回查 WhatsApp 对话 · wacli	导航	-	-
+保留 Word 修订和编号 · word-docx	精选	-	-
+防止 Excel 吞掉编号和公式 · excel-xlsx	精选	-	-
+核对 PPT 模板与可编辑图表 · powerpoint-pptx	精选	-	-
+识别汇总数据里的反转 · data-analysis	精选	-	-
+跨会话继续复杂任务 · planning-with-files	精选	-	-
+从试用意向估计真实需求 · market-research	精选	-	-
+检查图片导出是否丢信息 · image	精选	-	-
+把开发记录写成周报 · smart-weekly-report	归组	周报与下周计划	-
+逐题模拟岗位面试 · interview-simulator	归组	岗位模拟面试官	-
+用岗位要求核对简历 · resume-assistant	归组	把经历写成可追问的简历	-
+中文通知与会议材料校对 · chinese-official-writing	待补	-	-
+检查网页在小屏幕上的交互 · frontend-design-pro	待补	-	-
+用 Tavily 查证版本变化 · openclaw-tavily-search	精选	-	Tavily 检索与查证
+在多个搜索服务间分配查询 · web-search-plus	精选	-	-
+把公开网页整理成可读资料 · jina-reader	精选	-	-
+本地 OCR 后复核数字 · ocr-local	归组	PaddleOCR	-
+从 JSON 生成可编辑 PPT · pptx-generator	待补	-	-
+核对家庭自动化的触发条件 · homeassistant-skill	导航	-	-
+选出值得自动化的重复任务 · automation-workflows	归组	设计跨 App 自动化	-
+把异构资料转成 Markdown · markdown-converter	归组	MarkItDown	-
+在本地笔记里找旧结论 · qmd	精选	-	-
+检查 CalDAV 跨设备日历 · caldav-calendar	导航	-	-
+核对 Remotion 动画时间线 · remotion-best-practices	归组	双语字幕术语与断句	-
+核对英文论文中的结论与引用 · academic-writing	归组	论文保真编辑	-
+画出带重试与去重的流程图 · mermaid-diagrams	归组	业务流程转 Mermaid	-
+给跨城行程留出换乘余量 · travel-manager	撤下	-	-

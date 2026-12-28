@@ -1,6 +1,8 @@
 # ClawHub 分领域选用手册
 
-[优先试用 10 项](https://labixiaoq.github.io/AI-tools/?via=hubpick) · [全部 36 项](https://labixiaoq.github.io/AI-tools/?via=focus) · [可直接读原文的 12 个用法](https://labixiaoq.github.io/AI-tools/?via=hubdirect) · [社区讨论](https://labixiaoq.github.io/AI-tools/?via=voices) · [案例验证](https://labixiaoq.github.io/AI-tools/?via=hubtests)
+> 本文为历史调研档案，保留原始统计和试用记录。当前展示的条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。
+
+[优先试用](https://labixiaoq.github.io/AI-tools/?via=hubpick) · [精选专题](https://labixiaoq.github.io/AI-tools/?via=focus) · [读取原文](https://labixiaoq.github.io/AI-tools/?via=hubdirect) · [社区讨论](https://labixiaoq.github.io/AI-tools/?via=voices) · [案例验证](https://labixiaoq.github.io/AI-tools/?via=hubtests)
 
 在仓库根目录打开 Codex，输入 `$clawhub-guide` 加技能名和任务。只想看看用法，可以在网页复制中文案例。没有项目技能时，让 Codex 直接读取下方链接里的本地文件。联网工具还需要服务、脚本和相应权限。
 

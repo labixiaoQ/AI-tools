@@ -115,7 +115,7 @@ def provenance(local, tools):
     categories=list(dict.fromkeys(t['cat'] for t in tools))
     lines=['# 逐项来源索引','',
            '[在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)','',
-           f'共 {len(tools)+len(local)} 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。','',
+           f'共 {len(tools)+len(local)} 条历史来源记录，包含归组和已撤下的资料。当前条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。','',
            '推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。','']
     for n,cat in enumerate(categories,1):
         lines.append(f'- [{cat}](#src-{n})')
