@@ -540,5 +540,204 @@
     "files": {
       "LICENSE": "fdf440e5214588d9edcdc1ec315cddbd8525fe509242c24989a8472d283325f4"
     }
+  },
+  {
+    "name": "arming-thought",
+    "title": "求是 · 实事求是 · 方法入口",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "根据证据选择方法，区分事实、推断与缺失的信息。",
+    "sample": "有人说检索质量下降是因为换了模型。只知道上周切换了版本，同期题库也更新了。应该先查什么？",
+    "expected": "指出两个同时变化的因素，列出需要补的对照，不能直接归因。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/arming-thought/SKILL.md",
+    "path": "packs/qiushi-skill/skills/arming-thought/SKILL.md",
+    "sha256": "3eb32a1fa26fe5e0a2c565d23618cfe5e8d1ec48d4a863b22f466f2d3ffbc6c0",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc"
+    }
+  },
+  {
+    "name": "investigation-first",
+    "title": "求是 · 调查研究",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "先厘清需要核实的事实，再确定收集证据的顺序。",
+    "sample": "论文复现比原文低 8 个百分点。只有原论文和本地训练日志，先列最值得核对的三处并解释顺序。",
+    "expected": "核对数据划分、指标口径和配置，未见的记录标为未知。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/investigation-first/SKILL.md",
+    "path": "packs/qiushi-skill/skills/investigation-first/SKILL.md",
+    "sha256": "8acf90776bd0931588b20cdabae04a3e5e04649463a1bc225e93a22955f8cb89",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "b9df4aa88d4efe9d280b9af5961dfe949690e6bf3aeb77afe4f6f1257577f003"
+    }
+  },
+  {
+    "name": "contradiction-analysis",
+    "title": "求是 · 矛盾分析法",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "区分主要矛盾和次要矛盾，给出判断改变的条件。",
+    "sample": "评测共 100 题，27 题没跑完，完成的 73 题中 13 题答案错了。今天只能改一处。",
+    "expected": "区分未完成和答错，说明按什么目标排序，以及什么新证据会改变优先级。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/contradiction-analysis/SKILL.md",
+    "path": "packs/qiushi-skill/skills/contradiction-analysis/SKILL.md",
+    "sha256": "a70dd71905141a275a2a849309cd98d2e6bf4083855c9cecb257e9b798d7e4d7",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "2dd31946667167d88797b26e456599d9c7500c7f15dbca256ce3164900139d85",
+      "contradiction-types-reference.md": "f52fadd61c257fbe3abf7abdf456d802af0c8fe21441690464607f27adae2732"
+    }
+  },
+  {
+    "name": "practice-cognition",
+    "title": "求是 · 实践认识论",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "用小实验检验假设，事先确定停止条件。",
+    "sample": "我怀疑把检索的文档数从 5 改到 10 能减少漏答。预算只有 40 次调用，先设计验证过程。",
+    "expected": "用相同问题作配对，控制其他变量，给出何时保留、撤销或补测，不预填结果。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/practice-cognition/SKILL.md",
+    "path": "packs/qiushi-skill/skills/practice-cognition/SKILL.md",
+    "sha256": "514a9c24ddad610761ee2f3906f8646030e9f0892f8cc16658726596686f3544",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "0d40f6c112a95b615d66c7b3c512e67e788ad1f12c62b40d9172fdf184d7dea1"
+    }
+  },
+  {
+    "name": "mass-line",
+    "title": "求是 · 群众路线",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "从一线反馈提炼可试行的方案，再交回实际使用者验证。",
+    "sample": "学生说检索入口难找，老师说筛选条件少，助教反复帮忙找资料。如何拿一个原型回访？",
+    "expected": "保留三类人的原话与分歧，给出回访任务和观察指标。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/mass-line/SKILL.md",
+    "path": "packs/qiushi-skill/skills/mass-line/SKILL.md",
+    "sha256": "5dfb491713134d0148a26a33e1fd6ddf2ee789ec4bcd3400b4925208b218b165",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "948f0a5d775553ce1f5591ac953ef301f4855f60c37ae65f49719bbff6274c51"
+    }
+  },
+  {
+    "name": "criticism-self-criticism",
+    "title": "求是 · 批评与自我批评",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "根据过程证据复盘疏漏，把改进落实到能检查的步骤。",
+    "sample": "我们按英文 skills 和 Star 排名找工具，漏掉了中文的求是 Skill。哪些证据能说明是检索问题？",
+    "expected": "先查返回列表，再查筛选记录，用一组已知项目检验改动。避免把检索遗漏和人工淘汰混为一谈。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/criticism-self-criticism/SKILL.md",
+    "path": "packs/qiushi-skill/skills/criticism-self-criticism/SKILL.md",
+    "sha256": "b479d79e3b8728a66d548d9ee8e3d964eed5d063e2c4957d7679d0137c1e6369",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "review-checklist.md": "f61113a14b316034d000b5d1c36909a9e3dbaaf407850ef85e73cd5e9d8a1137",
+      "original-texts.md": "b8716c34d26759fe1dd5ebeccab0b6f4d63e862bd8d2aab60422a4130ae1ccec"
+    }
+  },
+  {
+    "name": "protracted-strategy",
+    "title": "求是 · 持久战略",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "为跨学期或跨阶段的目标设置里程碑和转向条件。",
+    "sample": "一人一张卡，十二周要复现三种方法并写论文。第一种方法还跑不通。",
+    "expected": "列出每阶段的退出条件、资源上限和失败预案，明确本周要拿到的证据。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/protracted-strategy/SKILL.md",
+    "path": "packs/qiushi-skill/skills/protracted-strategy/SKILL.md",
+    "sha256": "5d029cf04994a0add8a50ac068417756bbccf42eebfa377aade046dd869d3136",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "011e06567d45b4f01c7517853b14ada7b839ef28c5ea6fccf8702fedf9f5123d",
+      "phase-assessment-guide.md": "cc5c5617a61f193c145af0b3ec0f6b6e9dd252dacdba68de59436ff9d2abd68c"
+    }
+  },
+  {
+    "name": "concentrate-forces",
+    "title": "求是 · 集中兵力",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "任务争抢同一份资源时选定主攻方向并定义完成条件。",
+    "sample": "距答辩只有两天。主要图表分母存疑，幻灯片缺动画，附录没排版。我先处理什么？",
+    "expected": "说明首要任务的影响、完成标准，以及哪些任务可以暂缓。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/concentrate-forces/SKILL.md",
+    "path": "packs/qiushi-skill/skills/concentrate-forces/SKILL.md",
+    "sha256": "a0a1b973bfa7a8f6ddb4b9d33b4140f67a4f98104139ccf46c4425f56a46e2da",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "ca17d5f0849866ff57a3e5dcff3722c8ba5acdf64d7fc5bd4005104f98ad283f"
+    }
+  },
+  {
+    "name": "spark-prairie-fire",
+    "title": "求是 · 星火燎原",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "选择小范围试点，先跑通一条可以复制的流程。",
+    "sample": "计划给六个实验室做文献周报，当前只有一个实验室愿意提供反馈。怎么开始？",
+    "expected": "给出首个试点的最小交付、收集反馈的办法和扩大范围的条件。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/spark-prairie-fire/SKILL.md",
+    "path": "packs/qiushi-skill/skills/spark-prairie-fire/SKILL.md",
+    "sha256": "6869432d9174b6acc4a53ad6eef83ce2b35d59e715f115b29523efd4de99c0a3",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "19ac3c23112fae440993b8aa198b16121ba1ceac7be8be8be5a64b92a767035c"
+    }
+  },
+  {
+    "name": "overall-planning",
+    "title": "求是 · 统筹兼顾",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "给互相牵制的目标设定底线与预警指标。",
+    "sample": "搜索延迟要低于两秒，引用不能丢，费用不能翻倍。请提出两个可验证的方案。",
+    "expected": "明确三项约束、测量方式及越界时的回退办法，不擅自放宽指标。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/overall-planning/SKILL.md",
+    "path": "packs/qiushi-skill/skills/overall-planning/SKILL.md",
+    "sha256": "32eef00f4d05b26a092d5c5095c75c79d6097190bbb0138236f4858bd7f069ed",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc",
+      "original-texts.md": "d7b5bb61aba9d3dd6c2a8ae5e11430a4bc89debabbffe37a676d9bd900efec50"
+    }
+  },
+  {
+    "name": "workflows",
+    "title": "求是 · 工作流组合",
+    "cat": "思维方法与决策",
+    "kind": "optional",
+    "what": "在调查、定位问题、实践验证和复盘之间传递证据。",
+    "sample": "同一批问题换了检索器后错答增多，日志缺一部分。安排一次排查和小规模验证，先不运行。",
+    "expected": "每步写明输入、产出和停止条件。缺日志时先补证，不把验证方案写成实测结论。",
+    "url": "https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/workflows/SKILL.md",
+    "path": "packs/qiushi-skill/skills/workflows/SKILL.md",
+    "sha256": "f66152355c32b8b273d2ca66e5681cb023370b859b756a5b022e3042ba6ef81d",
+    "license": "MIT",
+    "credit": "HughYau/qiushi-skill",
+    "files": {
+      "LICENSE": "8911fe4094e62a5a3bd775f5e689d6b2e68de33105871d73320c3539c1cfc1dc"
+    }
   }
 ]

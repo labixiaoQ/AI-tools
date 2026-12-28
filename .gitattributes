@@ -1,3 +1,4 @@
 * text=auto eol=lf
 .agents/skills/** -text
 patterns/** -text
+packs/** -text

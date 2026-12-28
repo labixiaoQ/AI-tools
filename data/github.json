@@ -533,6 +533,74 @@
     "zotero/zotero": {
       "stars": 16329,
       "archived": false
+    },
+    "HughYau/qiushi-skill": {
+      "stars": 4021,
+      "archived": false
+    },
+    "leezythu/maoxuan-skill": {
+      "stars": 1334,
+      "archived": false
+    },
+    "HughYau/AcademicForge": {
+      "stars": 2703,
+      "archived": false
+    },
+    "HughYau/AIscientists_prompts": {
+      "stars": 66,
+      "archived": false
+    },
+    "BiscuitCoder/seek-truth-from-facts-skill": {
+      "stars": 7,
+      "archived": false
+    },
+    "lijigang/ljg-skill-roundtable": {
+      "stars": 305,
+      "archived": false
+    },
+    "lijigang/ljg-skill-the-one": {
+      "stars": 53,
+      "archived": false
+    },
+    "tjboudreaux/cc-thinking-skills": {
+      "stars": 1841,
+      "archived": false
+    },
+    "mattnowdev/thinking-partner": {
+      "stars": 250,
+      "archived": false
+    },
+    "yaojingang/yao-open-skills": {
+      "stars": 1343,
+      "archived": false
+    },
+    "fzfclee/consulting-skills": {
+      "stars": 8,
+      "archived": false
+    },
+    "sdyckjq-lab/llm-wiki-skill": {
+      "stars": 2639,
+      "archived": false
+    },
+    "langgptai/wonderful-prompts": {
+      "stars": 6401,
+      "archived": false
+    },
+    "Adkid-Zephyr/oral-paper-skill": {
+      "stars": 650,
+      "archived": false
+    },
+    "huangmingche/first-principles-skill": {
+      "stars": 24,
+      "archived": false
+    },
+    "zhangtianruiwork-droid/Maoxuan-Changzheng": {
+      "stars": 473,
+      "archived": false
+    },
+    "AgrEconLab/critical-thinking-coach": {
+      "stars": 3,
+      "archived": false
     }
   },
   "mentions": {
@@ -1007,6 +1075,37 @@
         "作者推荐",
         "Miles · Codex 做 PPT 的选型经验",
         "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ]
+    ],
+    "HughYau/qiushi-skill": [
+      [
+        "清单收录",
+        "iwanderleo/everythingskill.net",
+        "https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055"
+      ],
+      [
+        "清单收录",
+        "kou35/Awesome-social-skill",
+        "https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73"
+      ]
+    ],
+    "leezythu/maoxuan-skill": [
+      [
+        "清单收录",
+        "iwanderleo/everythingskill.net",
+        "https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1126"
+      ],
+      [
+        "清单收录",
+        "kou35/Awesome-social-skill",
+        "https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L74"
+      ]
+    ],
+    "HughYau/AcademicForge": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L164"
       ]
     ]
   }

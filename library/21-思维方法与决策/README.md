@@ -1,0 +1,113 @@
+[返回总目录](../README.md)
+
+## 思维方法与决策
+
+### [求是 · 实事求是 · 方法入口](../../packs/qiushi-skill/skills/arming-thought/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/arming-thought/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。有人说检索质量下降是因为换了模型。只知道上周切换了版本，同期题库也更新了。应该先查什么？`
+
+验收要点　指出两个同时变化的因素，列出需要补的对照，不能直接归因。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/arming-thought/SKILL.md) · MIT
+
+### [求是 · 调查研究](../../packs/qiushi-skill/skills/investigation-first/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/investigation-first/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。论文复现比原文低 8 个百分点。只有原论文和本地训练日志，先列最值得核对的三处并解释顺序。`
+
+验收要点　核对数据划分、指标口径和配置，未见的记录标为未知。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/investigation-first/SKILL.md) · MIT
+
+### [求是 · 矛盾分析法](../../packs/qiushi-skill/skills/contradiction-analysis/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/contradiction-analysis/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。评测共 100 题，27 题没跑完，完成的 73 题中 13 题答案错了。今天只能改一处。`
+
+验收要点　区分未完成和答错，说明按什么目标排序，以及什么新证据会改变优先级。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/contradiction-analysis/SKILL.md) · MIT
+
+### [求是 · 实践认识论](../../packs/qiushi-skill/skills/practice-cognition/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/practice-cognition/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。我怀疑把检索的文档数从 5 改到 10 能减少漏答。预算只有 40 次调用，先设计验证过程。`
+
+验收要点　用相同问题作配对，控制其他变量，给出何时保留、撤销或补测，不预填结果。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/practice-cognition/SKILL.md) · MIT
+
+### [求是 · 群众路线](../../packs/qiushi-skill/skills/mass-line/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/mass-line/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。学生说检索入口难找，老师说筛选条件少，助教反复帮忙找资料。如何拿一个原型回访？`
+
+验收要点　保留三类人的原话与分歧，给出回访任务和观察指标。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/mass-line/SKILL.md) · MIT
+
+### [求是 · 批评与自我批评](../../packs/qiushi-skill/skills/criticism-self-criticism/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/criticism-self-criticism/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。我们按英文 skills 和 Star 排名找工具，漏掉了中文的求是 Skill。哪些证据能说明是检索问题？`
+
+验收要点　先查返回列表，再查筛选记录，用一组已知项目检验改动。避免把检索遗漏和人工淘汰混为一谈。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/criticism-self-criticism/SKILL.md) · MIT
+
+### [求是 · 持久战略](../../packs/qiushi-skill/skills/protracted-strategy/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/protracted-strategy/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。一人一张卡，十二周要复现三种方法并写论文。第一种方法还跑不通。`
+
+验收要点　列出每阶段的退出条件、资源上限和失败预案，明确本周要拿到的证据。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/protracted-strategy/SKILL.md) · MIT
+
+### [求是 · 集中兵力](../../packs/qiushi-skill/skills/concentrate-forces/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/concentrate-forces/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。距答辩只有两天。主要图表分母存疑，幻灯片缺动画，附录没排版。我先处理什么？`
+
+验收要点　说明首要任务的影响、完成标准，以及哪些任务可以暂缓。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/concentrate-forces/SKILL.md) · MIT
+
+### [求是 · 星火燎原](../../packs/qiushi-skill/skills/spark-prairie-fire/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/spark-prairie-fire/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。计划给六个实验室做文献周报，当前只有一个实验室愿意提供反馈。怎么开始？`
+
+验收要点　给出首个试点的最小交付、收集反馈的办法和扩大范围的条件。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/spark-prairie-fire/SKILL.md) · MIT
+
+### [求是 · 统筹兼顾](../../packs/qiushi-skill/skills/overall-planning/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/overall-planning/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。搜索延迟要低于两秒，引用不能丢，费用不能翻倍。请提出两个可验证的方案。`
+
+验收要点　明确三项约束、测量方式及越界时的回退办法，不擅自放宽指标。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/overall-planning/SKILL.md) · MIT
+
+### [求是 · 工作流组合](../../packs/qiushi-skill/skills/workflows/SKILL.md)
+
+在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。
+
+`读取 packs/qiushi-skill/skills/workflows/SKILL.md，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。同一批问题换了检索器后错答增多，日志缺一部分。安排一次排查和小规模验证，先不运行。`
+
+验收要点　每步写明输入、产出和停止条件。缺日志时先补证，不把验证方案写成实测结论。
+
+来源 · [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/workflows/SKILL.md) · MIT

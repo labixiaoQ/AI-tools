@@ -61,7 +61,7 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
+COMMON_FILES = ["data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
                 ".agents/skills/paired-run-audit/scripts/audit.py"]
 
@@ -189,7 +189,7 @@ def main():
             for f,s in pages.items():
                 z.writestr("AI-toolkit/"+f,s)
     print({"外部资源":len(tools), **{k:sum(i["kind"]==k for i in local)
-              for k in ("本地 Skill","上游 Prompt","提示词")}})
+              for k in ("本地 Skill","按需 Skill","上游 Prompt","提示词")}})
 
 
 if __name__ == "__main__":

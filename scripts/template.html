@@ -75,6 +75,8 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 .origin:hover{text-decoration:none}.origin:hover span{text-decoration:underline}
 #body .origin{font-size:14px;margin-top:16px}
 #legend a{display:inline-block;margin-right:8px}.signal{margin-top:8px}
+@media(max-width:550px){#stats{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 20px}#stats span{white-space:nowrap}}
+@media(min-width:551px){#stats span+span::before{content:"　·　"}}
 </style>
 </head>
 <body>
@@ -103,11 +105,15 @@ const $=id=>document.getElementById(id);
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e};
 const button=(label,fn)=>{const b=el('button',label);b.onclick=fn;return b};
 const cats=['全部任务',...new Set(items.map(i=>i.cat))];
-const types=['全部类型','本地 Skill',...(items.some(i=>i.kind==='上游 Prompt')?['上游 Prompt']:[]),'提示词',...new Set(items.filter(i=>!i.copy).map(i=>i.kind))];
+const types=['全部类型','本地 Skill','按需 Skill',...(items.some(i=>i.kind==='上游 Prompt')?['上游 Prompt']:[]),'提示词',...new Set(items.filter(i=>!i.copy).map(i=>i.kind))];
 let cat=cats[0],type=types[0],timer,recentOnly=false;
 $('latest').onclick=()=>{recentOnly=!recentOnly;render()};
 const count=fn=>items.filter(fn).length;
-$('stats').textContent=count(i=>i.source)+' 个本地 Skill　·　'+count(i=>i.copy&&!i.source)+' 条提示词　·　'+count(i=>!i.copy)+' 个外部条目';
+$('stats').textContent=count(i=>i.source&&!i.optional)+' 个本地 Skill　·　'+count(i=>i.optional)+' 个按需 Skill　·　'+count(i=>i.copy&&!i.source)+' 条提示词　·　'+count(i=>!i.copy)+' 个外部条目';
+{
+  const values=$('stats').textContent.split('　·　');
+  $('stats').replaceChildren(...values.map(v=>el('span',v)));
+}
 function detail(title,body,copy,label='复制提示词'){
   $('title').textContent=title;$('body').textContent=body;
   $('copy').hidden=!copy;$('copy').textContent=label;
@@ -139,8 +145,8 @@ function guide(i){
     const direct=button('复制提示词原文',()=>clip(i.copy,direct));
     direct.id='direct';copySample.before(direct);
   } else {
-    const link=el('a','查看 Codex 使用说明 ↗');
-    link.href='https://github.com/labixiaoQ/AI-tools#readme';link.target='_blank';link.rel='noopener noreferrer';
+    const link=el('a',i.optional?'求是方法与使用示例 ↗':'查看 Codex 使用说明 ↗');
+    link.href=i.optional?'https://github.com/labixiaoQ/AI-tools/blob/main/reports/qiushi.md':'https://github.com/labixiaoQ/AI-tools#readme';link.target='_blank';link.rel='noopener noreferrer';
     body.append(document.createElement('br'),link);
   }
   if(i.paired){
@@ -177,6 +183,7 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  '求是 Skill 在「思维方法与决策」中。按需 Skill 保存在 packs 文件夹，复制案例后在项目中读取对应文件，不会全局生效。',
   '每张卡片都有来源链接。本库原创标记指向原始技能文件或提示词所在行。第三方原文链接到对应版本，试用任务和讲解由本库编写。',
   'Star 按 GitHub 仓库统计，排序会把未关联仓库的条目放到最后。作者推荐来自署名文章，周刊投稿可能是作者自荐，清单收录只表示列入相关目录。出处可能只介绍同仓库的一部分工具。星标和收录不代表效果实测。',
   '外部项目的「复制试用任务」是本手册编写的示例，需要先打开或安装相应工具。',
@@ -199,7 +206,7 @@ function card(i){
   const meta=el('div','','meta');meta.append(el('span',i.kind,'tag'),el('span',i.cat));
   if(i.recent)meta.append(el('span','新增','new'));
   box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
-  if(i.source)box.append(el('code',i.call.split(' ')[0],'cmd'));
+  if(i.source)box.append(el('code',i.optional||i.call.split(' ')[0],'cmd'));
 
   if(i.tip)box.append(el('p',i.tip,'tip'));
   box.append(sourceLink(i));
@@ -224,7 +231,7 @@ function card(i){
                 button(i.source?'复制调用示例':'复制提示词',()=>clip(i.copy)));
   }else{
     const label=el('span','查阅于 '+i.date);
-    if(i.recent && i.tip){
+    if(i.trial && i.tip){
       const task=button('复制试用任务',()=>clip(i.tip));task.className='task';
       foot.append(task,label);
     }else{
@@ -249,6 +256,7 @@ $('asof').textContent=items.find(i=>i.asof)?.asof||'—';
 const sources={author:'作者推荐',weekly:'周刊投稿',list:'清单收录'};
 const args=new URLSearchParams(location.search);
 recentOnly=args.get('recent')==='1';
+if(args.has('q'))$('q').value=args.get('q').slice(0,160);
 cat=cats[Number(args.get('group'))]||cats[0];
 for(const id of ['stars','via']){
   const select=$(id);
@@ -257,7 +265,8 @@ for(const id of ['stars','via']){
 }
 let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
 $('rank').onclick=()=>{byStars=!byStars;render()};
-const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
+const methodTerms={'contradiction-analysis':' 矛盾论 主要矛盾','practice-cognition':' 实践论','investigation-first':' 反对本本主义'};
+const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
 function render(){
   [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
   $('latest').setAttribute('aria-pressed',recentOnly);
@@ -269,6 +278,9 @@ function render(){
     const u=new URL(location.href);
     for(const [k,v] of [['recent',recentOnly?'1':''],['group',cats.indexOf(cat)],['stars',min],['via',via],['sort',byStars?'stars':min?'default':'']]){
       if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);
+    }
+    if(u.searchParams.has('q')){
+      if(u.searchParams.get('q')!==$('q').value)u.searchParams.delete('q');
     }
     if(u.href!==location.href)history.replaceState(null,'',u);
   }

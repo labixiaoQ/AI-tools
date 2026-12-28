@@ -220,3 +220,20 @@ Codex 与 Agent	指南	Awesome Agent Skills · libukai	https://github.com/libuka
 演示与 PPT	代码	PPTAgent	https://github.com/icip-cas/PPTAgent	从论文和长报告规划演示结构与页面	用一篇公开论文做七分钟汇报，先给逐页结论和图号，保留一页负结果。	2026-12-28
 求职与团队协作	代码	AI Job Search	https://github.com/ai-job-search-dev/ai-job-search	在本机整理职位、匹配经历、准备不同版本的求职材料	将两条职位要求映射到匿名项目经历，保留待补证据清单，不改写数字、不外发。	2026-12-28
 视频与音频	应用	MoneyPrinterTurbo	https://github.com/harry0703/MoneyPrinterTurbo	将主题或文案拆成短视频制作任务	只用自有素材做 20 秒操作介绍，核对字幕断句、画面时点与授权范围。	2026-12-28
+思维方法与决策	Skill	求是 Skill（Qiushi）	https://github.com/HughYau/qiushi-skill	实事求是、矛盾分析法、实践认识论、调查研究等九种方法，另有入口与工作流。	给出上周失败的一个实际任务。先区分事实和推测，再选一种方法，说明还需什么证据才能下判断。	2026-12-28
+思维方法与决策	Skill	毛选 Skill · leezythu	https://github.com/leezythu/maoxuan-skill/blob/4376a65020b1fd96af65052ccd30accaddedc3f1/SKILL.md	从问题、阶段和相关方入手分析策略，适合梳理复杂决策。	公司要同时推两个产品，但共用一个交付团队。先核实产能和客户承诺，再讨论分期。	2026-12-28
+文献检索与综述	配套	AcademicForge	https://github.com/HughYau/AcademicForge	求是作者维护的学术技能选配工具，可按研究环节寻找技能。	只查适用于 Codex 的文献综述和论文插图工具，列出原项目、安装范围和依赖，不安装。	2026-12-28
+论文写作与润色	Prompt库	AIscientists Prompts	https://github.com/HughYau/AIscientists_prompts	按研究和写作任务查找 AI Scientist 系列中的提示词。	找一条评审模板，用在摘要草稿上，把可由摘要核实的意见和需要全文的意见分开。	2026-12-28
+思维方法与决策	Skill	实事求是 · Seek Truth from Facts	https://github.com/BiscuitCoder/seek-truth-from-facts-skill/blob/842877f02de0f33d9821f0f0355fde551c351036/SKILL.md	从现状出发，梳理假设与现实条件之间的冲突。	我认为用户因为界面难用才流失。现有证据只有两条工单，列出反例和能区分解释的访谈问题。	2026-12-28
+思维方法与决策	Skill	李继刚 · 圆桌讨论	https://github.com/lijigang/ljg-skill-roundtable/blob/754e9e9ef4d3dccd7d4c453b8e81b13d668677e9/skills/ljg-roundtable/SKILL.md	让不同立场围绕同一个判断提出质疑，再归纳尚未解决的分歧。	就研究数据要不要公开，分别从复现、隐私和维护成本发问。模拟观点不要冒充真实受访者。	2026-12-28
+思维方法与决策	Skill	李继刚 · 本质提取器	https://github.com/lijigang/ljg-skill-the-one/blob/b04f09c760e1a602d38288350e4fcf07f808e840/skills/ljg-the-one/SKILL.md	用第一性原理提炼一个概念的核心关系和可视化卡片。	解释“复现成本”，区分等待时间、计算开销和人工成本，举一个不适合用单一公式概括的例子。	2026-12-28
+思维方法与决策	Skill	CC Thinking Skills	https://github.com/tjboudreaux/cc-thinking-skills	按决策情境选择有限理性、能力圈等思维工具。	只有两天选型，比较“找最优解”和“满足底线即停止”，提前规定不能妥协的条件。	2026-12-28
+思维方法与决策	Skill	Thinking Partner	https://github.com/mattnowdev/thinking-partner/blob/ce95b6280660652d67bfc3fc36f8d7f941538f7f/skills/thinking-partner/SKILL.md	按问题匹配不同心智模型，检查决策中的盲点。	我们准备重写已有工具。用两个不同角度审视维护成本，列出会让建议反转的新信息。	2026-12-28
+思维方法与决策	Skill	Yao Crux · 找关键分歧	https://github.com/yaojingang/yao-open-skills/blob/bcdcd5e0a089dc321fd0fbddeba31bf2707835ca/skills/yao-crux-skill/SKILL.md	把争论改写为能被证据检验的关键问题。	团队认为首屏慢和价格高分别导致转化低。请指出哪项可观察结果能改变双方判断。	2026-12-28
+思维方法与决策	Skill	Consulting Skills	https://github.com/fzfclee/consulting-skills	按任务选取咨询分析方法，包含 5W1H、归纳整理和假设推理。	对延期问题先列 5W1H 事实表，再为两种可能原因各找一个可推翻它的证据。	2026-12-28
+调研与资料整理	Skill	LLM Wiki · 个人知识库	https://github.com/sdyckjq-lab/llm-wiki-skill/blob/87ef029732a3175e65e9e6d77403e44892f9c045/SKILL.md	把多次阅读的资料整理成相互链接、可以增量更新的笔记。	把两份版本不同的规范整理到同一主题页，日期、差异和各自来源不要合并丢失。	2026-12-28
+Codex 与 Agent	Prompt库	Wonderful Prompts 中文精选	https://github.com/langgptai/wonderful-prompts	按中文任务检索提示词，适合查找可复用的写作与问答模板。	选择一条讲解概念的模板，分别给中学生和研究生讲同一个例子，核对定义是否一致。	2026-12-28
+论文写作与润色	Skill	Oral Paper Skill	https://github.com/Adkid-Zephyr/oral-paper-skill/blob/a2c4bc41b3aa6946b2ccce1c844ce9936ef83308/skills/oral-paper-skill/SKILL.md	从会议口头报告论文摘要中提取研究表达习惯，供作者审视自己的工作。	把我的摘要拆成问题、证据和边界，指出一条缺少实验支持的叙述，不根据表达方式预测录用。	2026-12-28
+思维方法与决策	Skill	First Principles · 追问前提	https://github.com/huangmingche/first-principles-skill/blob/0b0a43346f967d1c9c90933f56e176ccae201621/SKILL.md	检查定义、约束和习惯性假设，重新推导备选做法。	把“必须买新服务器”拆成目标和假设，区分不可更改的延迟要求与可调整的调度规则。	2026-12-28
+思维方法与决策	Skill	毛选长征机	https://github.com/zhangtianruiwork-droid/Maoxuan-Changzheng/blob/52131fcbd4b82e94c9e207edb33352d3fd3bccf8/maoxuan-enhanced-skill/SKILL.md	通过多轮问答先做调查，再判断问题和阶段，适合跟进长周期计划。	三个月要完成论文复现，第一周只解决数据获取。明确什么结果值得继续，哪些情况需要改题。	2026-12-28
+思维方法与决策	Skill	批判性思维教练	https://github.com/AgrEconLab/critical-thinking-coach/blob/c72e49c4bf26703f7dbbda8d0262f63e98765f09/SKILL.md	用苏格拉底式提问检查论证前提和反例。	我认为在线课程的完课率就代表教学质量。一次问我一个问题，让我自己找出反例。	2026-12-28

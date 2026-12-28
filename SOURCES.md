@@ -2,7 +2,7 @@
 
 [在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)
 
-共 314 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
+共 342 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
 
 推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。
 
@@ -26,6 +26,7 @@
 - [数据工程与 SQL](#src-18)
 - [游戏设计与开发](#src-19)
 - [旅行与日常规划](#src-20)
+- [思维方法与决策](#src-21)
 
 <a id="src-1"></a>
 
@@ -56,6 +57,8 @@
 | ARS · Codex | Skill | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L53) |
 | Anti-Defensive Writing | Prompt库 | [Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) | — |
 | PaperOrchestra | 代码 | [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | — |
+| AIscientists Prompts | Prompt库 | [HughYau/AIscientists_prompts](https://github.com/HughYau/AIscientists_prompts) | — |
+| Oral Paper Skill | Skill | [Adkid-Zephyr/oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill/blob/a2c4bc41b3aa6946b2ccce1c844ce9936ef83308/skills/oral-paper-skill/SKILL.md) | — |
 
 <a id="src-2"></a>
 
@@ -85,6 +88,7 @@
 | Open Notebook | 应用 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | — |
 | MinerU | 代码 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | — |
 | PDFMathTranslate | 应用 | [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | — |
+| AcademicForge | 配套 | [HughYau/AcademicForge](https://github.com/HughYau/AcademicForge) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L164) |
 
 <a id="src-3"></a>
 
@@ -113,6 +117,7 @@
 | GPT Researcher | 代码 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L283) |
 | LightRAG | 代码 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | — |
 | RAGFlow | 应用 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L276) |
+| LLM Wiki · 个人知识库 | Skill | [sdyckjq-lab/llm-wiki-skill](https://github.com/sdyckjq-lab/llm-wiki-skill/blob/87ef029732a3175e65e9e6d77403e44892f9c045/SKILL.md) | — |
 
 <a id="src-4"></a>
 
@@ -344,6 +349,7 @@
 | Vercel Skills CLI | 配套 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L110) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L112) |
 | Awesome Claude Code | 指南 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L1202) |
 | Awesome Agent Skills · libukai | 指南 | [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) | — |
+| Wonderful Prompts 中文精选 | Prompt库 | [langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts) | — |
 
 <a id="src-12"></a>
 
@@ -480,3 +486,33 @@
 | Interactive Trip Planner | Skill | [XiangXuX/codex.skills](https://github.com/XiangXuX/codex.skills/blob/9d73740143f2bde013af848c07250990e8e3d814/interactive-trip-planner/SKILL.md) | — |
 | Travel Planner | Skill | [auldsyababua/instructor-workflow](https://github.com/auldsyababua/instructor-workflow/blob/92702083b86145c72775c7d031acc26890192896/skills/travel-planner/SKILL.md) | — |
 | Tour Report | Skill | [pjt222/agent-almanac](https://github.com/pjt222/agent-almanac/blob/1e3697e34537ac0755a669ee0ec364f879b69163/skills/generate-tour-report/SKILL.md) | — |
+
+<a id="src-21"></a>
+
+## 思维方法与决策
+
+| 条目 | 类型 | 原始来源 | 仓库推荐与收录 |
+|---|---|---|---|
+| 求是 · 实事求是 · 方法入口 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/arming-thought/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 调查研究 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/investigation-first/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 矛盾分析法 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/contradiction-analysis/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 实践认识论 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/practice-cognition/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 群众路线 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/mass-line/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 批评与自我批评 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/criticism-self-criticism/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 持久战略 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/protracted-strategy/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 集中兵力 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/concentrate-forces/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 星火燎原 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/spark-prairie-fire/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 统筹兼顾 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/overall-planning/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 · 工作流组合 | 按需 Skill | [上游原文 · HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill/blob/d25b9a46a226bedc659561e72c487ab33d9a074a/skills/workflows/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 求是 Skill（Qiushi） | Skill | [HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1055) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L73) |
+| 毛选 Skill · leezythu | Skill | [leezythu/maoxuan-skill](https://github.com/leezythu/maoxuan-skill/blob/4376a65020b1fd96af65052ccd30accaddedc3f1/SKILL.md) | [清单收录 · iwanderleo/everythingskill.net](https://github.com/iwanderleo/everythingskill.net/blob/30f489a81cb6e0b9527bb45be96a27924c5fe1f5/app/data/skills.json?plain=1#L1126) · [清单收录 · kou35/Awesome-social-skill](https://github.com/kou35/Awesome-social-skill/blob/545d171d0e309965a79e05ddb7ee7f6a18cb2a34/README.md?plain=1#L74) |
+| 实事求是 · Seek Truth from Facts | Skill | [BiscuitCoder/seek-truth-from-facts-skill](https://github.com/BiscuitCoder/seek-truth-from-facts-skill/blob/842877f02de0f33d9821f0f0355fde551c351036/SKILL.md) | — |
+| 李继刚 · 圆桌讨论 | Skill | [lijigang/ljg-skill-roundtable](https://github.com/lijigang/ljg-skill-roundtable/blob/754e9e9ef4d3dccd7d4c453b8e81b13d668677e9/skills/ljg-roundtable/SKILL.md) | — |
+| 李继刚 · 本质提取器 | Skill | [lijigang/ljg-skill-the-one](https://github.com/lijigang/ljg-skill-the-one/blob/b04f09c760e1a602d38288350e4fcf07f808e840/skills/ljg-the-one/SKILL.md) | — |
+| CC Thinking Skills | Skill | [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) | — |
+| Thinking Partner | Skill | [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner/blob/ce95b6280660652d67bfc3fc36f8d7f941538f7f/skills/thinking-partner/SKILL.md) | — |
+| Yao Crux · 找关键分歧 | Skill | [yaojingang/yao-open-skills](https://github.com/yaojingang/yao-open-skills/blob/bcdcd5e0a089dc321fd0fbddeba31bf2707835ca/skills/yao-crux-skill/SKILL.md) | — |
+| Consulting Skills | Skill | [fzfclee/consulting-skills](https://github.com/fzfclee/consulting-skills) | — |
+| First Principles · 追问前提 | Skill | [huangmingche/first-principles-skill](https://github.com/huangmingche/first-principles-skill/blob/0b0a43346f967d1c9c90933f56e176ccae201621/SKILL.md) | — |
+| 毛选长征机 | Skill | [zhangtianruiwork-droid/Maoxuan-Changzheng](https://github.com/zhangtianruiwork-droid/Maoxuan-Changzheng/blob/52131fcbd4b82e94c9e207edb33352d3fd3bccf8/maoxuan-enhanced-skill/SKILL.md) | — |
+| 批判性思维教练 | Skill | [AgrEconLab/critical-thinking-coach](https://github.com/AgrEconLab/critical-thinking-coach/blob/c72e49c4bf26703f7dbbda8d0262f63e98765f09/SKILL.md) | — |

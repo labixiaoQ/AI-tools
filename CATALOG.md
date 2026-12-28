@@ -1,6 +1,6 @@
 # AI 工具与资源目录
 
-共 221 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
+共 238 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
 
 [使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)
 
@@ -24,6 +24,7 @@
 - [数据工程与 SQL](#group-18)
 - [游戏设计与开发](#group-19)
 - [旅行与日常规划](#group-20)
+- [思维方法与决策](#group-21)
 
 <a id="group-1"></a>
 
@@ -45,6 +46,8 @@
 | [ARS · Codex](https://github.com/Imbad0202/academic-research-skills-codex) | Skill | 面向 Codex 的独立学术研究工具包，需按该版本安装 | 只规划综述的纳入标准和检索式，等我确认后再检索，列出每次排除的原因。 | 2026-12-28 |
 | [Anti-Defensive Writing](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) | Prompt库 | 中英文学术写作提示词，处理反复自我辩解的段落 | 删掉摘要里重复的自我辩解，保留样本量、失效条件和不支持假设的结果。 | 2026-12-28 |
 | [PaperOrchestra](https://github.com/google-research/paper-orchestra) | 代码 | 把散乱的实验材料组织成论文草稿的多智能体研究项目 | 先从实验笔记中整理方法和证据索引，未报告的超参数标缺失，别猜数值。 | 2026-12-28 |
+| [AIscientists Prompts](https://github.com/HughYau/AIscientists_prompts) | Prompt库 | 按研究和写作任务查找 AI Scientist 系列中的提示词。 | 找一条评审模板，用在摘要草稿上，把可由摘要核实的意见和需要全文的意见分开。 | 2026-12-28 |
+| [Oral Paper Skill](https://github.com/Adkid-Zephyr/oral-paper-skill/blob/a2c4bc41b3aa6946b2ccce1c844ce9936ef83308/skills/oral-paper-skill/SKILL.md) | Skill | 从会议口头报告论文摘要中提取研究表达习惯，供作者审视自己的工作。 | 把我的摘要拆成问题、证据和边界，指出一条缺少实验支持的叙述，不根据表达方式预测录用。 | 2026-12-28 |
 
 <a id="group-2"></a>
 
@@ -69,6 +72,7 @@
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | 应用 | 围绕自选资料建立可以提问的研究笔记本 | 导入两篇观点相反的文章，分别找出它们使用的样本和时间范围，标出原文位置。 | 2026-12-28 |
 | [MinerU](https://github.com/opendatalab/MinerU) | 代码 | 把复杂排版的论文转成 Markdown 或结构化数据 | 试一篇双栏论文，抽查跨页表、公式编号、脚注和阅读顺序。 | 2026-12-28 |
 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 应用 | 保留排版的科技论文 PDF 翻译工具 | 先翻两页含公式的论文，对照原文检查上下标、变量和参考文献标题。 | 2026-12-28 |
+| [AcademicForge](https://github.com/HughYau/AcademicForge) | 配套 | 求是作者维护的学术技能选配工具，可按研究环节寻找技能。 | 只查适用于 Codex 的文献综述和论文插图工具，列出原项目、安装范围和依赖，不安装。 | 2026-12-28 |
 
 <a id="group-3"></a>
 
@@ -92,6 +96,7 @@
 | [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | 代码 | 组合本地资料和网页来源撰写调研报告 | 用两份公开年报核对产品发布时间，冲突处并列页码、日期和网页链接。 | 2026-12-28 |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | 代码 | 结合文本和图关系的资料检索框架 | 用三份含同名实体的文档提问，检查是否误把两家不同公司合并。 | 2026-12-28 |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | 应用 | 将文档解析、索引和带引用的检索问答串起来 | 导入两版制度，问一个新旧答案不同的问题，核对版本和引用段落。 | 2026-12-28 |
+| [LLM Wiki · 个人知识库](https://github.com/sdyckjq-lab/llm-wiki-skill/blob/87ef029732a3175e65e9e6d77403e44892f9c045/SKILL.md) | Skill | 把多次阅读的资料整理成相互链接、可以增量更新的笔记。 | 把两份版本不同的规范整理到同一主题页，日期、差异和各自来源不要合并丢失。 | 2026-12-28 |
 
 <a id="group-4"></a>
 
@@ -280,6 +285,7 @@
 | [Vercel Skills CLI](https://github.com/vercel-labs/skills) | 配套 | 按来源查找和管理可用技能的命令行工具 | 列出指定仓库里的技能和目标安装位置，先看文件清单，暂不安装。 | 2026-12-28 |
 | [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | 指南 | 按使用场景查找社区收录的扩展、工作流和指南 | 找一项图解工具，核对原仓库最近维护状态及它在 Codex 中所需的依赖。 | 2026-12-28 |
 | [Awesome Agent Skills · libukai](https://github.com/libukai/awesome-agent-skills) | 指南 | 整理官方技能、社区创意工具和安装方式 | 按演示文稿检索，区分 HTML 演示、整页图片和可编辑 PPTX。 | 2026-12-28 |
+| [Wonderful Prompts 中文精选](https://github.com/langgptai/wonderful-prompts) | Prompt库 | 按中文任务检索提示词，适合查找可复用的写作与问答模板。 | 选择一条讲解概念的模板，分别给中学生和研究生讲同一个例子，核对定义是否一致。 | 2026-12-28 |
 
 <a id="group-12"></a>
 
@@ -385,3 +391,22 @@
 | [Interactive Trip Planner](https://github.com/XiangXuX/codex.skills/blob/9d73740143f2bde013af848c07250990e8e3d814/interactive-trip-planner/SKILL.md) | Skill | 分轮确认偏好和旅行路线 | 用虚构出发地和预算先试一日游，另查最新开放时间。 | 2026-12-28 |
 | [Travel Planner](https://github.com/auldsyababua/instructor-workflow/blob/92702083b86145c72775c7d031acc26890192896/skills/travel-planner/SKILL.md) | Skill | 按交通、预算和节奏组织行程 | 先指定每日步行上限，隐去证件和真实订单号。 | 2026-12-28 |
 | [Tour Report](https://github.com/pjt222/agent-almanac/blob/1e3697e34537ac0755a669ee0ec364f879b69163/skills/generate-tour-report/SKILL.md) | Skill | 用 Quarto 组织地图和逐日行程 | 输入脱敏地点与日期，配置 Quarto 后再生成 HTML。 | 2026-12-28 |
+
+<a id="group-21"></a>
+
+## 思维方法与决策
+
+| 名称与出处 | 类型 | 适用任务 | 上手建议 | 查阅日期 |
+|---|---|---|---|---|
+| [求是 Skill（Qiushi）](https://github.com/HughYau/qiushi-skill) | Skill | 实事求是、矛盾分析法、实践认识论、调查研究等九种方法，另有入口与工作流。 | 给出上周失败的一个实际任务。先区分事实和推测，再选一种方法，说明还需什么证据才能下判断。 | 2026-12-28 |
+| [毛选 Skill · leezythu](https://github.com/leezythu/maoxuan-skill/blob/4376a65020b1fd96af65052ccd30accaddedc3f1/SKILL.md) | Skill | 从问题、阶段和相关方入手分析策略，适合梳理复杂决策。 | 公司要同时推两个产品，但共用一个交付团队。先核实产能和客户承诺，再讨论分期。 | 2026-12-28 |
+| [实事求是 · Seek Truth from Facts](https://github.com/BiscuitCoder/seek-truth-from-facts-skill/blob/842877f02de0f33d9821f0f0355fde551c351036/SKILL.md) | Skill | 从现状出发，梳理假设与现实条件之间的冲突。 | 我认为用户因为界面难用才流失。现有证据只有两条工单，列出反例和能区分解释的访谈问题。 | 2026-12-28 |
+| [李继刚 · 圆桌讨论](https://github.com/lijigang/ljg-skill-roundtable/blob/754e9e9ef4d3dccd7d4c453b8e81b13d668677e9/skills/ljg-roundtable/SKILL.md) | Skill | 让不同立场围绕同一个判断提出质疑，再归纳尚未解决的分歧。 | 就研究数据要不要公开，分别从复现、隐私和维护成本发问。模拟观点不要冒充真实受访者。 | 2026-12-28 |
+| [李继刚 · 本质提取器](https://github.com/lijigang/ljg-skill-the-one/blob/b04f09c760e1a602d38288350e4fcf07f808e840/skills/ljg-the-one/SKILL.md) | Skill | 用第一性原理提炼一个概念的核心关系和可视化卡片。 | 解释“复现成本”，区分等待时间、计算开销和人工成本，举一个不适合用单一公式概括的例子。 | 2026-12-28 |
+| [CC Thinking Skills](https://github.com/tjboudreaux/cc-thinking-skills) | Skill | 按决策情境选择有限理性、能力圈等思维工具。 | 只有两天选型，比较“找最优解”和“满足底线即停止”，提前规定不能妥协的条件。 | 2026-12-28 |
+| [Thinking Partner](https://github.com/mattnowdev/thinking-partner/blob/ce95b6280660652d67bfc3fc36f8d7f941538f7f/skills/thinking-partner/SKILL.md) | Skill | 按问题匹配不同心智模型，检查决策中的盲点。 | 我们准备重写已有工具。用两个不同角度审视维护成本，列出会让建议反转的新信息。 | 2026-12-28 |
+| [Yao Crux · 找关键分歧](https://github.com/yaojingang/yao-open-skills/blob/bcdcd5e0a089dc321fd0fbddeba31bf2707835ca/skills/yao-crux-skill/SKILL.md) | Skill | 把争论改写为能被证据检验的关键问题。 | 团队认为首屏慢和价格高分别导致转化低。请指出哪项可观察结果能改变双方判断。 | 2026-12-28 |
+| [Consulting Skills](https://github.com/fzfclee/consulting-skills) | Skill | 按任务选取咨询分析方法，包含 5W1H、归纳整理和假设推理。 | 对延期问题先列 5W1H 事实表，再为两种可能原因各找一个可推翻它的证据。 | 2026-12-28 |
+| [First Principles · 追问前提](https://github.com/huangmingche/first-principles-skill/blob/0b0a43346f967d1c9c90933f56e176ccae201621/SKILL.md) | Skill | 检查定义、约束和习惯性假设，重新推导备选做法。 | 把“必须买新服务器”拆成目标和假设，区分不可更改的延迟要求与可调整的调度规则。 | 2026-12-28 |
+| [毛选长征机](https://github.com/zhangtianruiwork-droid/Maoxuan-Changzheng/blob/52131fcbd4b82e94c9e207edb33352d3fd3bccf8/maoxuan-enhanced-skill/SKILL.md) | Skill | 通过多轮问答先做调查，再判断问题和阶段，适合跟进长周期计划。 | 三个月要完成论文复现，第一周只解决数据获取。明确什么结果值得继续，哪些情况需要改题。 | 2026-12-28 |
+| [批判性思维教练](https://github.com/AgrEconLab/critical-thinking-coach/blob/c72e49c4bf26703f7dbbda8d0262f63e98765f09/SKILL.md) | Skill | 用苏格拉底式提问检查论证前提和反例。 | 我认为在线课程的完课率就代表教学质量。一次问我一个问题，让我自己找出反例。 | 2026-12-28 |

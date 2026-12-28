@@ -2,7 +2,7 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**GitHub 版覆盖 20 个领域，包含 21 个 Codex Skill、72 条提示词和 221 个外部资源条目。** 部分外部条目也有本地副本。
+**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、11 个按需 Skill、72 条提示词和 238 个外部资源条目。** 部分外部条目也有本地副本。
 
 [**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
@@ -56,6 +56,7 @@ $scientific-writing 修改英文结果段 “Our method is consistently superior
 | [数据工程与 SQL](CATALOG.md#group-18) | 确认表粒度和时区 → 写 SQL → 用小表核账 | 检查重复订单、退款和月底边界 |
 | [游戏设计与开发](CATALOG.md#group-19) | 确定核心玩法 → 写最小原型 → 试玩 | 能完成一局，失败后可重开 |
 | [旅行与日常规划](CATALOG.md#group-20) | 记录时间和交通约束 → 排行程 → 准备雨天备选 | 出发前核实营业时间与预约要求 |
+| [思维方法与决策](CATALOG.md#group-21) | [求是](reports/qiushi.md) → 调查研究 → 矛盾分析 → 实践验证 | 证据能追溯，列明什么结果会改变判断 |
 
 ## 在 Codex 中使用
 
@@ -75,13 +76,15 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 
 ## 这次补充了什么
 
-[本轮新增](https://labixiaoq.github.io/AI-tools/?recent=1&sort=stars) 60 个外部项目、4 个可直接调用的 Skill 和 2 条原版提示词。打开 [万星项目](https://labixiaoq.github.io/AI-tools/?stars=10000) 或 [作者推荐](https://labixiaoq.github.io/AI-tools/?via=author)，可以继续按领域和关键词缩小范围。网页里的「本轮新增」可以和这些条件叠加。
+[本轮新增](https://labixiaoq.github.io/AI-tools/?recent=1) 17 个项目和 [求是 Skill 的 11 个原版入口](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill)。打开 [选用指南与补查记录](reports/qiushi.md)，可以查看各方法的用途、固定版本和上轮漏检原因。
 
-- [查引文](.agents/skills/citation-verification/SKILL.md) 和 [改英文套话](.agents/skills/humanizer/SKILL.md) 可以分两步做。保留数字、负结果和样本限制。
-- [grilling](.agents/skills/grilling/SKILL.md) 会分轮追问计划中的关键选择。[code-simplification](.agents/skills/code-simplification/SKILL.md) 适合简化已有实现。
-- 论文写作提示词有[中文](patterns/academic-concise-zh/PROMPT.md)和[英文](patterns/academic-concise-en/PROMPT.md)两个原版。建议只用来删掉重复辩解，别把有实质意义的局限一起删掉。
+求是放在 `packs/qiushi-skill/skills/`，只在指定时读取。打开本库根目录，在 Codex 中输入下面这句话。
 
-公开版的 21 个 Skill 中有 5 个原创工作流，72 条提示词中有 57 条中文原创模板。其余 31 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+```text
+读取 packs/qiushi-skill/skills/investigation-first/SKILL.md。我的复现结果比论文低了 8 个百分点，现有训练日志和原论文，先核对哪些信息？
+```
+
+公开版的 32 个 Skill 中有 5 个原创工作流，72 条提示词中有 57 条中文原创模板。其余 42 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 

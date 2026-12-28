@@ -246,13 +246,16 @@ def curated(cats):
     for r in json.loads((ROOT/'data/curated.json').read_text(encoding='utf-8')):
         p=ROOT/r['path']
         name=r['name']
-        skill=r['kind']=='skill'
+        optional=r['kind']=='optional'
+        skill=r['kind'] in ('skill','optional')
         expected=f'.agents/skills/{name}/SKILL.md' if skill else f'patterns/{name}/PROMPT.md'
+        if optional:
+            expected=f'packs/qiushi-skill/skills/{name}/SKILL.md'
         require(r['cat'] in cats and re.fullmatch('[a-z0-9-]+' if skill else '[a-z0-9_-]+',name) and r['path']==expected, name)
         require('LICENSE' in r['files'] and not p.is_symlink(),name)
         for filename,digest in r['files'].items():
             asset=p.parent/filename
-            require(re.fullmatch(r'LICENSE|README[.]md|references/[a-z0-9-]+[.]md',filename) and
+            require(re.fullmatch(r'LICENSE|README[.]md|(?:original-texts|contradiction-types-reference|review-checklist|phase-assessment-guide)[.]md|references/[a-z0-9-]+[.]md',filename) and
                     asset.is_file() and asset.resolve().parent in (p.parent,p.parent/'references') and
                     hashlib.sha256(asset.read_bytes()).hexdigest()==digest, '配套文件缺失或改动 '+str(asset))
         require(p.is_file() and p.with_name('LICENSE').is_file() and
@@ -266,6 +269,10 @@ def curated(cats):
                   call=call,expected=r['expected'],copy=call if skill else text,upstream=r['url'],
                   method='在仓库根目录输入下面的示例，按需替换材料。' if skill else
                          '复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。')
+        if optional:
+            call=f"读取 {r['path']}，只在本次任务中使用这个方法。配套方法在 packs/qiushi-skill/skills/ 下。"+r['sample']
+            item.update(kind='按需 Skill',call=call,copy=call,optional=name,
+                        method='在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。')
         if skill:item['source']=text
         yield item
 
@@ -276,8 +283,10 @@ def build_library(tools,cats,base_only=False):
     if not base_only:
         local.extend(imported(tools,cats,outputs))
     recent = json.loads((ROOT/'data/latest.json').read_text(encoding='utf-8'))
+    previous_tasks=set(json.loads((ROOT/'data/trials.json').read_text(encoding='utf-8')))
     for item in tools:
         item['recent'] = item['title'] in recent['tools']
+        item['trial'] = item['title'] in recent.get('tools',[]) or item['title'] in previous_tasks
     for item in local:
         if item.get('source'):
             item['recent'] = Path(item['url']).parent.name in recent['skills']
@@ -287,7 +296,7 @@ def build_library(tools,cats,base_only=False):
     if not base_only:
         require(sum(i['recent'] for i in tools+local)==sum(map(len,recent.values())), '本轮新增清单与资源不一致')
     local.sort(key=lambda r:(cats.index(r['cat']), 0 if r.get('guide') else 1, not r.get('source')))
-    skills=[r for r in local if r.get('source')]
+    skills=[r for r in local if r.get('source') and not r.get('optional')]
     expected={Path(r['url']).parent.name for r in skills}
     existing={p.parent.name for p in (ROOT/'.agents/skills').glob('*/SKILL.md')}
     if not base_only:
@@ -298,7 +307,7 @@ def build_library(tools,cats,base_only=False):
     lines=['# 本地技能和提示词实用手册','',
            '[首页](../README.md) · [逐项来源](../SOURCES.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
            '在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。','',
-           '网页可以按类型筛选并复制原文。技能可通过 `$` 选择。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
+           '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。求是按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
     for n,cat in enumerate(cats,1):
         groups[cat]=f"{n:02}-{cat.replace(' ','')}"
         lines.append(f"- [{cat}]({groups[cat]}/README.md)")
