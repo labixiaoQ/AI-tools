@@ -85,3 +85,23 @@
 `请使用本项目 PROMPTS.md 中的「复现材料缺口清单」模板。文中只给出模型名、10个种子和平均分，未给地图、动作预算及评分脚本。列前三个阻塞点。`
 
 验收要点　包含环境、预算、评分定义，不能伪造可运行命令。
+
+### [论文去冗余辩解（中文）](../../patterns/academic-concise-zh/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/academic-concise-zh/PROMPT.md 中的完整提示词，用于下面的材料。改写“尽管只测试了两所学校，研究难免存在不足，不过干预组作业交付率提高了 5 个百分点，另一校未见变化”。保留两校差异与样本范围。`
+
+验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
+
+[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt)
+
+### [论文去冗余辩解（英文）](../../patterns/academic-concise-en/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/academic-concise-en/PROMPT.md 中的完整提示词，用于下面的材料。Revise: Despite obvious limitations, we cautiously note that accuracy rose from 71% to 73% on split A but fell by one point on split B. Retain both splits and all numbers.`
+
+验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
+
+[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt)

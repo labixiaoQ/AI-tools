@@ -22,6 +22,16 @@
 
 [上游原文 · xixu-me/skills · MIT](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md)
 
+### [英文去套话](../../.agents/skills/humanizer/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$humanizer 把发布说明改成给老用户看的英文。This groundbreaking release marks a pivotal moment. Version 2.1 fixes a sync bug that affected 14 accounts. Offline editing is still unavailable.`
+
+验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
+
+[上游原文 · blader/humanizer · MIT](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md)
+
 ### [翻译前先锁定占位符](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

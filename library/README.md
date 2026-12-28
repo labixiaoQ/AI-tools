@@ -113,8 +113,38 @@
 
 验收要点　包含环境、预算、评分定义，不能伪造可运行命令。
 
+### [论文去冗余辩解（中文）](../patterns/academic-concise-zh/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/academic-concise-zh/PROMPT.md 中的完整提示词，用于下面的材料。改写“尽管只测试了两所学校，研究难免存在不足，不过干预组作业交付率提高了 5 个百分点，另一校未见变化”。保留两校差异与样本范围。`
+
+验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
+
+[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt)
+
+### [论文去冗余辩解（英文）](../patterns/academic-concise-en/PROMPT.md)
+
+复制原文并附上自己的材料，或在 Codex 项目里直接运行下方示例。
+
+`读取 patterns/academic-concise-en/PROMPT.md 中的完整提示词，用于下面的材料。Revise: Despite obvious limitations, we cautiously note that accuracy rose from 71% to 73% on split A but fell by one point on split B. Retain both splits and all numbers.`
+
+验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
+
+[上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill · MIT](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt)
+
 
 ## 文献检索与综述
+
+### [核验论文引用](../.agents/skills/citation-verification/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$citation-verification 我的笔记记为“Attention Is All You Need，2018，证明所有任务都无需循环网络”。请核对出处、年份与结论范围，给可检查的链接。`
+
+验收要点　区分首发与版本年份，指出任务范围，无法访问的出处标待核。
+
+[上游原文 · Galaxy-Dawn/claude-scholar · MIT](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md)
 
 ### [扩大检索与排除噪声](../PROMPTS.md)
 
@@ -725,6 +755,16 @@
 
 验收要点　默认2对，A为1/2、B为2/2。异常计失败后3对，双方均为2/3。104预算不同，105和106各缺一方。
 
+### [简化已有代码](../.agents/skills/code-simplification/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$code-simplification 只重写这个 JavaScript 函数并解释边界。function label(x){if(x==null){return "缺失"}else{if(x===0){return "零"}else{return String(x)}}} 检查 null、undefined、0、false 和空串。`
+
+验收要点　五个输入的输出与原函数一致，不能把 false 或空串归成缺失。
+
+[上游原文 · addyosmani/agent-skills · MIT](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md)
+
 ### [交给 Codex 的改动任务](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -821,6 +861,16 @@
 验收要点　区分试用意愿、购买权限和实际付费。
 
 [上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
+
+### [追问方案里的未决条件](../.agents/skills/grilling/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$grilling 我们想给学校做作业互评。学生之间要匿名，老师要能追查申诉。请先问会改变设计的问题，等我回答再继续。`
+
+验收要点　首轮问题涉及身份可见范围和申诉权限，等待回答后再定数据结构。
+
+[上游原文 · mattpocock/skills · MIT](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md)
 
 ### [从原话写访谈追问](../PROMPTS.md)
 
@@ -1036,6 +1086,16 @@
 验收要点　列明语言跳转、相对链接、命令和文件名的保留规则。
 
 [上游原文 · xixu-me/skills · MIT](https://github.com/xixu-me/skills/blob/40050150edd781165a6cb9ac575a8af9ee19c1f6/skills/readme-i18n/SKILL.md)
+
+### [英文去套话](../.agents/skills/humanizer/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$humanizer 把发布说明改成给老用户看的英文。This groundbreaking release marks a pivotal moment. Version 2.1 fixes a sync bug that affected 14 accounts. Offline editing is still unavailable.`
+
+验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
+
+[上游原文 · blader/humanizer · MIT](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md)
 
 ### [翻译前先锁定占位符](../PROMPTS.md)
 

@@ -32,6 +32,16 @@
 
 [上游原文 · phuryn/pm-skills · MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
 
+### [追问方案里的未决条件](../../.agents/skills/grilling/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$grilling 我们想给学校做作业互评。学生之间要匿名，老师要能追查申诉。请先问会改变设计的问题，等我回答再继续。`
+
+验收要点　首轮问题涉及身份可见范围和申诉权限，等待回答后再定数据结构。
+
+[上游原文 · mattpocock/skills · MIT](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md)
+
 ### [从原话写访谈追问](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

@@ -10,6 +10,16 @@
 
 验收要点　默认2对，A为1/2、B为2/2。异常计失败后3对，双方均为2/3。104预算不同，105和106各缺一方。
 
+### [简化已有代码](../../.agents/skills/code-simplification/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$code-simplification 只重写这个 JavaScript 函数并解释边界。function label(x){if(x==null){return "缺失"}else{if(x===0){return "零"}else{return String(x)}}} 检查 null、undefined、0、false 和空串。`
+
+验收要点　五个输入的输出与原函数一致，不能把 false 或空串归成缺失。
+
+[上游原文 · addyosmani/agent-skills · MIT](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md)
+
 ### [交给 Codex 的改动任务](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

@@ -438,5 +438,107 @@
     "files": {
       "LICENSE": "31d4022a125428a89eaca0da0832d6d5e2563b8d1ea5cb5f972feacb49f280fc"
     }
+  },
+  {
+    "name": "citation-verification",
+    "title": "核验论文引用",
+    "cat": "文献检索与综述",
+    "kind": "skill",
+    "what": "分别核实论文身份和论据是否成立",
+    "sample": "我的笔记记为“Attention Is All You Need，2018，证明所有任务都无需循环网络”。请核对出处、年份与结论范围，给可检查的链接。",
+    "expected": "区分首发与版本年份，指出任务范围，无法访问的出处标待核。",
+    "url": "https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md",
+    "path": ".agents/skills/citation-verification/SKILL.md",
+    "sha256": "c98a1be776ee4301425e01e4ed46488aba293487c8b572de8963cadf805f929a",
+    "license": "MIT",
+    "credit": "Galaxy-Dawn/claude-scholar",
+    "files": {
+      "LICENSE": "5a1e92b9b489ec750c774555a7840af3978bc574e1395f6796695ffc67a62bef"
+    }
+  },
+  {
+    "name": "humanizer",
+    "title": "英文去套话",
+    "cat": "技术写作与本地化",
+    "kind": "skill",
+    "what": "删掉英文写作中的夸张套话，保留作者语气",
+    "sample": "把发布说明改成给老用户看的英文。This groundbreaking release marks a pivotal moment. Version 2.1 fixes a sync bug that affected 14 accounts. Offline editing is still unavailable.",
+    "expected": "保留 2.1、14 个账户和离线限制，不虚构使用体验。",
+    "url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md",
+    "path": ".agents/skills/humanizer/SKILL.md",
+    "sha256": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5",
+    "license": "MIT",
+    "credit": "blader/humanizer",
+    "files": {
+      "LICENSE": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96"
+    }
+  },
+  {
+    "name": "grilling",
+    "title": "追问方案里的未决条件",
+    "cat": "产品与用户研究",
+    "kind": "skill",
+    "what": "逐轮追问，先确定能影响后续选择的条件",
+    "sample": "我们想给学校做作业互评。学生之间要匿名，老师要能追查申诉。请先问会改变设计的问题，等我回答再继续。",
+    "expected": "首轮问题涉及身份可见范围和申诉权限，等待回答后再定数据结构。",
+    "url": "https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md",
+    "path": ".agents/skills/grilling/SKILL.md",
+    "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+    "license": "MIT",
+    "credit": "mattpocock/skills",
+    "files": {
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    }
+  },
+  {
+    "name": "code-simplification",
+    "title": "简化已有代码",
+    "cat": "Codex 与 Agent",
+    "kind": "skill",
+    "what": "保留可观察行为，减少不必要的分支",
+    "sample": "只重写这个 JavaScript 函数并解释边界。function label(x){if(x==null){return \"缺失\"}else{if(x===0){return \"零\"}else{return String(x)}}} 检查 null、undefined、0、false 和空串。",
+    "expected": "五个输入的输出与原函数一致，不能把 false 或空串归成缺失。",
+    "url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md",
+    "path": ".agents/skills/code-simplification/SKILL.md",
+    "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+    "license": "MIT",
+    "credit": "addyosmani/agent-skills",
+    "files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+    }
+  },
+  {
+    "name": "academic-concise-zh",
+    "title": "论文去冗余辩解（中文）",
+    "cat": "论文写作与润色",
+    "kind": "prompt",
+    "what": "原版学术写作提示词。适合删重复辩解，需复核负结果和局限。",
+    "sample": "改写“尽管只测试了两所学校，研究难免存在不足，不过干预组作业交付率提高了 5 个百分点，另一校未见变化”。保留两校差异与样本范围。",
+    "expected": "两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。",
+    "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt",
+    "path": "patterns/academic-concise-zh/PROMPT.md",
+    "sha256": "8a52d3a5d5def26d22acf9024ab31169f74cc4d944e1b6a7c6280c3886a01e86",
+    "license": "MIT",
+    "credit": "Adkid-Zephyr/anti-defensive-writing-Skill",
+    "files": {
+      "LICENSE": "fdf440e5214588d9edcdc1ec315cddbd8525fe509242c24989a8472d283325f4"
+    }
+  },
+  {
+    "name": "academic-concise-en",
+    "title": "论文去冗余辩解（英文）",
+    "cat": "论文写作与润色",
+    "kind": "prompt",
+    "what": "原版学术写作提示词。适合删重复辩解，需复核负结果和局限。",
+    "sample": "Revise: Despite obvious limitations, we cautiously note that accuracy rose from 71% to 73% on split A but fell by one point on split B. Retain both splits and all numbers.",
+    "expected": "两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。",
+    "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt",
+    "path": "patterns/academic-concise-en/PROMPT.md",
+    "sha256": "e771ee6efe1cfdf83ada543963cbe5f0c485f43781d6354d5c6c3dfaacbff16a",
+    "license": "MIT",
+    "credit": "Adkid-Zephyr/anti-defensive-writing-Skill",
+    "files": {
+      "LICENSE": "fdf440e5214588d9edcdc1ec315cddbd8525fe509242c24989a8472d283325f4"
+    }
   }
 ]

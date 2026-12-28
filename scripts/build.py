@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 from library import build_library
+import github_stats
 import csv
 import datetime
 import json
@@ -60,7 +61,7 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
+COMMON_FILES = ["data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
                 ".agents/skills/paired-run-audit/scripts/audit.py"]
 
@@ -88,6 +89,8 @@ def main():
     if base_only:
         check(not (ROOT/"data/imports.tsv").exists(), "缺少 data/sources.json")
     local, outputs = build_library(tools, cats, base_only)
+    public = [i for i in local if i.get("upstream")]
+    outputs["POPULAR.md"] = github_stats.report(github_stats.attach(tools + public))
     audit = "experiments/skill-audit/"
     if not base_only and (ROOT/audit/"summary.json").exists():
         reviews = json.loads(read(audit+"summary.json"))
@@ -171,6 +174,7 @@ def main():
     if args.pack:
         # Only include vetted upstream texts with the accompanying notices.
         starter, pages = build_library(tools, cats, True)
+        pages["POPULAR.md"] = github_stats.report(github_stats.attach(tools + [i for i in starter if i.get("upstream")]))
         data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")
         pages["index.html"] = portable_template.replace("__ITEMS__", data)
         files = COMMON_FILES + ["PROMPTS.md", "data/resources.tsv", "data/skills.tsv", "data/local-cases.tsv",

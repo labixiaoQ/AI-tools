@@ -2,9 +2,9 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**GitHub 版覆盖 20 个领域，包含 17 个 Codex Skill、70 条提示词和 161 个外部资源条目。** 部分外部条目也有本地副本。
+**GitHub 版覆盖 20 个领域，包含 21 个 Codex Skill、72 条提示词和 221 个外部资源条目。** 部分外部条目也有本地副本。
 
-[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
+[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
 ## 第一次使用
 
@@ -73,9 +73,13 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 
 ## 这次补充了什么
 
-新增产品、营销、客服、求职、教学、技术写作、数据工程、游戏和旅行 9 个方向。离线页点「本轮新增」可查看 36 个外部条目、12 个原版 Skill、13 条原版 Prompt 和 10 条中文模板。也可以查看[科研、绘图和视频选用指南](reports/工具库第二轮.md)。
+[本轮新增](https://labixiaoq.github.io/AI-tools/?recent=1&sort=stars) 60 个外部项目、4 个可直接调用的 Skill 和 2 条原版提示词。打开 [万星项目](https://labixiaoq.github.io/AI-tools/?stars=10000) 或 [作者推荐](https://labixiaoq.github.io/AI-tools/?via=author)，可以继续按领域和关键词缩小范围。网页里的「本轮新增」可以和这些条件叠加。
 
-公开版的 17 个 Skill 中有 5 个原创工作流，70 条提示词中有 57 条中文原创模板。其余 25 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+- [查引文](.agents/skills/citation-verification/SKILL.md) 和 [改英文套话](.agents/skills/humanizer/SKILL.md) 可以分两步做。保留数字、负结果和样本限制。
+- [grilling](.agents/skills/grilling/SKILL.md) 会分轮追问计划中的关键选择。[code-simplification](.agents/skills/code-simplification/SKILL.md) 适合简化已有实现。
+- 论文写作提示词有[中文](patterns/academic-concise-zh/PROMPT.md)和[英文](patterns/academic-concise-en/PROMPT.md)两个原版。建议只用来删掉重复辩解，别把有实质意义的局限一起删掉。
+
+公开版的 21 个 Skill 中有 5 个原创工作流，72 条提示词中有 57 条中文原创模板。其余 31 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 
@@ -94,6 +98,7 @@ python3 .agents/skills/paired-run-audit/scripts/audit.py .agents/skills/paired-r
 - [原创提示词](PROMPTS.md) 按二级分类、三级标题组织。新增时在 [配套案例](data/local-cases.tsv) 添加同名记录。
 - [原创技能](data/skills.tsv) 对应 `.agents/skills/<名称>/SKILL.md`。保留现有元数据格式，在表中填写示例和验收要点。
 - [第三方原文清单](data/curated.json) 记录来源版本、文件摘要、用法和案例。更新原文时请同步检查许可和配套文件，更新 [署名表](THIRD_PARTY.md)。
+- [GitHub 星标快照与推荐来源](data/github.json) 以仓库为单位。维护者登录 GitHub CLI 后，可运行 `python3 scripts/github_stats.py` 更新星标和归档状态，再重新生成页面。推荐记录需人工核实。普通浏览不请求 GitHub API。
 - [本轮更新清单](data/latest.json) 用技能目录名、上游提示词编号、原创模板标题和外部条目名称标记新增内容。新一轮可替换此清单，历史条目仍可搜索。
 - 生成器要求 Python 3.9 或更高版本，仅用标准库。修改数据后在根目录运行下面的命令。请直接修改源文件，生成的目录和页面会被覆盖。
 

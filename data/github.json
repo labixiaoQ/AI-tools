@@ -1,0 +1,1013 @@
+{
+  "date": "2026-12-28",
+  "sites": {
+    "Slidev": "slidevjs/slidev",
+    "Marp": "marp-team/marp",
+    "Firecrawl": "firecrawl/firecrawl",
+    "n8n": "n8n-io/n8n",
+    "Zotero": "zotero/zotero",
+    "提示工程指南": "dair-ai/Prompt-Engineering-Guide",
+    "Remotion Skills": "remotion-dev/skills"
+  },
+  "repos": {
+    "abagames/agentic-gamedev-skills": {
+      "stars": 63,
+      "archived": false
+    },
+    "addyosmani/agent-skills": {
+      "stars": 127077,
+      "archived": false
+    },
+    "Adkid-Zephyr/anti-defensive-writing-Skill": {
+      "stars": 8550,
+      "archived": false
+    },
+    "ai-job-search-dev/ai-job-search": {
+      "stars": 77267,
+      "archived": false
+    },
+    "Anduin2017/HowToCook": {
+      "stars": 105103,
+      "archived": false
+    },
+    "AnEntrypoint/deep-research": {
+      "stars": 1,
+      "archived": false
+    },
+    "Anionex/banana-slides": {
+      "stars": 16285,
+      "archived": false
+    },
+    "anthropics/knowledge-work-plugins": {
+      "stars": 38724,
+      "archived": false
+    },
+    "anthropics/prompt-eng-interactive-tutorial": {
+      "stars": 41025,
+      "archived": false
+    },
+    "anthropics/skills": {
+      "stars": 212932,
+      "archived": false
+    },
+    "assafelovic/gpt-researcher": {
+      "stars": 31372,
+      "archived": false
+    },
+    "auldsyababua/instructor-workflow": {
+      "stars": 6,
+      "archived": false
+    },
+    "binary-husky/gpt_academic": {
+      "stars": 71804,
+      "archived": false
+    },
+    "blader/humanizer": {
+      "stars": 85148,
+      "archived": false
+    },
+    "bytedance/agentkit-samples": {
+      "stars": 513,
+      "archived": false
+    },
+    "bytedance/deer-flow": {
+      "stars": 86873,
+      "archived": false
+    },
+    "career-ops-hq/career-ops": {
+      "stars": 91188,
+      "archived": false
+    },
+    "cathrynlavery/diagram-design": {
+      "stars": 84405,
+      "archived": false
+    },
+    "CherryHQ/cherry-studio": {
+      "stars": 54880,
+      "archived": false
+    },
+    "Cocoon-AI/architecture-diagram-generator": {
+      "stars": 7802,
+      "archived": false
+    },
+    "Comfy-Org/ComfyUI": {
+      "stars": 153503,
+      "archived": false
+    },
+    "Comfy-Org/workflow_templates": {
+      "stars": 1636,
+      "archived": false
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "stars": 82371,
+      "archived": false
+    },
+    "coreyhaines31/marketingskills": {
+      "stars": 68909,
+      "archived": false
+    },
+    "dair-ai/ml-visuals": {
+      "stars": 17474,
+      "archived": false
+    },
+    "dair-ai/Prompt-Engineering-Guide": {
+      "stars": 81055,
+      "archived": false
+    },
+    "danielmiessler/Fabric": {
+      "stars": 45037,
+      "archived": false
+    },
+    "datawhalechina/hello-agents": {
+      "stars": 91210,
+      "archived": false
+    },
+    "DayuanJiang/next-ai-draw-io": {
+      "stars": 37739,
+      "archived": false
+    },
+    "dbt-labs/dbt-agent-skills": {
+      "stars": 799,
+      "archived": false
+    },
+    "ddfzhh/qc-video": {
+      "stars": 2,
+      "archived": false
+    },
+    "docling-project/docling": {
+      "stars": 72520,
+      "archived": false
+    },
+    "Donchitos/Claude-Code-Game-Studios": {
+      "stars": 44811,
+      "archived": false
+    },
+    "duckdb/duckdb-skills": {
+      "stars": 636,
+      "archived": false
+    },
+    "dwzhu-pku/PaperBanana": {
+      "stars": 8177,
+      "archived": false
+    },
+    "dzhng/deep-research": {
+      "stars": 20015,
+      "archived": false
+    },
+    "enescingoz/awesome-n8n-templates": {
+      "stars": 26997,
+      "archived": false
+    },
+    "f/prompts.chat": {
+      "stars": 181695,
+      "archived": false
+    },
+    "Findddx/codex-cn-paper-skills": {
+      "stars": 23,
+      "archived": false
+    },
+    "firecrawl/firecrawl": {
+      "stars": 224730,
+      "archived": false
+    },
+    "freestylefly/awesome-gpt-image-2": {
+      "stars": 36989,
+      "archived": false
+    },
+    "Galaxy-Dawn/claude-scholar": {
+      "stars": 6258,
+      "archived": false
+    },
+    "gamedev-skills/awesome-gamedev-agent-skills": {
+      "stars": 18756,
+      "archived": false
+    },
+    "garrettj403/SciencePlots": {
+      "stars": 9574,
+      "archived": false
+    },
+    "garrytan/gstack": {
+      "stars": 146125,
+      "archived": false
+    },
+    "genspark-ai/genoffice": {
+      "stars": 16090,
+      "archived": false
+    },
+    "github/awesome-copilot": {
+      "stars": 42499,
+      "archived": false
+    },
+    "github/github-mcp-server": {
+      "stars": 35606,
+      "archived": false
+    },
+    "google-research/paper-orchestra": {
+      "stars": 8436,
+      "archived": false
+    },
+    "google/skills": {
+      "stars": 27869,
+      "archived": false
+    },
+    "googleworkspace/cli": {
+      "stars": 32952,
+      "archived": false
+    },
+    "Graphify-Labs/graphify": {
+      "stars": 165716,
+      "archived": false
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "stars": 151113,
+      "archived": false
+    },
+    "haxqer/godot-skill": {
+      "stars": 249,
+      "archived": false
+    },
+    "HBAI-Ltd/Toonflow-app": {
+      "stars": 25561,
+      "archived": false
+    },
+    "henryennis/mermaid-js-for-agents": {
+      "stars": 2,
+      "archived": false
+    },
+    "hesreallyhim/awesome-claude-code": {
+      "stars": 60936,
+      "archived": false
+    },
+    "heygen-com/hyperframes": {
+      "stars": 115236,
+      "archived": false
+    },
+    "HKUDS/DeepTutor": {
+      "stars": 69572,
+      "archived": false
+    },
+    "HKUDS/LightRAG": {
+      "stars": 41346,
+      "archived": false
+    },
+    "Hoemr/ml-paper-writing": {
+      "stars": 6,
+      "archived": false
+    },
+    "hugohe3/ppt-master": {
+      "stars": 87334,
+      "archived": false
+    },
+    "i18next/i18next-cli": {
+      "stars": 255,
+      "archived": false
+    },
+    "icip-cas/PPTAgent": {
+      "stars": 5350,
+      "archived": false
+    },
+    "Imbad0202/academic-research-skills": {
+      "stars": 62014,
+      "archived": false
+    },
+    "Imbad0202/academic-research-skills-codex": {
+      "stars": 16200,
+      "archived": false
+    },
+    "infiniflow/ragflow": {
+      "stars": 96065,
+      "archived": false
+    },
+    "JimLiu/baoyu-skills": {
+      "stars": 28784,
+      "archived": false
+    },
+    "JushBJJ/Mr.-Ranedeer-AI-Tutor": {
+      "stars": 29517,
+      "archived": false
+    },
+    "K-Dense-AI/scientific-agent-skills": {
+      "stars": 61981,
+      "archived": false
+    },
+    "karpathy/autoresearch": {
+      "stars": 103060,
+      "archived": false
+    },
+    "langgenius/dify": {
+      "stars": 163853,
+      "archived": false
+    },
+    "langgptai/LangGPT": {
+      "stars": 12817,
+      "archived": false
+    },
+    "larksuite/cli": {
+      "stars": 18507,
+      "archived": false
+    },
+    "Leey21/awesome-ai-research-writing": {
+      "stars": 36987,
+      "archived": false
+    },
+    "Leonxlnx/taste-skill": {
+      "stars": 134375,
+      "archived": false
+    },
+    "lewislulu/html-ppt-skill": {
+      "stars": 9556,
+      "archived": false
+    },
+    "lfnovo/open-notebook": {
+      "stars": 43357,
+      "archived": false
+    },
+    "libukai/awesome-agent-skills": {
+      "stars": 5262,
+      "archived": false
+    },
+    "linshenkx/prompt-optimizer": {
+      "stars": 44215,
+      "archived": false
+    },
+    "marp-team/marp": {
+      "stars": 12862,
+      "archived": false
+    },
+    "mattpocock/skills": {
+      "stars": 358866,
+      "archived": false
+    },
+    "meridianlabs-ai/inspect-skills": {
+      "stars": 20,
+      "archived": false
+    },
+    "mermaid-js/mermaid-cli": {
+      "stars": 5240,
+      "archived": false
+    },
+    "microsoft/markitdown": {
+      "stars": 204955,
+      "archived": false
+    },
+    "microsoft/playwright-mcp": {
+      "stars": 41569,
+      "archived": false
+    },
+    "multica-ai/andrej-karpathy-skills": {
+      "stars": 243535,
+      "archived": false
+    },
+    "mvanhorn/last30days-skill": {
+      "stars": 88241,
+      "archived": false
+    },
+    "n8n-io/n8n": {
+      "stars": 215798,
+      "archived": false
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "stars": 174151,
+      "archived": false
+    },
+    "nexu-io/open-design": {
+      "stars": 113772,
+      "archived": false
+    },
+    "nicobailon/visual-explainer": {
+      "stars": 11963,
+      "archived": false
+    },
+    "ningzimu/codex-ppt-skill": {
+      "stars": 8722,
+      "archived": false
+    },
+    "obra/superpowers": {
+      "stars": 344710,
+      "archived": false
+    },
+    "obsidianmd/obsidian-skills": {
+      "stars": 60107,
+      "archived": false
+    },
+    "ollama/ollama": {
+      "stars": 191673,
+      "archived": false
+    },
+    "op7418/guizang-ppt-skill": {
+      "stars": 31817,
+      "archived": false
+    },
+    "open-slide/open-slide": {
+      "stars": 10580,
+      "archived": false
+    },
+    "open-webui/open-webui": {
+      "stars": 162303,
+      "archived": false
+    },
+    "openai/plugins": {
+      "stars": 13379,
+      "archived": false
+    },
+    "openai/skills": {
+      "stars": 30853,
+      "archived": false
+    },
+    "openai/whisper": {
+      "stars": 116562,
+      "archived": false
+    },
+    "opendatalab/MinerU": {
+      "stars": 87657,
+      "archived": false
+    },
+    "Orchestra-Research/AI-Research-SKILLs": {
+      "stars": 15496,
+      "archived": false
+    },
+    "ouxxyy/storyboard-scavenger": {
+      "stars": 9,
+      "archived": false
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "stars": 95079,
+      "archived": false
+    },
+    "pbakaus/impeccable": {
+      "stars": 131897,
+      "archived": false
+    },
+    "PDFMathTranslate/PDFMathTranslate": {
+      "stars": 39307,
+      "archived": false
+    },
+    "phuryn/pm-skills": {
+      "stars": 29039,
+      "archived": false
+    },
+    "pjt222/agent-almanac": {
+      "stars": 47,
+      "archived": false
+    },
+    "plbbl/academic-diagram-skill": {
+      "stars": 49,
+      "archived": false
+    },
+    "plotly/plotly.py": {
+      "stars": 19009,
+      "archived": false
+    },
+    "remotion-dev/skills": {
+      "stars": 10453,
+      "archived": false
+    },
+    "serenakeyitan/awesome-notebookLM-prompts": {
+      "stars": 4877,
+      "archived": false
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "stars": 149723,
+      "archived": false
+    },
+    "SkillMedev/skills": {
+      "stars": 31,
+      "archived": false
+    },
+    "SlideSpeak/presentation-design-prompts": {
+      "stars": 269,
+      "archived": false
+    },
+    "slidevjs/slidev": {
+      "stars": 49968,
+      "archived": false
+    },
+    "themusebook/skills": {
+      "stars": 0,
+      "archived": false
+    },
+    "vercel-labs/agent-skills": {
+      "stars": 36454,
+      "archived": false
+    },
+    "vercel-labs/skills": {
+      "stars": 45422,
+      "archived": false
+    },
+    "XiangXuX/codex.skills": {
+      "stars": 0,
+      "archived": true
+    },
+    "xixu-me/skills": {
+      "stars": 78,
+      "archived": false
+    },
+    "ych-chen/awesome-nano-banana-prompts": {
+      "stars": 2,
+      "archived": false
+    },
+    "yizhiyanhua-ai/fireworks-tech-graph": {
+      "stars": 12257,
+      "archived": false
+    },
+    "YouMind-OpenLab/awesome-nano-banana-pro-prompts": {
+      "stars": 14178,
+      "archived": false
+    },
+    "Yuan1z0825/nature-skills": {
+      "stars": 58479,
+      "archived": false
+    },
+    "YuanZHAO321/Scientific-Writing": {
+      "stars": 3,
+      "archived": false
+    },
+    "zarazhangrui/frontend-slides": {
+      "stars": 35213,
+      "archived": false
+    },
+    "zLanqing/codex-claude-academic-skills": {
+      "stars": 6960,
+      "archived": false
+    },
+    "zotero/zotero": {
+      "stars": 16329,
+      "archived": false
+    }
+  },
+  "mentions": {
+    "K-Dense-AI/scientific-agent-skills": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L37"
+      ],
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L57"
+      ],
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L220"
+      ]
+    ],
+    "Imbad0202/academic-research-skills": [
+      [
+        "作者推荐",
+        "沐言 Agent · 四款开源项目",
+        "https://www.cnblogs.com/xiaoguochang/articles/23005897"
+      ],
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L52"
+      ]
+    ],
+    "Imbad0202/academic-research-skills-codex": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L53"
+      ]
+    ],
+    "Galaxy-Dawn/claude-scholar": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L54"
+      ]
+    ],
+    "Orchestra-Research/AI-Research-SKILLs": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L84"
+      ]
+    ],
+    "zLanqing/codex-claude-academic-skills": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L101"
+      ]
+    ],
+    "Yuan1z0825/nature-skills": [
+      [
+        "作者推荐",
+        "沐言 Agent · 科研写作和绘图",
+        "https://www.cnblogs.com/xiaoguochang/articles/23176019"
+      ],
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L102"
+      ]
+    ],
+    "blader/humanizer": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L137"
+      ]
+    ],
+    "anthropics/skills": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L150"
+      ],
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L102"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L166"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L148"
+      ],
+      [
+        "清单收录",
+        "travisvn/awesome-claude-skills",
+        "https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L65"
+      ],
+      [
+        "清单收录",
+        "ComposioHQ/awesome-claude-skills",
+        "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L101"
+      ]
+    ],
+    "bytedance/deer-flow": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L160"
+      ],
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L278"
+      ]
+    ],
+    "openai/plugins": [
+      [
+        "清单收录",
+        "Jason-Mar1/awesome-academic-research-skills",
+        "https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L162"
+      ]
+    ],
+    "karpathy/autoresearch": [
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L160"
+      ]
+    ],
+    "infiniflow/ragflow": [
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L276"
+      ]
+    ],
+    "mvanhorn/last30days-skill": [
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L277"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L609"
+      ]
+    ],
+    "assafelovic/gpt-researcher": [
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L283"
+      ]
+    ],
+    "dzhng/deep-research": [
+      [
+        "清单收录",
+        "yenanjing/awesome-ai-for-science",
+        "https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L285"
+      ]
+    ],
+    "multica-ai/andrej-karpathy-skills": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L76"
+      ]
+    ],
+    "cathrynlavery/diagram-design": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L361"
+      ]
+    ],
+    "i18next/i18next-cli": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L364"
+      ]
+    ],
+    "nicobailon/visual-explainer": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L379"
+      ]
+    ],
+    "garrytan/gstack": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L530"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L273"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L456"
+      ]
+    ],
+    "obra/superpowers": [
+      [
+        "清单收录",
+        "hesreallyhim/awesome-claude-code",
+        "https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L634"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L244"
+      ],
+      [
+        "清单收录",
+        "travisvn/awesome-claude-skills",
+        "https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L101"
+      ],
+      [
+        "清单收录",
+        "ComposioHQ/awesome-claude-skills",
+        "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L129"
+      ]
+    ],
+    "vercel-labs/skills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L110"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L112"
+      ]
+    ],
+    "openai/skills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L167"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L168"
+      ]
+    ],
+    "google/skills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L175"
+      ]
+    ],
+    "vercel-labs/agent-skills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L203"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L239"
+      ]
+    ],
+    "remotion-dev/skills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L210"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L292"
+      ]
+    ],
+    "slidevjs/slidev": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L211"
+      ]
+    ],
+    "langgenius/dify": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L228"
+      ]
+    ],
+    "larksuite/cli": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L235"
+      ]
+    ],
+    "nextlevelbuilder/ui-ux-pro-max-skill": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L246"
+      ]
+    ],
+    "JimLiu/baoyu-skills": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L253"
+      ]
+    ],
+    "op7418/guizang-ppt-skill": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ],
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L255"
+      ]
+    ],
+    "coreyhaines31/marketingskills": [
+      [
+        "清单收录",
+        "libukai/awesome-agent-skills",
+        "https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L274"
+      ],
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L423"
+      ]
+    ],
+    "duckdb/duckdb-skills": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L295"
+      ]
+    ],
+    "googleworkspace/cli": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L347"
+      ]
+    ],
+    "phuryn/pm-skills": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L445"
+      ]
+    ],
+    "career-ops-hq/career-ops": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L579"
+      ]
+    ],
+    "Leonxlnx/taste-skill": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L632"
+      ]
+    ],
+    "hesreallyhim/awesome-claude-code": [
+      [
+        "清单收录",
+        "heilcheng/awesome-agent-skills",
+        "https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L1202"
+      ]
+    ],
+    "zarazhangrui/frontend-slides": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ],
+      [
+        "清单收录",
+        "travisvn/awesome-claude-skills",
+        "https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L127"
+      ]
+    ],
+    "linshenkx/prompt-optimizer": [
+      [
+        "周刊投稿",
+        "阮一峰《科技爱好者周刊》342 期 · linshenkx 自荐",
+        "https://github.com/ruanyf/weekly/blob/59e8a240e4c11963908e1ba12dcd6cb93e82a2b1/docs/issue-342.md?plain=1#L308"
+      ]
+    ],
+    "YouMind-OpenLab/awesome-nano-banana-pro-prompts": [
+      [
+        "周刊投稿",
+        "阮一峰《科技爱好者周刊》375 期 · DophinL 投稿",
+        "https://github.com/ruanyf/weekly/blob/59e8a240e4c11963908e1ba12dcd6cb93e82a2b1/docs/issue-375.md?plain=1#L291"
+      ]
+    ],
+    "DayuanJiang/next-ai-draw-io": [
+      [
+        "周刊投稿",
+        "阮一峰《科技爱好者周刊》377 期 · DayuanJiang 自荐",
+        "https://github.com/ruanyf/weekly/blob/59e8a240e4c11963908e1ba12dcd6cb93e82a2b1/docs/issue-377.md?plain=1#L255"
+      ]
+    ],
+    "hugohe3/ppt-master": [
+      [
+        "作者推荐",
+        "沐言 Agent · 四款开源项目",
+        "https://www.cnblogs.com/xiaoguochang/articles/23005897"
+      ],
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ]
+    ],
+    "ai-job-search-dev/ai-job-search": [
+      [
+        "作者推荐",
+        "沐言 Agent · 四款开源项目",
+        "https://www.cnblogs.com/xiaoguochang/articles/23005897"
+      ]
+    ],
+    "harry0703/MoneyPrinterTurbo": [
+      [
+        "作者推荐",
+        "沐言 Agent · 四款开源项目",
+        "https://www.cnblogs.com/xiaoguochang/articles/23005897"
+      ]
+    ],
+    "marp-team/marp": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ]
+    ],
+    "icip-cas/PPTAgent": [
+      [
+        "作者推荐",
+        "Miles · Codex 做 PPT 的选型经验",
+        "https://www.waytoagi.com/kb/ai-coding/codex-ppt-skills-collection"
+      ]
+    ]
+  }
+}

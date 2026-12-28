@@ -2,6 +2,16 @@
 
 ## 文献检索与综述
 
+### [核验论文引用](../../.agents/skills/citation-verification/SKILL.md)
+
+在仓库根目录输入下面的示例，按需替换材料。
+
+`$citation-verification 我的笔记记为“Attention Is All You Need，2018，证明所有任务都无需循环网络”。请核对出处、年份与结论范围，给可检查的链接。`
+
+验收要点　区分首发与版本年份，指出任务范围，无法访问的出处标待核。
+
+[上游原文 · Galaxy-Dawn/claude-scholar · MIT](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md)
+
 ### [扩大检索与排除噪声](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

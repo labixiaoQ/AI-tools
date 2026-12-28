@@ -57,6 +57,19 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 #types #latest{color:#804515;background:#fff4e1;border-color:#ecd3b1}
 #types #latest[aria-pressed=true]{background:#894d1b;color:white;border-color:#894d1b}
 .new{margin-left:auto;color:#8c4c14;font-size:12px}
+#signals{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+#signals select,#signals button{font:inherit;font-size:13px;line-height:1.5;color:#144e40;border:1px solid #cbdad2;background:white;border-radius:8px;padding:7px 10px;min-height:37px;max-width:100%}
+#signals button[aria-pressed=true],#signals select.on{background:#deeee5;border-color:#75a591;font-weight:600}
+#legend{font-size:12px;color:var(--muted);margin:8px 0 0}
+#legend a{text-decoration:underline;text-underline-offset:2px}
+#signals button:hover{border-color:var(--green)}
+.signal{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:12px;margin-top:14px}
+.signal a{font-weight:600;color:#76511d;background:#faf3df;border-radius:6px;padding:3px 7px;font-variant-numeric:tabular-nums}
+.signal span{color:var(--muted)}
+.refs{font-size:12px;margin-top:9px}.refs summary{font-size:13px}
+.refs a{display:block;margin:6px 0;line-height:1.5;text-decoration:underline;text-underline-offset:2px}
+.meta{flex-wrap:wrap}.foot button.task{font-size:12px}
+@media(max-width:550px){#signals{gap:6px}#signals select,#signals button{padding:6px;font-size:12px}.row h2{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -66,7 +79,14 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索工具、任务或提示词" placeholder="搜索课件、简历、SQL、PPT…"><kbd>/</kbd></label></div>
 </div></header>
 <main class="wrap"><aside><div class="label">按任务浏览</div><nav id="cats" aria-label="任务分类"></nav></aside>
-<section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div><div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
+<section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div>
+<div id="signals" role="group" aria-label="按 GitHub 仓库筛选">
+<select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="any">有推荐或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
+</div>
+<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。推荐和收录均可展开查看出处。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a></p>
+<div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
 <footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
 <dialog id="dialog" aria-labelledby="title"><div class="row"><h2 id="title"></h2><button aria-label="关闭" id="close">×</button></div><div id="body"></div><button id="copy">复制</button></dialog>
@@ -143,6 +163,8 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  'Star 按 GitHub 仓库统计，排序会把未关联仓库的条目放到最后。作者推荐来自署名文章，周刊投稿可能是作者自荐，清单收录只表示列入相关目录。出处可能只介绍同仓库的一部分工具。星标和收录不代表效果实测。',
+  '外部项目的「复制试用任务」是本手册编写的示例，需要先打开或安装相应工具。',
   '无需下载即可查找案例和复制提示词。把提示词原文粘贴到对话框，补上自己的材料。带 $ 的调用示例需要在 Codex 中打开项目或安装对应 Skill。',
   '「本轮新增」可与任务、类型和关键词一起筛选。案例中的预期结果供试用时核对。',
   '可以离线搜索，打开外部来源需要联网。按 / 聚焦搜索框，多个关键词用空格分开。手机上可横向滑动任务栏。',
@@ -165,6 +187,21 @@ function card(i){
   if(i.source)box.append(el('code',i.call.split(' ')[0],'cmd'));
   if(i.kind==='上游 Prompt')box.append(el('p',i.origin.split(' · ')[0],'tip'));
   if(i.tip)box.append(el('p',i.tip,'tip'));
+  if(i.repo){
+    const line=el('div','','signal'),star=el('a','★ '+i.stars.toLocaleString('en-US'));
+    star.href='https://github.com/'+i.repo;star.target='_blank';star.rel='noopener noreferrer';
+    star.title=i.repo+' · '+i.asof;
+    line.append(star,el('span',i.archived?'已归档 · '+i.repo:i.repo));box.append(line);
+    if(i.refs.length){
+      const d=el('details','','refs');
+      d.append(el('summary',[...new Set(i.refs.map(r=>r[0]))].join(' · ')+'（'+i.refs.length+'）'));
+      if(i.source||i.upstream||i.url.includes('/blob/'))d.append(el('span','以下来源提及所属项目，可能只介绍其中一部分工具。'));
+      for(const [kind,name,url] of i.refs){
+        const ref=el('a',kind+' · '+name+' ↗');ref.href=url;ref.target='_blank';ref.rel='noopener noreferrer';d.append(ref);
+      }
+      box.append(d);
+    }
+  }
   const foot=el('div','','foot');
   if(i.copy){
     foot.append(button('用法与案例',()=>guide(i)),
@@ -174,7 +211,11 @@ function card(i){
     const a=el('a','查看来源 ↗');a.href=i.url;a.target='_blank';a.rel='noopener noreferrer';
     a.setAttribute('aria-label','查看来源 '+i.title);
     const site=el('span',u.hostname==='github.com'?u.pathname.split('/')[1]:u.hostname.replace(/^www\./,''));
-    site.title=i.url;foot.append(site,el('span',i.date),a)
+    site.title=i.url;
+    if(i.recent && i.tip){
+      const task=button('复制试用任务',()=>clip(i.tip));task.className='task';
+      foot.append(task,el('span',i.date),a);
+    }else foot.append(site,el('span',i.date),a)
   }
   box.append(el('div','','space'),foot);return box
 }
@@ -189,24 +230,49 @@ const aliases={
  '视频与音频':'视频生成 做视频',
  'Codex 与 Agent':'智能体 harness'
 };
+$('asof').textContent=items.find(i=>i.asof)?.asof||'—';
+const sources={author:'作者推荐',weekly:'周刊投稿',list:'清单收录'};
+const args=new URLSearchParams(location.search);
+recentOnly=args.get('recent')==='1';
+cat=cats[Number(args.get('group'))]||cats[0];
+for(const id of ['stars','via']){
+  const select=$(id);
+  if([...select.options].some(o=>o.value===args.get(id)))select.value=args.get(id);
+  select.onchange=render;
+}
+let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
+$('rank').onclick=()=>{byStars=!byStars;render()};
 const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
 function render(){
   [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
   $('latest').setAttribute('aria-pressed',recentOnly);
   [...$('types').children].slice(1).forEach((b,n)=>b.setAttribute('aria-pressed',types[n]===type));
+  const min=Number($('stars').value),via=$('via').value;
+  $('stars').classList.toggle('on',!!min);$('via').classList.toggle('on',!!via);
+  $('rank').setAttribute('aria-pressed',byStars);
+  if(location.protocol==='https:'||location.protocol==='http:'){
+    const u=new URL(location.href);
+    for(const [k,v] of [['recent',recentOnly?'1':''],['group',cats.indexOf(cat)],['stars',min],['via',via],['sort',byStars?'stars':min?'default':'']]){
+      if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);
+    }
+    if(u.href!==location.href)history.replaceState(null,'',u);
+  }
   const terms=$('q').value.trim().split(/\s+/).map(normal);
-  const hits=items.filter((i,n)=>(!recentOnly||i.recent)&&(cat===cats[0]||cat===i.cat)&&(type===types[0]||i.kind===type)
+  const matching=items.filter((i,n)=>(!recentOnly||i.recent)&&(type===types[0]||i.kind===type)
+    &&(!min||i.stars>=min)&&(!via||i.refs?.some(r=>via==='any'||r[0]===sources[via]))
     &&terms.every(t=>index[n].includes(t)));
+  const hits=matching.filter(i=>cat===cats[0]||cat===i.cat);
   [...$('cats').children].forEach((b,n)=>{
-    b.querySelector('small').textContent=items.filter((i,j)=>(!recentOnly||i.recent)
-      &&(!n||i.cat===cats[n])&&(type===types[0]||i.kind===type)&&terms.every(t=>index[j].includes(t))).length;
+    b.querySelector('small').textContent=n?matching.filter(i=>i.cat===cats[n]).length:matching.length;
   });
   $('heading').textContent=recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
   $('empty').hidden=hits.length>0;
-  if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
+  if(min||via||byStars)$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
+  if(byStars)hits.sort((a,b)=>(b.stars??-1)-(a.stars??-1));
+  else if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
   $('grid').replaceChildren(...hits.map(card));
 }
-$('reset').onclick=()=>{recentOnly=false;cat=cats[0];type=types[0];$('q').value='';$('cats').scrollLeft=0;render()};
+$('reset').onclick=()=>{$('stars').value='0';$('via').value='';byStars=false;recentOnly=false;cat=cats[0];type=types[0];$('q').value='';$('cats').scrollLeft=0;render()};
 $('q').oninput=render;
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog').open&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
 render();
