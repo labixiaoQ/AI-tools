@@ -129,6 +129,9 @@ article .alias{color:var(--green);font-size:12px;margin:8px 0 0}
  #heading{font-size:18px}
 }
 
+.answer{white-space:pre-wrap;background:#edf5ef;padding:12px 14px;border-radius:8px}
+.examples{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#body .examples a{padding:8px 12px;border:1px solid #b4cfc3;border-radius:8px;font-size:14px;color:#155844}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -142,7 +145,7 @@ article .alias{color:var(--green);font-size:12px;margin:8px 0 0}
 <section><div id="types"></div>
 <div id="signals" role="group" aria-label="按仓库与社区出处筛选">
 <select id="kind" aria-label="类型"><option value="">全部类型</option></select>
-<button id="latest" aria-pressed="false">本轮新增</button>
+<button id="latest" aria-pressed="false">本轮案例</button>
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
 <select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="focus">ClawHub · 专题</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有检查记录</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
@@ -303,6 +306,26 @@ function fieldGuide(i){
     body.append(prev);
   }
 }
+function workedResult(body,caseData){
+  body.append(el('h4','参考结果'),el('div',caseData.result,'answer'));
+  if(Object.keys(caseData.files).length){
+    const links=el('div','','examples');
+    for(const [path,label] of Object.entries(caseData.files)){
+      const a=el('a',label+' ↗');a.href=path;a.target='_blank';a.rel='noopener noreferrer';
+      links.append(a);
+    }
+    body.append(links);
+  }
+}
+function workedGuide(i){
+  detail(i.title,'',i.tip,'复制案例');
+  const body=$('body'),sample=i.worked;
+  body.append(sourceLink(i),el('h4',sample.label),el('p',sample.how),
+    el('h4','试用任务'),el('pre',i.tip));
+  workedResult(body,sample);
+  body.append(el('h4','如何核对'),el('p',sample.check),
+    el('small','本站用模拟材料编写。可直接复制任务试用，使用上游 Skill 需按来源说明配置。'));
+}
 function clawGuide(i){
   const c=i.claw;
   detail(i.title,'');
@@ -326,8 +349,9 @@ function clawGuide(i){
       link('ClawHub · @'+r.owner+' · v'+r.version,r.page));
     body.append(el('p',r.downloads.toLocaleString('en-US')+' 次下载 · '+r.stars.toLocaleString('en-US')+' 次收藏 · '+r.date+'，按技能累计。','fieldinfo'));
   }
-  body.append(sourceLink(i),el('h4','使用前准备'),el('p',i.what),el('h4','中文案例'),el('pre',i.tip));
+  body.append(sourceLink(i),el('h4','使用前准备'),el('p',i.worked?.how||i.what),el('h4','中文案例'),el('pre',i.tip));
   const sample=button('复制中文案例',()=>clip(i.tip,sample));sample.id='try';body.append(sample);
+  if(i.worked)workedResult(body,i.worked);
   body.append(el('h4','如何核对结果'),el('p',c.expected));
   if(r){
     const cmd='$clawhub-guide '+c.slug+' '+i.tip;
@@ -362,6 +386,7 @@ function clawGuide(i){
 }
 function guide(i,previous=false){
   if(i.claw){clawGuide(i);return}
+  if(i.worked){workedGuide(i);return}
   if(i.posts&&!previous){fieldGuide(i);return}
   if(!i.copy){
     detail(i.title,'',i.tip,i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务');
@@ -442,7 +467,7 @@ $('help').onclick=()=>detail('如何使用这本手册',[
   'Star 按 GitHub 仓库统计，排序会把未关联仓库的条目放到最后。作者推荐来自署名文章，周刊投稿可能是作者自荐，清单收录只表示列入相关目录。出处可能只介绍同仓库的一部分工具。星标和收录不代表效果实测。',
   '外部项目的「复制试用任务」是本手册编写的示例，需要先打开或安装相应工具。',
   '无需下载即可查找案例和复制提示词。把提示词原文粘贴到对话框，补上自己的材料。带 $ 的调用示例需要在 Codex 中打开项目或安装对应 Skill。',
-  '「本轮新增」可与任务、类型和关键词一起筛选。案例中的预期结果供试用时核对。',
+  '「本轮案例」可与任务、类型和关键词一起筛选。案例中的预期结果供试用时核对。',
   '可以离线搜索，打开外部来源需要联网。按 / 聚焦搜索框，多个关键词用空格分开。手机上可横向滑动任务栏。',
   '提示词 · 查看全文或直接复制，替换【】中的内容。需要联网或读文件时请使用有对应能力的助手。',
   '本地 Skill · 查看并复制完整 SKILL.md。配套目录已放在 .agents/skills/ 下。在本项目中打开 Codex CLI 或 IDE，确认技能可见后再复制调用示例。单独转发这个网页不会安装技能。',
@@ -457,11 +482,12 @@ for(const name of cats){
 function card(i){
   const box=el('article','');box.dataset.type=i.kind;
   const meta=el('div','','meta');meta.append(el('span',i.kind,'tag'),el('span',i.cat));
-  if(i.recent)meta.append(el('span','新增','new'));
+  if(i.recent)meta.append(el('span','新案例','new'));
   box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
   if(i.source)box.append(el('code',i.optional||i.call.split(' ')[0],'cmd'));
 
-  if(i.tip&&!i.claw&&!i.community&&!i.social&&!i.posts)box.append(el('p',i.tip,'tip'));
+  if(i.worked)box.append(el('p',i.tip.length>76?i.tip.slice(0,75)+'…':i.tip,'tip'));
+  else if(i.tip&&!i.claw&&!i.community&&!i.social&&!i.posts)box.append(el('p',i.tip,'tip'));
   if(view!=='tools'||i.copy||i.claw||i.posts||i.trial)box.append(sourceLink(i));
   if(i.claw){
     const c=i.claw;
@@ -502,7 +528,7 @@ function card(i){
     const label=el('span','查阅于 '+i.date);
     if(i.trial && i.tip){
       const task=button(i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务',()=>clip(i.tip));task.className='task';
-      if(i.community||i.social)foot.append(button('用法与案例',()=>guide(i)),task);else foot.append(task,label);
+      if(i.worked||i.community||i.social)foot.append(button('用法与案例',()=>guide(i)),task);else foot.append(task,label);
     }else{
       const a=el('a','打开原页 ↗');a.href=i.sourceUrl;a.target='_blank';a.rel='noopener noreferrer';
       foot.append(view==='tools'&&!i.repo?el('span',i.sourceLabel):label,a);
@@ -613,7 +639,7 @@ function render(){
     b.querySelector('small').textContent=num;
     b.hidden=!!n&&!num&&cat!==cats[n];
   });
-  $('heading').textContent=via&&cat===cats[0]&&!recentOnly?$('via').selectedOptions[0].textContent:recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat===cats[0]?(view==='tools'?'全部工具':'全部任务'):cat;
+  $('heading').textContent=via&&cat===cats[0]&&!recentOnly?$('via').selectedOptions[0].textContent:recentOnly?(cat===cats[0]?'本轮案例':cat+' · 本轮案例'):cat===cats[0]?(view==='tools'?'全部工具':'全部任务'):cat;
   $('heading').append(el('span',hits.length+' 项'));
   $('empty').hidden=!!hits.length;
   hits.sort((a,b)=>order(a.i,b.i));

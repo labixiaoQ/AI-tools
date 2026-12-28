@@ -1,0 +1,6 @@
+batch,status,samples,pages
+M-14,accepted,18,1
+M-15,rejected,6,1
+M-16,accepted,22,1|2
+M-17,pending,8,2
+M-18,accepted,10,2

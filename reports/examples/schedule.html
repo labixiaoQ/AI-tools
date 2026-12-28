@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>论文返修排期 · AI Tools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:5vw;background:#f4f6f2;color:#1f3835;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:720px;margin:auto;padding:clamp(18px,4vw,38px);border-radius:18px;background:white;border:1px solid #dfebe4}
+small{color:#536c61}h1{font-size:clamp(23px,4vw,32px);margin:12px 0}button,select{padding:10px 15px;min-height:44px;background:#eff5f2;color:#17483e;border:1px solid #abc5ba;border-radius:8px;font:inherit;cursor:pointer}button[aria-pressed=true],button.primary{color:white;background:#14574e}
+button:focus-visible,select:focus-visible{outline:3px solid #b66509;outline-offset:3px}p{margin:12px 0}output{display:block;margin:18px 0;background:#eff7f4;padding:15px;border-radius:10px}strong{font-size:32px;display:block}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #e4e9e7}th:first-child,td:first-child{text-align:left}
+</style><main><small>AI Tools　 /　 练习数据</small><h1>论文返修排期</h1><p>2026 年 3 月 · 周一至周五工作，周末休息。后续任务在前置任务完成后的首个工作日开始。</p>
+<label>复跑用时 <select><option value="2">2 个工作日</option><option value="3">3 个工作日</option></select></label>
+<output></output><div class="grid"></div><p><small>深绿为工作日，斜线为周末。复跑和核引用可并行，两者完成后才可改稿。</small></p>
+<style>.grid{display:grid;grid-template-columns:4.7em repeat(7,1fr);gap:3px;font-size:clamp(12px,2.2vw,15px);text-align:center;align-items:center}.grid div{background:#f0f4f2;border-radius:4px;padding:9px 0}.grid .busy{background:#186554;color:white}.grid .off{background:repeating-linear-gradient(45deg,#f7f1eb,#f7f1eb 4px,#e6ddd4 4px,#e6ddd4 5px)}</style>
+<script>
+const select=document.querySelector('select');
+function plan(){
+ const work=[5,6,9,10,11],n=Number(select.value),next=Math.max(n,1);
+ document.querySelector('output').textContent='最早提交日为 3 月 '+work[next+1]+' 日。改稿日为 3 月 '+work[next]+' 日。';
+ const rows=[['复跑',work.slice(0,n)],['核引用',[5]],['改稿',[work[next]]],['提交',[work[next+1]]]];
+ const days=[5,6,7,8,9,10,11];
+ document.querySelector('.grid').innerHTML='<b>日期</b>'+days.map(d=>'<b>'+d+'</b>').join('')+rows.map(([t,a])=>'<b>'+t+'</b>'+days.map(d=>'<div class="'+(a.includes(d)?'busy':work.includes(d)?'':'off')+'">'+(a.includes(d)?'●':'·')+'</div>').join('')).join('');
+}select.onchange=plan;plan()
+</script></main></html>

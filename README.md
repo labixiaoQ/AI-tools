@@ -2,7 +2,7 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**[精选手册](https://labixiaoq.github.io/AI-tools/)** 按 21 个领域提供 292 个任务入口。**[工具导航](https://labixiaoq.github.io/AI-tools/?view=tools)** 单列 150 个应用、工具库、服务和配套资源。切换目录时可保留搜索条件。
+**[精选手册](https://labixiaoq.github.io/AI-tools/)** 按 21 个领域提供 310 个任务入口。**[工具导航](https://labixiaoq.github.io/AI-tools/?view=tools)** 单列 150 个应用、工具库、服务和配套资源。切换目录时可保留搜索条件。
 
 [精选目录](CATALOG.md) · [工具目录](TOOLS.md) · [10 个完整案例](WORKFLOWS.md) · [本地用法](library/README.md) · [来源档案](SOURCES.md) · [第三方许可](THIRD_PARTY.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip)
 
@@ -76,6 +76,8 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 ```
 
 ## 重点专题
+
+[本轮 23 个案例](https://labixiaoq.github.io/AI-tools/?recent=1) · [40 项收录复核及来源](reports/review40.md)。可直接试用[留存看板](https://labixiaoq.github.io/AI-tools/reports/examples/cohort.html)和[返修排期](https://labixiaoq.github.io/AI-tools/reports/examples/schedule.html)。
 
 - [ClawHub 优先试用](https://labixiaoq.github.io/AI-tools/?via=hubpick) · [工具导航中的相关条目](https://labixiaoq.github.io/AI-tools/?view=tools&via=hubpick) · [案例检查记录](https://labixiaoq.github.io/AI-tools/?via=hubtests)。在工具库根目录输入 `$clawhub-guide` 加技能名和任务。
 - [OpenClaw 工作流](https://labixiaoq.github.io/AI-tools/?via=openclaw) · [OpenClaw 配套工具](https://labixiaoq.github.io/AI-tools/?view=tools&via=openclaw) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)。历史清单单独索引，未逐项验证。

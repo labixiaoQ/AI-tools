@@ -2,11 +2,11 @@
 
 [在线浏览](https://labixiaoq.github.io/AI-tools/) · [精选手册](CATALOG.md) · [工具导航](TOOLS.md) · [历史来源与许可](THIRD_PARTY.md)
 
-共 292 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
+共 310 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
 
 <a id="group-1"></a>
 
-## 论文写作与润色（19）
+## 论文写作与润色（21）
 
 ### [论文保真编辑与结论核对](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E4%BF%9D%E7%9C%9F%E7%BC%96%E8%BE%91%E4%B8%8E%E7%BB%93%E8%AE%BA%E6%A0%B8%E5%AF%B9)
 
@@ -55,9 +55,21 @@
 
 - [AI 写作导师 · 先评再改](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L33)　给段落结构和论据反馈，让作者自己完成下一稿。
 
-### [期刊评阅 · 核对证据是否足够](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%9C%9F%E5%88%8A%E8%AF%84%E9%98%85%20%C2%B7%20%E6%A0%B8%E5%AF%B9%E8%AF%81%E6%8D%AE%E6%98%AF%E5%90%A6%E8%B6%B3%E5%A4%9F)
+### [论文同行评审与实验设计检查](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E5%90%8C%E8%A1%8C%E8%AF%84%E5%AE%A1%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1%E6%A3%80%E6%9F%A5)
 
 - [期刊评阅 · 核对证据是否足够](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L122)　把主要意见和补充材料要求区分开。
+- [K-Dense Peer Review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md)　审稿时查训练与测试泄漏
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=K-Dense%20Peer%20Review)　不能断言已经泄漏。94% 只描述当前切分，重跑结果未知。
+
+### [Codex 中文论文写作](https://labixiaoq.github.io/AI-tools/?view=main&q=Codex%20%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C)
+
+- [Codex 中文论文写作](https://github.com/Findddx/codex-cn-paper-skills)　改中文论文里的因果断言
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Codex%20%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C)　替换数据后重新核对分母。只有对照设计排除了其他变化，才把差异归因于回放。
+
+### [ML Paper Writing](https://labixiaoq.github.io/AI-tools/?view=main&q=ML%20Paper%20Writing)
+
+- [ML Paper Writing](https://github.com/Hoemr/ml-paper-writing)　用对照实验界定英文论文的结论
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=ML%20Paper%20Writing)　区分预算与实际消耗。相差 6 个百分点，没有等预算对照，无法单独估计检索收益。
 
 ### [ARS 学术研究 · Codex 与 Claude Code](https://labixiaoq.github.io/AI-tools/?view=main&q=ARS%20%E5%AD%A6%E6%9C%AF%E7%A0%94%E7%A9%B6%20%C2%B7%20Codex%20%E4%B8%8E%20Claude%20Code)
 
@@ -96,6 +108,8 @@
 
 - [核验论文引用](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md)　分别核实论文身份和论据是否成立
 - [查引用是否真的支持论点](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L47-L51)　逐句核对【含引用的段落】和【被引文献】。判断直接支持、部分支持、冲突、无关或无法核验。把相关性、因果和作者推断分开。  每条给出句子编号、文献定位、理由、最小修改稿。找不到来源时保留待核标记，不生成新引文。
+- [K-Dense Citation Management](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md)　核对 BibTeX 重复和年份冲突
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=K-Dense%20Citation%20Management)　只报告一组疑似重复。合并前查遍正文和附录，编译后确认没有未定义引用。
 
 ### [批判性整合综述](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%89%B9%E5%88%A4%E6%80%A7%E6%95%B4%E5%90%88%E7%BB%BC%E8%BF%B0)
 
@@ -235,7 +249,7 @@
 
 <a id="group-4"></a>
 
-## 科研绘图与数据（16）
+## 科研绘图与数据（19）
 
 ### [从 CSV 画论文结果图](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%BB%8E%20CSV%20%E7%94%BB%E8%AE%BA%E6%96%87%E7%BB%93%E6%9E%9C%E5%9B%BE)
 
@@ -252,6 +266,25 @@
 ### [如何展示一组偏态数据](https://labixiaoq.github.io/AI-tools/?view=main&q=%E5%A6%82%E4%BD%95%E5%B1%95%E7%A4%BA%E4%B8%80%E7%BB%84%E5%81%8F%E6%80%81%E6%95%B0%E6%8D%AE)
 
 - [如何展示一组偏态数据](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/data-analysis/README.md?plain=1#L98-L117)　用原版可视化模板选择图型与标注。
+
+### [Academic Diagram Skill](https://labixiaoq.github.io/AI-tools/?view=main&q=Academic%20Diagram%20Skill)
+
+- [Academic Diagram Skill](https://github.com/plbbl/academic-diagram-skill)　生成可编辑的检索增强问答方法图
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Academic%20Diagram%20Skill)　共 5 个节点、5 条有向边。索引构建不依赖当前查询，生成器有两个输入。
+  - [打开可编辑方法图](reports/examples/retrieval.svg)
+
+### [数据探索与报表复核](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%95%B0%E6%8D%AE%E6%8E%A2%E7%B4%A2%E4%B8%8E%E6%8A%A5%E8%A1%A8%E5%A4%8D%E6%A0%B8)
+
+- [Anthropic Explore Data](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/explore-data/SKILL.md)　定位重复与缺失记录
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20Explore%20Data)　不可按用户去掉第二场报名。若相同事件号的状态不同，要查明更新时间再处理。
+- [Anthropic Validate Data](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/validate-data/SKILL.md)　复核看板所用分母
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20Validate%20Data)　未满期的 10 人不进分母。45% 回答的是两个渠道各占一半权重时的平均值。
+
+### [Anthropic Build Dashboard](https://labixiaoq.github.io/AI-tools/?view=main&q=Anthropic%20Build%20Dashboard)
+
+- [Anthropic Build Dashboard](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/build-dashboard/SKILL.md)　随筛选重算留存率
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20Build%20Dashboard)　切回全部应恢复 36.0%。不要直接平均两个百分比，也不要把零分母显示为 0%。
+  - [打开留存看板](reports/examples/cohort.html)
 
 ### [Nature Skills](https://labixiaoq.github.io/AI-tools/?view=main&q=Nature%20Skills)
 
@@ -303,7 +336,7 @@
 
 <a id="group-5"></a>
 
-## 流程图与白板（12）
+## 流程图与白板（14）
 
 ### [FlowMotion 口述转流程](https://labixiaoq.github.io/AI-tools/?view=main&q=FlowMotion%20%E5%8F%A3%E8%BF%B0%E8%BD%AC%E6%B5%81%E7%A8%8B)
 
@@ -331,6 +364,19 @@
 ### [Graphviz · 生成可编辑关系图](https://labixiaoq.github.io/AI-tools/?view=main&q=Graphviz%20%C2%B7%20%E7%94%9F%E6%88%90%E5%8F%AF%E7%BC%96%E8%BE%91%E5%85%B3%E7%B3%BB%E5%9B%BE)
 
 - [Graphviz · 生成可编辑关系图](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L233)　用 DOT 表示带条件的流程，方便继续修改和渲染。
+
+### [OpenAI Gantt Visualization](https://labixiaoq.github.io/AI-tools/?view=main&q=OpenAI%20Gantt%20Visualization)
+
+- [OpenAI Gantt Visualization](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md)　排查并行返修任务的延期
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=OpenAI%20Gantt%20Visualization)　周六、周日不得计工时。核引用不受复跑变更影响。
+  - [打开可调工期的甘特图](reports/examples/schedule.html)
+
+### [Baoyu Diagram](https://labixiaoq.github.io/AI-tools/?view=main&q=Baoyu%20Diagram)
+
+- [Baoyu Diagram](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-diagram/SKILL.md)　同一流程图适配深浅背景
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Baoyu%20Diagram)　将两份图叠放，节点、箭头和文字位置应重合。检查两种背景都能看清金额边界。
+  - [查看浅色 SVG](reports/examples/refund-light.svg)
+  - [查看深色 SVG](reports/examples/refund-dark.svg)
 
 ### [Visual Explainer](https://labixiaoq.github.io/AI-tools/?view=main&q=Visual%20Explainer)
 
@@ -360,7 +406,7 @@
 
 <a id="group-6"></a>
 
-## 演示与 PPT（22）
+## 演示与 PPT（23）
 
 ### [论文图表转演示](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8%E8%BD%AC%E6%BC%94%E7%A4%BA)
 
@@ -390,6 +436,11 @@
 ### [Frontend Slides](https://labixiaoq.github.io/AI-tools/?view=main&q=Frontend%20Slides)
 
 - [Frontend Slides](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/SKILL.md)　让代码助手制作网页演示
+
+### [Baoyu Slide Deck](https://labixiaoq.github.io/AI-tools/?view=main&q=Baoyu%20Slide%20Deck)
+
+- [Baoyu Slide Deck](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md)　为决策会写逐页画面提示词
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Baoyu%20Slide%20Deck)　第二页不能漏掉选择偏差。若要可编辑图表，应另交源数据和原生图表，整页图无法直接改数。
 
 ### [归藏 PPT](https://labixiaoq.github.io/AI-tools/?view=main&q=%E5%BD%92%E8%97%8F%20PPT)
 
@@ -453,7 +504,7 @@
 
 <a id="group-7"></a>
 
-## 图像生成与设计（17）
+## 图像生成与设计（19）
 
 ### [直接生图 · 校园读书会海报](https://labixiaoq.github.io/AI-tools/?view=main&q=%E7%9B%B4%E6%8E%A5%E7%94%9F%E5%9B%BE%20%C2%B7%20%E6%A0%A1%E5%9B%AD%E8%AF%BB%E4%B9%A6%E4%BC%9A%E6%B5%B7%E6%8A%A5)
 
@@ -475,6 +526,17 @@
 ### [Midjourney 场景描述生成器](https://labixiaoq.github.io/AI-tools/?view=main&q=Midjourney%20%E5%9C%BA%E6%99%AF%E6%8F%8F%E8%BF%B0%E7%94%9F%E6%88%90%E5%99%A8)
 
 - [Midjourney 场景描述生成器](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L193)　根据一个视觉主题起草英文绘图描述。
+
+### [UI UX Pro Max](https://labixiaoq.github.io/AI-tools/?view=main&q=UI%20UX%20Pro%20Max)
+
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)　手机预约页的满额处理
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=UI%20UX%20Pro%20Max)　301 不可选。切换房间后旧预览即时失效。键盘可触达每个操作。
+  - [操作手机预约原型](reports/examples/booking.html)
+
+### [Baoyu Infographic](https://labixiaoq.github.io/AI-tools/?view=main&q=Baoyu%20Infographic)
+
+- [Baoyu Infographic](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-infographic/SKILL.md)　先核算漏斗再设计信息图
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Baoyu%20Infographic)　第二步的分母是注册人数。不要在第三层把 30% 写成总转化率。
 
 ### [GPT Image 案例集](https://labixiaoq.github.io/AI-tools/?view=main&q=GPT%20Image%20%E6%A1%88%E4%BE%8B%E9%9B%86)
 
@@ -526,7 +588,7 @@
 
 <a id="group-8"></a>
 
-## 视频与音频（19）
+## 视频与音频（21）
 
 ### [连续分镜设计](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%BF%9E%E7%BB%AD%E5%88%86%E9%95%9C%E8%AE%BE%E8%AE%A1)
 
@@ -565,6 +627,18 @@
 ### [Fabric · 视频转录稿摘要](https://labixiaoq.github.io/AI-tools/?view=main&q=Fabric%20%C2%B7%20%E8%A7%86%E9%A2%91%E8%BD%AC%E5%BD%95%E7%A8%BF%E6%91%98%E8%A6%81)
 
 - [Fabric · 视频转录稿摘要](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/summarize/system.md)　把转录稿整理成一句概要、主要信息和可带走的结论。
+
+### [Seedance Prompt](https://labixiaoq.github.io/AI-tools/?view=main&q=Seedance%20Prompt)
+
+- [Seedance Prompt](https://github.com/bytedance/agentkit-samples/blob/main/skills/byted-sol-seedance-prompt/SKILL.md)　把运镜写成一条可执行的视频提示词
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Seedance%20Prompt)　只出现一只杯子和一次落水动作。生成时再检查杯口形状、焦点和声音同步。
+
+### [QC Video](https://labixiaoq.github.io/AI-tools/?view=main&q=QC%20Video)
+
+- [QC Video](https://github.com/ddfzhh/qc-video/blob/main/SKILL.md)　定位黑屏和静音时间段
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=QC%20Video)　阈值和持续时间要跟报告一起保留。黑画面与静音都是人工插入的测试信号，真实素材要回看上下文。
+  - [下载测试片](reports/examples/qc.mp4)
+  - [查看检测日志节选](reports/examples/qc.txt)
 
 ### [HyperFrames](https://labixiaoq.github.io/AI-tools/?view=main&q=HyperFrames)
 
@@ -610,7 +684,7 @@
 
 <a id="group-9"></a>
 
-## 办公与 App 自动化（17）
+## 办公与 App 自动化（21）
 
 ### [会议纪要与待办](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%E4%B8%8E%E5%BE%85%E5%8A%9E)
 
@@ -642,6 +716,28 @@
 ### [把临时做法写成 SOP](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%8A%8A%E4%B8%B4%E6%97%B6%E5%81%9A%E6%B3%95%E5%86%99%E6%88%90%20SOP)
 
 - [把临时做法写成 SOP](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L240-L249)　把多次重复的工作拆成可以交接的操作说明。
+
+### [Anthropic PDF](https://labixiaoq.github.io/AI-tools/?view=main&q=Anthropic%20PDF)
+
+- [Anthropic PDF](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md)　合并跨页 PDF 台账
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20PDF)　直接求和会得到 72。CSV 中 M-16 的 pages 为 1|2，待定和拒绝的批次均保留。
+  - [查看两页原表](reports/examples/log.pdf)
+  - [下载提取结果](reports/examples/batches.csv)
+
+### [飞书站会工作流](https://labixiaoq.github.io/AI-tools/?view=main&q=%E9%A3%9E%E4%B9%A6%E7%AB%99%E4%BC%9A%E5%B7%A5%E4%BD%9C%E6%B5%81)
+
+- [飞书站会工作流](https://github.com/larksuite/cli/blob/main/skills/lark-workflow-standup-report/SKILL.md)　把飞书日程和未完成任务整理成站会稿
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=%E9%A3%9E%E4%B9%A6%E7%AB%99%E4%BC%9A%E5%B7%A5%E4%BD%9C%E6%B5%81)　9 点半是提出的请求。不得把延期写成已获批准，也不能从未完成列表推断昨日成果。
+
+### [GWS Gmail Triage](https://labixiaoq.github.io/AI-tools/?view=main&q=GWS%20Gmail%20Triage)
+
+- [GWS Gmail Triage](https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-triage/SKILL.md)　从未读邮件摘要找出优先核对项
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=GWS%20Gmail%20Triage)　3 封邮件、2 个线程、1 组待确认事项。回复标题无法说明事项已经处理，不自动归档。
+
+### [GWS Meeting Prep](https://labixiaoq.github.io/AI-tools/?view=main&q=GWS%20Meeting%20Prep)
+
+- [GWS Meeting Prep](https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-meeting-prep/SKILL.md)　从会议邀请找出待决冲突
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=GWS%20Meeting%20Prep)　10% 是备注中的限制。不能声称已读链接、压测通过或双方已批准全量。
 
 ### [GenOffice](https://labixiaoq.github.io/AI-tools/?view=main&q=GenOffice)
 
@@ -676,13 +772,19 @@
 
 - [Notion 项目数据库复核 · notion](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/notion/SKILL.md)　需要 Notion 集成及明确共享的页面。先取字段定义。
 
-### [保留 Word 修订和编号 · word-docx](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%BF%9D%E7%95%99%20Word%20%E4%BF%AE%E8%AE%A2%E5%92%8C%E7%BC%96%E5%8F%B7%20%C2%B7%20word-docx)
+### [Word 文档修订与编号](https://labixiaoq.github.io/AI-tools/?view=main&q=Word%20%E6%96%87%E6%A1%A3%E4%BF%AE%E8%AE%A2%E4%B8%8E%E7%BC%96%E5%8F%B7)
 
 - [保留 Word 修订和编号 · word-docx](https://clawhub.ai/ivangdavila/skills/word-docx)　修改前检查样式、分节和修订。示例文件见下方验证记录。
+- [Anthropic DOCX](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md)　给 Word 编号清单保留修订
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20DOCX)　接受或拒绝后，三项均应自动编号。已核对 OOXML 并用 LibreOffice 渲染，未在 Microsoft Word 中点按验收。
+  - [下载带修订的 Word 样例](reports/examples/changes.docx)
 
-### [防止 Excel 吞掉编号和公式 · excel-xlsx](https://labixiaoq.github.io/AI-tools/?view=main&q=%E9%98%B2%E6%AD%A2%20Excel%20%E5%90%9E%E6%8E%89%E7%BC%96%E5%8F%B7%E5%92%8C%E5%85%AC%E5%BC%8F%20%C2%B7%20excel-xlsx)
+### [Excel 编号保护与公式检查](https://labixiaoq.github.io/AI-tools/?view=main&q=Excel%20%E7%BC%96%E5%8F%B7%E4%BF%9D%E6%8A%A4%E4%B8%8E%E5%85%AC%E5%BC%8F%E6%A3%80%E6%9F%A5)
 
 - [防止 Excel 吞掉编号和公式 · excel-xlsx](https://clawhub.ai/ivangdavila/skills/excel-xlsx)　导入前把标识列设为文本，统一折扣使用绝对引用。
+- [Anthropic XLSX](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md)　查清表格导入后金额为空的原因
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Anthropic%20XLSX)　已从原始 XML 读取并独立复算。核对重算后的数值和两行对 H1 的绝对引用，不能用常数覆盖公式。
+  - [下载原始订单表](reports/clawhub/orders.xlsx)
 
 <a id="group-10"></a>
 
@@ -956,7 +1058,7 @@
 
 <a id="group-14"></a>
 
-## 客户支持与销售（7）
+## 客户支持与销售（8）
 
 ### [销售通话回看](https://labixiaoq.github.io/AI-tools/?view=main&q=%E9%94%80%E5%94%AE%E9%80%9A%E8%AF%9D%E5%9B%9E%E7%9C%8B)
 
@@ -975,6 +1077,11 @@
 ### [客户材料转方案初稿](https://labixiaoq.github.io/AI-tools/?view=main&q=%E5%AE%A2%E6%88%B7%E6%9D%90%E6%96%99%E8%BD%AC%E6%96%B9%E6%A1%88%E5%88%9D%E7%A8%BF)
 
 - [客户材料转方案初稿](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L108-L124)　基于已有材料写出项目边界和需确认事项。
+
+### [Call Prep](https://labixiaoq.github.io/AI-tools/?view=main&q=Call%20Prep)
+
+- [Call Prep](https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep/SKILL.md)　把售前通话记录变成下一次会议提纲
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Call%20Prep)　50 席只是销售猜测。没有采购承诺，也没有依据承诺具体节省时长。
 
 ### [Cordys CRM 销售跟进](https://labixiaoq.github.io/AI-tools/?view=main&q=Cordys%20CRM%20%E9%94%80%E5%94%AE%E8%B7%9F%E8%BF%9B)
 
@@ -1088,7 +1195,7 @@
 
 <a id="group-17"></a>
 
-## 技术写作与本地化（11）
+## 技术写作与本地化（12）
 
 ### [按读者目标写文档](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%8C%89%E8%AF%BB%E8%80%85%E7%9B%AE%E6%A0%87%E5%86%99%E6%96%87%E6%A1%A3)
 
@@ -1136,6 +1243,12 @@
 ### [论文中译英 · 直译、诊断与重写](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E4%B8%AD%E8%AF%91%E8%8B%B1%20%C2%B7%20%E7%9B%B4%E8%AF%91%E3%80%81%E8%AF%8A%E6%96%AD%E4%B8%8E%E9%87%8D%E5%86%99)
 
 - [论文中译英 · 直译、诊断与重写](https://x.com/dotey/status/1737732791993794676)　把信息遗漏与英文表达问题分开检查。
+
+### [中文通知与会议材料校对 · chinese-official-writing](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%B8%AD%E6%96%87%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BC%9A%E8%AE%AE%E6%9D%90%E6%96%99%E6%A0%A1%E5%AF%B9%20%C2%B7%20chinese-official-writing)
+
+- [中文通知与会议材料校对 · chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing)　起草一份信息不全的校内预通知
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=%E4%B8%AD%E6%96%87%E9%80%9A%E7%9F%A5%E4%B8%8E%E4%BC%9A%E8%AE%AE%E6%9D%90%E6%96%99%E6%A0%A1%E5%AF%B9%20%C2%B7%20chinese-official-writing)　无需收集个人名单。发出前移除核对段落。已用 LibreOffice 渲染附件，未执行第三方脚本。
+  - [下载 Word 草稿](reports/examples/notice.docx)
 
 <a id="group-18"></a>
 

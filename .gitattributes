@@ -2,3 +2,4 @@
 .agents/skills/** -text
 patterns/** -text
 packs/** -text
+*.pdf binary

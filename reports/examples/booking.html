@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预约自习室 · AI Tools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:5vw;background:#f4f6f2;color:#1f3835;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:720px;margin:auto;padding:clamp(18px,4vw,38px);border-radius:18px;background:white;border:1px solid #dfebe4}
+small{color:#536c61}h1{font-size:clamp(23px,4vw,32px);margin:12px 0}button,select{padding:10px 15px;min-height:44px;background:#eff5f2;color:#17483e;border:1px solid #abc5ba;border-radius:8px;font:inherit;cursor:pointer}button[aria-pressed=true],button.primary{color:white;background:#14574e}
+button:focus-visible,select:focus-visible{outline:3px solid #b66509;outline-offset:3px}p{margin:12px 0}output{display:block;margin:18px 0;background:#eff7f4;padding:15px;border-radius:10px}strong{font-size:32px;display:block}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #e4e9e7}th:first-child,td:first-child{text-align:left}
+</style><main><small>AI Tools　 /　 练习数据</small><h1>预约自习室</h1><p>今天 15:00–16:00　·　两人讨论</p><p>三楼 301 室已约满，以下房间尚有空位。</p>
+<label>备选房间　<select><option>302 室</option><option>305 室</option></select></label>
+<output></output><button class="primary">预览预约</button> <button>重选</button><p><small>交互演示，不会占用房间。</small></p>
+<script>
+const s=document.querySelector('select'),o=document.querySelector('output'),[a,b]=document.querySelectorAll('button');
+function reset(){o.textContent='待确认 · '+s.value+'，2 人，15:00–16:00';a.disabled=false}
+s.onchange=reset;b.onclick=()=>{reset();s.focus()};a.onclick=()=>{o.textContent='预约预览 · '+s.value+'，2 人，15:00–16:00。尚未提交。';a.disabled=true};reset();
+</script></main></html>

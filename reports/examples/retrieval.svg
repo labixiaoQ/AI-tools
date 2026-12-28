@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto" width="840" height="370" viewBox="0 0 840 370" role="img"><title>检索增强问答的数据流</title><desc>语料预先建索引。生成器同时读取原始问题和检索到的段落。</desc>
+<style>svg{--bg:#ffffff;--panel:#e2f1eb;--text:#173f38;--line:#448575;--accent:#a44820;}text{font:18px system-ui,sans-serif;fill:var(--text);text-anchor:middle}.title{font-size:24px;font-weight:650}.label{font-size:16px;fill:var(--accent)}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="var(--line)" d="M0 0L8 4L0 8Z"/></marker></defs><rect width="840" height="370" fill="var(--bg)"/>
+<text x="420" y="50" class="title">检索增强问答的数据流</text>
+<g transform="translate(32 104)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">语料库</text></g>
+<g transform="translate(252 104)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">索引</text></g>
+<g transform="translate(32 222)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">用户问题</text></g>
+<g transform="translate(465 104)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">检索器</text></g>
+<g transform="translate(648 222)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">生成器</text></g>
+<path d="M188 136H250" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="0" y="0"></text>
+<path d="M408 136H463" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="0" y="0"></text>
+<path d="M188 254H646" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="387" y="282">原问题</text>
+<path d="M188 234H543V170" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="355" y="218">查询</text>
+<path d="M621 136H726V220" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="764" y="187">Top 3</text>
+<text x="420" y="335">语料预先建索引。生成器同时读取原始问题和检索到的段落。</text></svg>

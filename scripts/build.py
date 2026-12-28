@@ -48,7 +48,7 @@ def resources():
         yield dict(cat=cat, kind=kind, title=title, url=url, what=what, tip=tip, date=date)
 
 
-COMMON_FILES = ["data/curation.tsv", "scripts/curation.py", "CLAWHUB.md", "data/clawhub-files.json", "openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
+COMMON_FILES = curation.example_files() + ["data/worked-examples.json", "reports/review40.md", "data/curation.tsv", "scripts/curation.py", "CLAWHUB.md", "data/clawhub-files.json", "openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
                 "packs/openclaw/bundled/LICENSE", "packs/openclaw/bundled/skill-creator/license.txt", "packs/openclaw/hub/LICENSE",
                 "scripts/fieldnotes.py", "data/fieldnotes.json", "data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",

@@ -11,6 +11,21 @@ MERGED = {'同源', '归组'}
 HIDDEN = {'撤下', '暂缓', '待补'}
 
 
+def examples():
+    return json.loads((ROOT / 'data/worked-examples.json').read_text(encoding='utf-8'))
+
+
+def example_files():
+    seen = set()
+    for item in examples().values():
+        for path in item['files']:
+            if (Path(path).parent not in (Path('reports/examples'), Path('reports/clawhub'))
+                    or not (ROOT/path).is_file() or (ROOT/path).is_symlink()):
+                raise ValueError('案例文件缺失或路径异常 '+path)
+            seen.add(path)
+    return sorted(seen)
+
+
 def curate(items):
     with (ROOT / 'data/curation.tsv').open(encoding='utf-8') as f:
         rows = list(csv.DictReader(f, delimiter='\t'))
@@ -21,9 +36,21 @@ def curate(items):
     missing = rules.keys() - by_title.keys()
     if missing:
         raise ValueError(f'收录表指向不存在的资源 {sorted(missing)}')
+    worked = examples()
+    for name, case in worked.items():
+        if (name not in rules or rules[name]['处理'] not in ('精选', '归组')
+                or not all(case[k].strip() for k in ('label', 'how', 'task', 'result', 'check'))):
+            raise ValueError('核对案例及收录状态 '+name)
     roots = {}
-    for i in items:
-        name = i['title']
+    # Keep historical resource metadata intact for reports and offline exports.
+    for name, original in by_title.items():
+        i = dict(original)
+        by_title[name] = i
+        if name in worked:
+            case = worked[name]
+            i.update(worked=case, trial=True, what=case['label'], tip=case['task'])
+            if i.get('claw'):
+                i['claw'] = dict(i['claw'], expected=case['check'])
         r = rules.get(name)
         if r is None:
             # Only non-public imported guides can bypass the publication list.
@@ -76,6 +103,11 @@ def directory(cards, section, cats):
             for item in [root]+root.get('variants',[]):
                 desc = item['what'].replace('\n',' ')
                 lines.append(f"- [{item['title']}]({item['sourceUrl']})　{desc}")
+                if item.get('worked'):
+                    case = item['worked']
+                    lines.append(f"  - [查看案例]({HOME}?q={quote(item['title'])})　{case['check']}")
+                    for path, text in case['files'].items():
+                        lines.append(f'  - [{text}]({path})')
                 for case in item.get('moreCases',[]):
                     lines.append(f"  - {case['title']}　{case['tip']}")
             lines.append('')

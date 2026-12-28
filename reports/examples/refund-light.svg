@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto" width="840" height="370" viewBox="0 0 840 370" role="img"><title>退款申请的两条路径</title><desc>超过 500 元需人工复核。拒绝时停止处理，不发起退款。</desc>
+<style>svg{--bg:#ffffff;--panel:#e2f1eb;--text:#173f38;--line:#448575;--accent:#a44820;}text{font:18px system-ui,sans-serif;fill:var(--text);text-anchor:middle}.title{font-size:24px;font-weight:650}.label{font-size:16px;fill:var(--accent)}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="var(--line)" d="M0 0L8 4L0 8Z"/></marker></defs><rect width="840" height="370" fill="var(--bg)"/>
+<text x="420" y="50" class="title">退款申请的两条路径</text>
+<g transform="translate(28 148)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">申请</text></g>
+<g transform="translate(253 148)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">核对金额</text></g>
+<g transform="translate(477 218)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">人工复核</text></g>
+<g transform="translate(659 88)"><rect width="156" height="64" rx="12" fill="var(--panel)" stroke="var(--line)"/><text x="78" y="39">发起退款</text></g>
+<path d="M184 180H251" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="0" y="0"></text>
+<path d="M331 148V120H657" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="500" y="106">≤ 500 元</text>
+<path d="M331 212V250H475" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="402" y="237">> 500 元</text>
+<path d="M633 250H737V154" fill="none" stroke="var(--line)" stroke-width="2" marker-end="url(#arrow)"/><text class="label" x="695" y="218">通过</text>
+<text x="420" y="335">超过 500 元需人工复核。拒绝时停止处理，不发起退款。</text></svg>

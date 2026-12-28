@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>渠道次日留存 · AI Tools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:5vw;background:#f4f6f2;color:#1f3835;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:720px;margin:auto;padding:clamp(18px,4vw,38px);border-radius:18px;background:white;border:1px solid #dfebe4}
+small{color:#536c61}h1{font-size:clamp(23px,4vw,32px);margin:12px 0}button,select{padding:10px 15px;min-height:44px;background:#eff5f2;color:#17483e;border:1px solid #abc5ba;border-radius:8px;font:inherit;cursor:pointer}button[aria-pressed=true],button.primary{color:white;background:#14574e}
+button:focus-visible,select:focus-visible{outline:3px solid #b66509;outline-offset:3px}p{margin:12px 0}output{display:block;margin:18px 0;background:#eff7f4;padding:15px;border-radius:10px}strong{font-size:32px;display:block}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #e4e9e7}th:first-child,td:first-child{text-align:left}
+</style><main><small>AI Tools　 /　 练习数据</small><h1>渠道次日留存</h1><p>仅计入已满 24 小时的用户。选择渠道查看分母变化。</p>
+<div role="group" aria-label="渠道"><button>全部</button> <button>搜索</button> <button>推荐</button> <button>活动</button></div>
+<output></output><table><thead><tr><th>渠道</th><th>已满期</th><th>回访</th><th>留存率</th></tr></thead><tbody></tbody></table>
+<p><small>按用户数加权。活动渠道尚未满期，缺少分母时不显示百分比。</small></p>
+<script>
+const data=[['搜索',80,24],['推荐',20,12],['活动',0,0]];
+const rate=(n,k)=>n?(100*k/n).toFixed(1)+'%':'暂无数据';
+const buttons=[...document.querySelectorAll('button')];
+function render(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const rows=i?[data[i-1]]:data;
+ const total=k=>rows.reduce((t,r)=>t+r[k],0),n=total(1),k=total(2);
+ document.querySelector('output').innerHTML='<strong>'+rate(n,k)+'</strong>'+k+' 人回访 / '+n+' 人满期';
+ document.querySelector('tbody').innerHTML=rows.map(([name,m,v])=>'<tr><td>'+name+'</td><td>'+m+'</td><td>'+v+'</td><td>'+rate(m,v)+'</td></tr>').join('');
+}
+buttons.forEach((b,i)=>b.onclick=()=>render(i));render(0);
+</script></main></html>
