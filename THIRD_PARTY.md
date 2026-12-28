@@ -118,3 +118,7 @@ prompts.chat 的提示词数据按照[原仓库说明](https://github.com/f/prom
 [52 份官方早期技能入口文件](https://github.com/openclaw/openclaw/tree/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/)来自 openclaw/openclaw，保留 [MIT 许可](packs/openclaw/bundled/LICENSE) 和 [skill-creator 单独所附 Apache 2.0 许可](packs/openclaw/bundled/skill-creator/license.txt)。[两份社区入口文件](packs/openclaw/hub/)来自 ClawHub 的 pskoett/self-improving-agent 和 adamkristopher/youtube-analytics，版本清单标记 [MIT-0](packs/openclaw/hub/LICENSE)。[逐项来源](OPENCLAW.md) · [文件 SHA-256 与版本](data/openclaw.json)。
 
 早期索引摘取 [VoltAgent 清单](https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L66)的名称、作者路径、类别和行号，保留其 [MIT 许可](data/openclaw-list-LICENSE)。分类中文名、案例与验收建议由本站编写。
+
+## ClawHub
+
+本轮新增的 18 份社区原文依 [MIT-0](packs/openclaw/hub/LICENSE) 版本标记保存。发布者、固定版本、包摘要、SKILL.md 文件摘要及来源见 [数据](data/openclaw.json)，配套说明摘要见 [清单](data/clawhub-files.json)。另保留原包中 [Home Assistant](packs/openclaw/hub/homeassistant-skill/LICENSE)、[Web Search Plus](packs/openclaw/hub/web-search-plus/LICENSE)、[中文公文](packs/openclaw/hub/chinese-official-writing/LICENSE)、[PPT Generator](packs/openclaw/hub/pptx-generator/LICENSE.txt) 所附许可。个别上游 README 提到 MIT，使用时请同时核对版本记录和上游条款。中文案例、Codex 入口和验收说明由本库提供。完整案例与测试文件见 [选用手册](CLAWHUB.md)。

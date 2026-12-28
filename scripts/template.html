@@ -89,6 +89,9 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 #body #direct:hover{background:#103f36}
 .clawnav{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;background:#e8f1e5;border-radius:9px;margin:12px 0 0;padding:9px 14px;font-size:14px}
 .clawnav a{font-weight:600}.risk{color:#914412;font-size:14px}#body a:not(.origin){text-decoration:underline;text-underline-offset:3px}
+.clawnav.archive{margin-top:4px;background:none;font-size:13px;padding-top:2px;padding-bottom:2px}
+#body #invoke{background:var(--green);color:white}
+#body a{overflow-wrap:anywhere}#body p{margin:.55em 0}#heading{flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -101,10 +104,11 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 <section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div>
 <div id="signals" role="group" aria-label="按仓库与社区出处筛选">
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
-<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="focus">ClawHub · 本轮选用</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有案例验证</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
-<div class="clawnav"><b>OpenClaw</b><a href="?via=openclaw">66 个用法与案例</a><a href="?via=clawcopy">54 份可复制原文</a><a href="openclaw.html">检索早期 3,002 条记录 →</a></div>
+<div class="clawnav"><b>ClawHub</b><a href="?via=hubpick">优先试用 10 项</a><a href="?via=focus">按下载量看 36 项</a><a href="?via=hubdirect">Codex 直接读原文</a><a href="?via=voices">社区反馈</a><a href="?via=hubtests">案例与验证</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/CLAWHUB.md" target="_blank" rel="noopener noreferrer">筛选依据 ↗</a></div>
+<div class="clawnav archive"><b>OpenClaw</b><a href="?via=openclaw">92 个用法与案例</a><a href="?via=clawcopy">72 份可复制原文</a><a href="openclaw.html">检索早期 3,002 条记录 →</a></div>
 <p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择「多帖讨论」可复制原文、查看用户反馈。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
 <div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
@@ -163,6 +167,14 @@ function discussion(i,full=false){
 function accepts(i,via){
   switch(via){
     case '':return true;
+    case 'focus':return !!i.claw?.review;
+    case 'hubpick':return !!i.claw?.review?.pick;
+    case 'hubdirect':return !!i.claw?.review?.direct;
+    case 'voices':return !!i.claw?.review?.refs.length;
+    case 'hubtests':return !!i.claw?.review?.test;
+    case 'early':return i.claw?.mode==='bundled'||!!i.claw?.history;
+    case 'earlyhub':return !!i.claw?.history;
+    case 'earlycopy':return i.clawText&&(i.claw?.mode==='bundled'||!!i.claw?.history);
     case 'openclaw':return !!i.claw;
     case 'clawcopy':return !!i.clawText;
     case 'bundled':case 'hub':return i.claw?.mode===via;
@@ -244,28 +256,54 @@ function clawGuide(i){
   const link=(label,url)=>{
     const a=el('a',label+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;
   };
+  const r=c.review;
   if(c.mode==='hub'){
-    body.append(el('b','ClawHub · v'+c.version+' · '+c.downloads.toLocaleString('en-US')+' 次下载（'+i.date+'）'),
-      el('p','版本扫描为 '+c.scan+'，含警告。'+(c.scan==='suspicious'?'存在可疑项，需要进一步审查。':'请逐项核对权限与脚本。')+
+    body.append(el('b','ClawHub · v'+c.version),
+      el('p','平台扫描 '+c.scan+(c.hasWarnings?'，含警告。':'。')+(c.scan==='suspicious'?'存在可疑项，需要进一步审查。':'使用前请复核权限和脚本。')+
       (c.license?'许可标记为 '+c.license+'。':'版本清单未列许可。')+
       (c.mismatch?'下载包自报版本 '+c.mismatch+'，与清单不一致。':'')+
-      (!i.clawText?'本站仅提供中文练习和来源。':''),'risk'),
-      link('2026 年 2 月清单',c.history),'　',link('查看版本与扫描记录',c.manifest),
-      el('small','早期目录只说明同作者同名条目当时已收录。下载量为条目累计数据，版本按本次查阅记录。'));
+      (!i.clawText?'本站仅提供中文练习和来源。':''),c.hasWarnings?'risk':''));
+    if(c.history)body.append(link('2026 年 2 月清单',c.history),'　');
+    body.append(link('版本与扫描记录',c.manifest));
+    if(!r)body.append(el('small','累计下载 '+c.downloads.toLocaleString('en-US')+' 次 · '+i.date+'。早期清单只用于确认收录。'));
   }else body.append(el('b','OpenClaw 内置 · 2026-02-10 · '+c.version));
+  if(r){
+    if(c.mode==='bundled')body.append(el('p','这里保留官方内置版。下列数据来自同名社区包，两份入口文件内容不同。'),
+      link('ClawHub · @'+r.owner+' · v'+r.version,r.page));
+    body.append(el('p',r.downloads.toLocaleString('en-US')+' 次下载 · '+r.stars.toLocaleString('en-US')+' 次收藏 · '+r.date+'，按技能累计。','fieldinfo'));
+  }
   body.append(sourceLink(i),el('h4','使用前准备'),el('p',i.what),el('h4','中文案例'),el('pre',i.tip));
   const sample=button('复制中文案例',()=>clip(i.tip,sample));sample.id='try';body.append(sample);
   body.append(el('h4','如何核对结果'),el('p',c.expected));
+  if(r){
+    const cmd='$clawhub-guide '+c.slug+' '+i.tip;
+    if(c.path){
+      const use=button('复制 Codex 调用',()=>clip(cmd,use));use.id='invoke';
+      body.append(use,el('small',r.direct?'在工具库根目录直接使用原版文字说明。请附上任务所需材料。':'项目入口可先读说明。需要外部服务或程序的步骤另行配置，原始脚本不会自动执行。'));
+    }
+    if(r.test){
+      const [name,note,files]=r.test;
+      body.append(el('h4','本站验证 · '+name),el('p',note));
+      for(const f of files){
+        const a=link(f,'reports/clawhub/'+f);a.download=f;body.append(a,'　');
+      }
+    }
+    if(r.refs.length){
+      body.append(el('h4','社区里的用法与局限'),el('small','讨论涉及同一项目、工具或方法，未确认使用了本页版本。每个链接单独标明反馈类型。'));
+      for(const [url,label,note] of r.refs)body.append(link(new URL(url).hostname.replace(/^www[.]/,'')+' · '+label,url),el('p',note));
+    }else body.append(el('small','本次未找到足以引用的社区使用反馈，按场景收录。'));
+    if(r.assessment)body.append(link('ClawTrust 模型评价 · v'+r.assessment[1],r.assessment[0]),el('small','单独的模型评价，不能替代实际使用反馈。'));
+  }
   if(c.related){
     body.append(el('h4','相关社区讨论'),el('small','帖子分享的是工作方法或同名技能，未确认使用了本页的具体版本。'));
     for(const [name,url,note] of c.related)body.append(link(name,url),el('p',note));
   }
   if(i.clawText){
     const original=button('复制 SKILL.md 原文',()=>clip(i.clawText,original));original.id='direct';
-    const call=button('复制 Codex 调用',()=>clip('只阅读本项目的 '+c.path+' 作为参考。不要运行脚本、安装插件、访问账户或写入文件。若缺输入，请说明还需提供哪些材料。'+i.tip,call));
+    const call=button(r?'复制只读示例':'复制 Codex 调用',()=>clip('只阅读本项目的 '+c.path+' 作为参考。不要运行脚本、安装插件、访问账户或写入文件。若缺输入，请说明还需提供哪些材料。'+i.tip,call));
     const toggle=el('details','');toggle.id='raw';
     toggle.append(el('summary','查看 SKILL.md 原文'),el('pre',i.clawText));
-    body.append(el('h4','上游入口文件 · '+c.license),el('p','原文可能依赖外部程序、配套脚本或账户。下载工具库后可在根目录使用下面的只读 Codex 调用。本站未安装或运行此技能。'),original,call,toggle,el('small',c.path));
+    body.append(el('h4','上游入口文件 · '+c.license),el('p','原文可能依赖外部程序、配套脚本或账户。下载工具库后可在根目录使用下面的只读 Codex 调用。原文按原样保存，项目入口不会自动安装技能。'),original,call,toggle,el('small',c.path));
   }
 }
 function guide(i,previous=false){
@@ -366,7 +404,13 @@ function card(i){
   box.append(sourceLink(i));
   if(i.claw){
     const c=i.claw;
-    box.append(el('div',(i.clawText?'原文可复制':'仅中文案例')+(c.mode==='hub'?' · v'+c.version+' · 扫描有警告':' · '+c.license),c.mode==='hub'?'risk':'fieldinfo'));
+    if(c.review){
+      const r=c.review;
+      box.append(el('div',(c.mode==='bundled'?'同名社区版':'ClawHub')+' · '+r.downloads.toLocaleString('en-US')+' 下载 · '+r.stars+' 收藏','fieldinfo'));
+      const signals=[r.pick,r.direct?'Codex 读原文':'',r.refs.length?r.refs.length+' 条讨论':'',r.test?r.test[0]:''].filter(Boolean);
+      if(signals.length)box.append(el('div',signals.join(' · '),'fieldinfo'));
+    }
+    box.append(el('div',(i.clawText?'原文可复制':'仅中文案例')+(c.mode==='hub'?' · v'+c.version+(c.hasWarnings?' · 扫描有警告':''):' · '+c.license),c.hasWarnings?'risk':'fieldinfo'));
   }
   if(i.posts)box.append(el('div','原文可复制 · '+i.posts.length+' 处材料'+(i.observed?' · 含试用结果':''),'fieldinfo'));
   if(i.social)box.append(discussion(i));
@@ -456,10 +500,12 @@ function render(){
   [...$('cats').children].forEach((b,n)=>{
     b.querySelector('small').textContent=n?matching.filter(i=>i.cat===cats[n]).length:matching.length;
   });
-  $('heading').textContent=recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
+  $('heading').textContent=via&&cat===cats[0]&&!recentOnly?$('via').selectedOptions[0].textContent:recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
   $('empty').hidden=hits.length>0;
   if((min||via||byStars||recentOnly)&&hits.some(i=>i.repo))$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
   if(['field','repeat','results'].includes(via)&&!byStars)hits.sort((a,b)=>Number(b.repeat)-Number(a.repeat)||Number(b.observed)-Number(a.observed));
+  if(['focus','hubpick','voices','hubtests','hubdirect','hub'].includes(via)&&!byStars)
+    hits.sort((a,b)=>(b.claw.review?.downloads??b.claw.downloads)-(a.claw.review?.downloads??a.claw.downloads));
   if(byStars)hits.sort((a,b)=>(b.stars??-1)-(a.stars??-1));
   else if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
   $('grid').replaceChildren(...hits.map(card));

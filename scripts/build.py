@@ -62,7 +62,7 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
+COMMON_FILES = ["CLAWHUB.md", "data/clawhub-files.json", "openclaw.html", "OPENCLAW.md", "data/openclaw.json", "data/openclaw-list-LICENSE",
                 "packs/openclaw/bundled/LICENSE", "packs/openclaw/bundled/skill-creator/license.txt", "packs/openclaw/hub/LICENSE",
                 "scripts/fieldnotes.py", "data/fieldnotes.json", "data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
@@ -99,6 +99,10 @@ def community_guide(local,tools,cats):
 
 def portable_files():
     files=list(fieldnotes.archive_files())
+    for name, digest in json.loads(read("data/clawhub-files.json")).items():
+        check((name=="data/clawhub-screen.tsv" or name.startswith(("packs/openclaw/hub/","reports/clawhub/")))
+              and ".." not in Path(name).parts and hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,name)
+        files.append(name)
     files.extend(c['path'] for c in json.loads(read("data/openclaw.json")).values() if c.get('path'))
     for item in json.loads(read("data/curated.json")):
         parent=(ROOT/item["path"]).parent

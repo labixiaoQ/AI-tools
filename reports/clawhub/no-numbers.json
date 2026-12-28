@@ -1,0 +1,10 @@
+{
+  "style":"business_blue",
+  "page_numbers":false,
+  "slides":[
+   {"type":"cover","title":"两组试点的留存差异","subtitle":"教学样例 · 观察窗口为一周"},
+   {"type":"table","title":"两组用户的来源比例不同","headers":["组别","自然渠道","活动渠道"],"rows":[["A","80 / 100","20 / 100"],["B","18 / 20","54 / 180"]]},
+   {"type":"chart","title":"分渠道看，B 组各高 10 个百分点","chart_type":"bar","categories":["自然","活动"],"series":[{"name":"A（%）","values":[80,20]},{"name":"B（%）","values":[90,30]}]},
+   {"type":"summary","title":"直接汇总会得出相反结论","points":["原始留存率 A 组 50%，B 组 36%。","两渠道等权时，A 组 50%，B 组 60%。"],"conclusion":"先确认目标渠道构成，再决定是否扩大试点。"}
+  ]
+}

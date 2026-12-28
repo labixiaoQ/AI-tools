@@ -15,7 +15,34 @@
     "license": "MIT",
     "slug": "gog",
     "path": "packs/openclaw/bundled/gog/SKILL.md",
-    "sha256": "ceb5ee5bb4f0b9016694ed709180399fc75214b7b91a958e1aae1e1a351cb0b6"
+    "sha256": "ceb5ee5bb4f0b9016694ed709180399fc75214b7b91a958e1aae1e1a351cb0b6",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/gog",
+      "downloads": 202919,
+      "stars": 964,
+      "installs": 5515,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1saaykr",
+          "工具体验",
+          "有用户描述用只读 Gmail 授权限制 gog 的访问范围。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rovlhj/3_weeks_with_openclaw_on_a_8_year_old_raspberry/",
+          "部署记录",
+          "树莓派用户列出了实际安装的 gog 等工具，并提到配置负担。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1udruwk",
+          "使用局限",
+          "升级后有用户遇到邮件、日历无法访问的问题。"
+        ]
+      ],
+      "pick": "只读日程核对"
+    }
   },
   "GitHub 合并前检查 · github": {
     "expected": "区分失败、排队和未运行，不能把单元测试通过等同于全部就绪。",
@@ -24,7 +51,28 @@
     "license": "MIT",
     "slug": "github",
     "path": "packs/openclaw/bundled/github/SKILL.md",
-    "sha256": "b1dfa8cd04bc7d1c59efcf6a9540ca5dbf62365b7af8ae427af6fb88001dcb96"
+    "sha256": "b1dfa8cd04bc7d1c59efcf6a9540ca5dbf62365b7af8ae427af6fb88001dcb96",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/github",
+      "downloads": 209344,
+      "stars": 679,
+      "installs": 7683,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://github.com/xiaodongxier/iTools/issues/65",
+          "依赖说明",
+          "中文教程提到 GitHub 技能要求本地能找到 gh。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rii40p",
+          "使用局限",
+          "命令行认证成功后，代理仍可能没有执行环境。"
+        ]
+      ]
+    }
   },
   "按模型核对使用量 · model-usage": {
     "expected": "A 为 3.90，B 已知 0.60，合计至少 4.50。没有记录不等于免费。",
@@ -43,13 +91,28 @@
     "slug": "obsidian",
     "path": "packs/openclaw/bundled/obsidian/SKILL.md",
     "sha256": "b184f7079cf2338ce47a7ac0cc346904fcd1d80a030ae12000c7bac8fa3bb410",
-    "related": [
-      [
-        "Reddit · 昨日笔记回顾",
-        "https://www.reddit.com/r/openclaw/comments/1rnyvx3/what_are_you_guys_actually_using_openclaw_for/",
-        "一位用户用 Git 提交记录定位昨天改过的笔记，避免只按文件名判断日期。"
-      ]
-    ]
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/obsidian",
+      "downloads": 115362,
+      "stars": 471,
+      "installs": 4133,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rnyvx3/what_are_you_guys_actually_using_openclaw_for/",
+          "方法案例",
+          "通过 Git 记录而非文件名回顾昨日修改的笔记。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1vdj4rg/interested_in_using_openclaw_and_trying_it_out/",
+          "方法建议",
+          "建议先把零散笔记集中起来，随后归档、合并和补链接。"
+        ]
+      ],
+      "pick": "笔记回顾"
+    }
   },
   "从备忘录整理会议决定 · apple-notes": {
     "expected": "区分提议与决定，无负责人就写待定。",
@@ -119,7 +182,17 @@
     "license": "MIT",
     "slug": "nano-pdf",
     "path": "packs/openclaw/bundled/nano-pdf/SKILL.md",
-    "sha256": "28c360b5b915dba7ea377c6a88b103f547fc0ecf38bf66ca6e6b42cce0b76c1f"
+    "sha256": "28c360b5b915dba7ea377c6a88b103f547fc0ecf38bf66ca6e6b42cce0b76c1f",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/nano-pdf",
+      "downloads": 125199,
+      "stars": 273,
+      "installs": 4389,
+      "date": "2026-12-28",
+      "refs": []
+    }
   },
   "Notion 项目数据库复核 · notion": {
     "expected": "缺少验收人与超期分开处理，不把空字段填成具体人名。",
@@ -128,7 +201,23 @@
     "license": "MIT",
     "slug": "notion",
     "path": "packs/openclaw/bundled/notion/SKILL.md",
-    "sha256": "b1ec55de3a74e1c0322c0731083f5c0b82356dc35e97cd7866ad17553ab43cff"
+    "sha256": "b1ec55de3a74e1c0322c0731083f5c0b82356dc35e97cd7866ad17553ab43cff",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/notion",
+      "downloads": 107653,
+      "stars": 276,
+      "installs": 3283,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rovlhj/3_weeks_with_openclaw_on_a_8_year_old_raspberry/",
+          "部署记录",
+          "用户在树莓派上配置了 Notion 等技能，没有单独衡量 Notion 的收益。"
+        ]
+      ]
+    }
   },
   "本地录音转写 · openai-whisper": {
     "expected": "抽查开头、中间、结尾的时间对齐。无音频时不能声称已转写。",
@@ -137,7 +226,34 @@
     "license": "MIT",
     "slug": "openai-whisper",
     "path": "packs/openclaw/bundled/openai-whisper/SKILL.md",
-    "sha256": "6211652a4ffe7f58cb2a27017419a80d5b8977b7f6ec6958c9c1e2a75dbc4b00"
+    "sha256": "6211652a4ffe7f58cb2a27017419a80d5b8977b7f6ec6958c9c1e2a75dbc4b00",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/openai-whisper",
+      "downloads": 92570,
+      "stars": 345,
+      "installs": 2986,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1t6it0y",
+          "工具推荐",
+          "评论提到内置的 openai-whisper，建议短语音先试本地转写。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rdtkc6",
+          "工具体验",
+          "一位用户把本地 Whisper 和 Telegram 语音消息结合。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rovlhj/3_weeks_with_openclaw_on_a_8_year_old_raspberry/",
+          "部署记录",
+          "树莓派用户记录了本地 Whisper 的配置负担。"
+        ]
+      ],
+      "pick": "短录音转写"
+    }
   },
   "音频频谱检查 · songsee": {
     "expected": "横轴有时间、纵轴有频率，不能仅凭频谱猜测具体设备。",
@@ -182,7 +298,17 @@
     "license": "MIT",
     "slug": "weather",
     "path": "packs/openclaw/bundled/weather/SKILL.md",
-    "sha256": "6953295d3da583332ba64e7a128d9250bd46668b8ddb5062656105ab5d7d2199"
+    "sha256": "6953295d3da583332ba64e7a128d9250bd46668b8ddb5062656105ab5d7d2199",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/weather",
+      "downloads": 177031,
+      "stars": 432,
+      "installs": 6533,
+      "date": "2026-12-28",
+      "refs": []
+    }
   },
   "回查历史会话中的决定 · session-logs": {
     "expected": "用户确认和助手提议必须分开。只摘录必要位置。",
@@ -216,18 +342,27 @@
     "slug": "self-improving-agent",
     "path": "packs/openclaw/hub/self-improving-agent/SKILL.md",
     "sha256": "0a952df58c7e996577cd28b87825108bb2a807c696ca7840be61baecca5f65f2",
-    "related": [
-      [
-        "Reddit · 纠错记录的局限",
-        "https://www.reddit.com/r/openclaw/comments/1srbaa5",
-        "有用户反映助手后来忘了使用技能。可以开一个新会话检查相同错误是否重现。"
-      ],
-      [
-        "产品社区营 · 新手推荐",
-        "https://www.chinapmcc.com/2026/03/08/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%8D%E7%94%A8%E6%87%82%E4%BB%A3%E7%A0%81%21OpenClaw%E6%96%B0%E6%89%8B%E5%BF%85%E8%A3%85%E7%9A%8410%E4%B8%AASkills%F0%9F%A6%9E/index.html",
-        "文章推荐了同名技能。安装前仍需核对作者、版本及权限。"
+    "review": {
+      "owner": "pskoett",
+      "version": "4.0.5",
+      "page": "https://clawhub.ai/pskoett/skills/self-improving-agent",
+      "downloads": 501592,
+      "stars": 4030,
+      "installs": 18590,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1sr46bu",
+          "使用局限",
+          "有用户因新旧项目规则混杂及清理成本弃用。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1srbaa5",
+          "使用局限",
+          "另有用户发现助手在后续任务里忘了使用技能。"
+        ]
       ]
-    ]
+    }
   },
   "主动助手与任务恢复 · proactive-agent": {
     "expected": "能区分没收到与实验失败，不能代发消息或创建定时任务。",
@@ -241,13 +376,27 @@
     "manifest": "https://clawhub.ai/api/v1/skills/proactive-agent/versions/3.1.0?ownerHandle=halthelobster",
     "license": null,
     "slug": "proactive-agent",
-    "related": [
-      [
-        "产品社区营 · 新手推荐",
-        "https://www.chinapmcc.com/2026/03/08/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%8D%E7%94%A8%E6%87%82%E4%BB%A3%E7%A0%81%21OpenClaw%E6%96%B0%E6%89%8B%E5%BF%85%E8%A3%85%E7%9A%8410%E4%B8%AASkills%F0%9F%A6%9E/index.html",
-        "文章推荐用它规划任务。演练时可以先让助手列出需要人确认的动作。"
+    "review": {
+      "owner": "halthelobster",
+      "version": "3.1.0",
+      "page": "https://clawhub.ai/halthelobster/skills/proactive-agent",
+      "downloads": 183068,
+      "stars": 837,
+      "installs": 7224,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/OpenClawCentral/comments/1qxn7v6",
+          "同名推荐",
+          "清单将 Proactive Agent 列为主动提出改进建议的候选。"
+        ],
+        [
+          "https://www.chinapmcc.com/2026/03/08/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%8D%E7%94%A8%E6%87%82%E4%BB%A3%E7%A0%81%21OpenClaw%E6%96%B0%E6%89%8B%E5%BF%85%E8%A3%85%E7%9A%8410%E4%B8%AASkills%F0%9F%A6%9E/index.html",
+          "同名推荐",
+          "中文社区清单介绍了主动规划用法。"
+        ]
       ]
-    ]
+    }
   },
   "安装前审阅技能 · skill-vetter": {
     "expected": "权限范围和数据去向分别说明，不能把清单打勾当作安全认证。",
@@ -260,7 +409,28 @@
     "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L306",
     "manifest": "https://clawhub.ai/api/v1/skills/skill-vetter/versions/1.0.0?ownerHandle=spclaudehome",
     "license": null,
-    "slug": "skill-vetter"
+    "slug": "skill-vetter",
+    "review": {
+      "owner": "spclaudehome",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/spclaudehome/skills/skill-vetter",
+      "downloads": 288831,
+      "stars": 1321,
+      "installs": 12300,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rsgj9l",
+          "同名推荐",
+          "评论建议用 skill-vetter 辅助初筛，同时讨论了人工阅读的重要性。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1ruwd4g",
+          "使用记录",
+          "帖子中记录了读取入口文件的次数，这个指标不能证明检查有效。"
+        ]
+      ]
+    }
   },
   "用关系图组织项目记忆 · ontology": {
     "expected": "要区分负责实验、撰写报告和复核建议，不能凭关系图指定负责人。",
@@ -686,5 +856,848 @@
     "slug": "wacli",
     "path": "packs/openclaw/bundled/wacli/SKILL.md",
     "sha256": "e96ce8a145db72ceb49012d20570a0cff921173f9518676d7fe1472804ffeb9c"
+  },
+  "保留 Word 修订和编号 · word-docx": {
+    "expected": "对比解包后的 XML，除数字外不应出现无关改写。另在 Word 中检查页眉与编号。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.2",
+    "scan": "clean",
+    "hasWarnings": false,
+    "downloads": 99371,
+    "manifest": "https://clawhub.ai/api/v1/skills/word-docx/versions/1.0.2?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "word-docx",
+    "path": "packs/openclaw/hub/word-docx/SKILL.md",
+    "sha256": "c766da489810acf03290283780ba9d3be798678d689255ace34477caeb6d7541",
+    "packageHash": "433c586060f4e30d7c16e3a81b51eea994dfc12a0c131c05723d2414327499c7",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.2",
+      "page": "https://clawhub.ai/ivangdavila/skills/word-docx",
+      "downloads": 99371,
+      "stars": 355,
+      "installs": 2995,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "文档检查",
+        "按原文的最小修改原则编辑并解包。18 个文件中只有 document.xml 改变，差异仅为 20 改成 12。没有用 Word 客户端检查分页。",
+        [
+          "before.docx",
+          "after.docx"
+        ]
+      ],
+      "direct": true,
+      "pick": "模板敏感的修订"
+    }
+  },
+  "防止 Excel 吞掉编号和公式 · excel-xlsx": {
+    "expected": "编号完整，折后 35.82 和 94.50。调折扣率后两行都要更新，区分公式和缓存值。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.2",
+    "scan": "clean",
+    "hasWarnings": false,
+    "downloads": 86730,
+    "manifest": "https://clawhub.ai/api/v1/skills/excel-xlsx/versions/1.0.2?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "excel-xlsx",
+    "path": "packs/openclaw/hub/excel-xlsx/SKILL.md",
+    "sha256": "52421d9fba8fdb64124416c450849434f3639e7b95249ce10fecd209aa90f038",
+    "packageHash": "c3f33f6559f899573ae8a12c206ce5f3c4647a6c1fefd5ce569292fe5f4344ec",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.2",
+      "page": "https://clawhub.ai/ivangdavila/skills/excel-xlsx",
+      "downloads": 86730,
+      "stars": 299,
+      "installs": 2751,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "工作簿检查",
+        "保存后重新打开，两个编号均为文本。折扣引用为 $H$1，两行公式各指向本行。独立验算得到 35.82、94.50，未在 Excel 客户端触发重算。",
+        [
+          "orders.xlsx"
+        ]
+      ],
+      "direct": true,
+      "pick": "标识列与公式保真",
+      "assessment": [
+        "https://www.clawtrust.net/skills/ivangdavila/excel-xlsx",
+        "1.0.0"
+      ]
+    }
+  },
+  "核对 PPT 模板与可编辑图表 · powerpoint-pptx": {
+    "expected": "四个页码越界。图表为原生对象，嵌入数据为 A 80、20 和 B 90、30。结构检查无法证明视觉质量。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.1",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 59442,
+    "manifest": "https://clawhub.ai/api/v1/skills/powerpoint-pptx/versions/1.0.1?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "powerpoint-pptx",
+    "path": "packs/openclaw/hub/powerpoint-pptx/SKILL.md",
+    "sha256": "d286c8cd144b9957d9d27046e75797d9dfd577e5c1d01ffda6373573d5a5a956",
+    "packageHash": "f487c4962fb1e9d3b9553a9ad7b9ab2f8dead97afb7ec569c7253fe9dc477d1c",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.1",
+      "page": "https://clawhub.ai/ivangdavila/skills/powerpoint-pptx",
+      "downloads": 59442,
+      "stars": 146,
+      "installs": 1605,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "版面检查",
+        "按说明核对对象边界，发现四个页码都在画布外。两组图表数值与内嵌工作簿一致。关闭页码后未再检出越界对象。未检查字体替换。",
+        [
+          "sample.pptx",
+          "fixed.pptx"
+        ]
+      ],
+      "direct": true,
+      "pick": "交付前查错",
+      "assessment": [
+        "https://www.clawtrust.net/skills/ivangdavila/powerpoint-pptx",
+        "1.0.0"
+      ]
+    }
+  },
+  "识别汇总数据里的反转 · data-analysis": {
+    "expected": "直接汇总 A 50%、B 36%，两渠道等权 A 50%、B 60%。需确认目标人群和分配方式，不能直接归因。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.2",
+    "scan": "clean",
+    "hasWarnings": false,
+    "downloads": 45193,
+    "manifest": "https://clawhub.ai/api/v1/skills/data-analysis/versions/1.0.2?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "data-analysis",
+    "path": "packs/openclaw/hub/data-analysis/SKILL.md",
+    "sha256": "3f1e1a7093c7391eb8f364bdafc8e6357842455b03933b5ba5af76feb32637e7",
+    "packageHash": "3e42a70ca22162106b503d11c6033d693d1567ed59b9ca76cb640cba332fe50f",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.2",
+      "page": "https://clawhub.ai/ivangdavila/skills/data-analysis",
+      "downloads": 45193,
+      "stars": 130,
+      "installs": 1246,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "数据复算",
+        "按渠道先核对分母，再算汇总和等权平均。B 相对 A 从低 14 个百分点变成高 10 个百分点。需要统一渠道构成后再决定是否扩大试点。",
+        [
+          "slides.json",
+          "fixed.pptx"
+        ]
+      ],
+      "direct": true,
+      "pick": "复核分组口径",
+      "assessment": [
+        "https://www.clawtrust.net/skills/ivangdavila/data-analysis",
+        "1.0.0"
+      ]
+    }
+  },
+  "跨会话继续复杂任务 · planning-with-files": {
+    "expected": "22 篇未初筛，9 篇属于已筛集合。旧结果先按时间条件复核，未确认年份的单列。",
+    "mode": "hub",
+    "owner": "othmanadi",
+    "version": "3.37.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 49378,
+    "manifest": "https://clawhub.ai/api/v1/skills/planning-with-files/versions/3.37.0?ownerHandle=othmanadi",
+    "license": "MIT-0",
+    "slug": "planning-with-files",
+    "path": "packs/openclaw/hub/planning-with-files/SKILL.md",
+    "sha256": "df4bd0e0910d471549fa0b1155bd2762a4287f9a6f8f676d80f52bf0999907d0",
+    "packageHash": "e78e15be656059f2b3eb344d050eacf9aecc7dfe91541797b093a1e954253237",
+    "review": {
+      "owner": "othmanadi",
+      "version": "3.37.0",
+      "page": "https://clawhub.ai/othmanadi/skills/planning-with-files",
+      "downloads": 49378,
+      "stars": 66,
+      "installs": 902,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/ClaudeCode/comments/1yagwwj/10_claude_code_skills_and_repos_i_keep_coming/",
+          "项目推荐",
+          "在日常工具清单中点名 OthmanAdi 项目，长对话用 Markdown 留下计划与进度。"
+        ],
+        [
+          "https://developer.aliyun.com/article/1720665",
+          "项目案例",
+          "文章演示公众号模板生成器如何先厘清已有资源、范围与开发顺序。"
+        ],
+        [
+          "https://cloud.tencent.com/developer/article/2702237?policyId=1004",
+          "项目推荐",
+          "中文实战文章把文件计划与记忆管理放在一起讨论。"
+        ]
+      ],
+      "direct": true,
+      "pick": "长任务交接"
+    }
+  },
+  "从试用意向估计真实需求 · market-research": {
+    "expected": "明确 6/120 和 6/48 的不同含义，后者需要确认付费者来自意向组。不可直接套用到全校。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.1",
+    "scan": "clean",
+    "hasWarnings": false,
+    "downloads": 28317,
+    "manifest": "https://clawhub.ai/api/v1/skills/market-research/versions/1.0.1?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "market-research",
+    "path": "packs/openclaw/hub/market-research/SKILL.md",
+    "sha256": "9cb0edb3c0d18495b419533eca19323b5fdda58cd409442e1bc89a505a77a95b",
+    "packageHash": "228f92bfd58f66f901fa62ecf40b30d1fcbe23d2cf3add248d9dd5b08fde7910",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.1",
+      "page": "https://clawhub.ai/ivangdavila/skills/market-research",
+      "downloads": 28317,
+      "stars": 99,
+      "installs": 742,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true,
+      "assessment": [
+        "https://www.clawtrust.net/skills/ivangdavila/market-research",
+        "1.0.0"
+      ]
+    }
+  },
+  "检查图片导出是否丢信息 · image": {
+    "expected": "保留母版，确认不同背景下的文字对比、透明度和缩放清晰度。先看投稿指南再定格式。",
+    "mode": "hub",
+    "owner": "ivangdavila",
+    "version": "1.0.4",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 24185,
+    "manifest": "https://clawhub.ai/api/v1/skills/image/versions/1.0.4?ownerHandle=ivangdavila",
+    "license": "MIT-0",
+    "slug": "image",
+    "path": "packs/openclaw/hub/image/SKILL.md",
+    "sha256": "b51263826ed06badee2998bb237b51b4bfe05572e337fcdb749c6b753ca1758f",
+    "packageHash": "fb388d89711b64c7c11f87023a98562c5c5feec5459250d48cca657ee98ce56c",
+    "review": {
+      "owner": "ivangdavila",
+      "version": "1.0.4",
+      "page": "https://clawhub.ai/ivangdavila/skills/image",
+      "downloads": 24185,
+      "stars": 30,
+      "installs": 664,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true,
+      "assessment": [
+        "https://www.clawtrust.net/skills/ivangdavila/image",
+        "1.0.0"
+      ]
+    }
+  },
+  "把开发记录写成周报 · smart-weekly-report": {
+    "expected": "明确线上仍是旧版、单测通过和灰度待办，不虚构影响人数。",
+    "mode": "hub",
+    "owner": "wscats",
+    "version": "1.1.3",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 23614,
+    "manifest": "https://clawhub.ai/api/v1/skills/smart-weekly-report/versions/1.1.3?ownerHandle=wscats",
+    "license": "MIT-0",
+    "slug": "smart-weekly-report",
+    "path": "packs/openclaw/hub/smart-weekly-report/SKILL.md",
+    "sha256": "7e89b894e7f8eb031f1d49ede043dfc1d457c03ccea5aeee8352b6a482f2e90a",
+    "packageHash": "8e8a689e94fdbf451741da23bc2acf4a173bdc737e7d219abece8dfc89c36209",
+    "review": {
+      "owner": "wscats",
+      "version": "1.1.3",
+      "page": "https://clawhub.ai/wscats/skills/smart-weekly-report",
+      "downloads": 23614,
+      "stars": 19,
+      "installs": 842,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true
+    }
+  },
+  "逐题模拟岗位面试 · interview-simulator": {
+    "expected": "首轮只问一个问题，追问应区分相对提升和百分点，并检查样本分配。",
+    "mode": "hub",
+    "owner": "wscats",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 22688,
+    "manifest": "https://clawhub.ai/api/v1/skills/interview-simulator/versions/1.0.0?ownerHandle=wscats",
+    "license": "MIT-0",
+    "slug": "interview-simulator",
+    "path": "packs/openclaw/hub/interview-simulator/SKILL.md",
+    "sha256": "02f3f0a81577dc8ec91c0d1218ca7bf482ffbe42970305ab742d595415e667ef",
+    "packageHash": "fcf4365a0b6e9cd38dfb8d87942dfcb2dff843a6ecf52929e7de85b11e7ac3d9",
+    "review": {
+      "owner": "wscats",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/wscats/skills/interview-simulator",
+      "downloads": 22688,
+      "stars": 23,
+      "installs": 820,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true
+    }
+  },
+  "用岗位要求核对简历 · resume-assistant": {
+    "expected": "保留参与范围、数字和上线责任边界，不能改成独立搭建或虚构收益。",
+    "mode": "hub",
+    "owner": "wscats",
+    "version": "1.0.6",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 22429,
+    "manifest": "https://clawhub.ai/api/v1/skills/resume-assistant/versions/1.0.6?ownerHandle=wscats",
+    "license": "MIT-0",
+    "slug": "resume-assistant",
+    "path": "packs/openclaw/hub/resume-assistant/SKILL.md",
+    "sha256": "224bae2d8dfd1c11c0d28cba8337bc7754a19278b1c9c4119fdded501b1559e5",
+    "packageHash": "c140c4f91b059cfe2813ef49b31e30182e635eddb68a4d570246f816245aae21",
+    "review": {
+      "owner": "wscats",
+      "version": "1.0.6",
+      "page": "https://clawhub.ai/wscats/skills/resume-assistant",
+      "downloads": 22429,
+      "stars": 17,
+      "installs": 794,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true
+    }
+  },
+  "中文通知与会议材料校对 · chinese-official-writing": {
+    "expected": "未定的时间地点分开标明，不能编发文字号、截止时间或落款日期。",
+    "mode": "hub",
+    "owner": "gongyu0918-debug",
+    "version": "2.5.9",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 15156,
+    "manifest": "https://clawhub.ai/api/v1/skills/chinese-official-writing/versions/2.5.9?ownerHandle=gongyu0918-debug",
+    "license": "MIT-0",
+    "slug": "chinese-official-writing",
+    "path": "packs/openclaw/hub/chinese-official-writing/SKILL.md",
+    "sha256": "955e75cd6ca40c8b82b1e7f5e51bf48409cc1a03c6279f58dcdff2a95fc5850d",
+    "packageHash": "9c2a14fb81f934531158398554723c58077dc73eda5ff7a529da1c32a0b3f693",
+    "review": {
+      "owner": "gongyu0918-debug",
+      "version": "2.5.9",
+      "page": "https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing",
+      "downloads": 15156,
+      "stars": 1,
+      "installs": 76,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true
+    }
+  },
+  "检查网页在小屏幕上的交互 · frontend-design-pro": {
+    "expected": "记录视口、操作和可见结果。未打开页面时只给检查方案，禁止虚构测试通过。",
+    "mode": "hub",
+    "owner": "antonia-sz",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 10894,
+    "manifest": "https://clawhub.ai/api/v1/skills/frontend-design-pro/versions/1.0.0?ownerHandle=antonia-sz",
+    "license": "MIT-0",
+    "slug": "frontend-design-pro",
+    "path": "packs/openclaw/hub/frontend-design-pro/SKILL.md",
+    "sha256": "278b9c9f1e0da406a350ccbd0b7dea732dac53a4b7402e076ca3207d5abc793a",
+    "packageHash": "122a424b4feab1ca2c3f633490c9667d12b188a5e3ca1cfbe65ce60faa31586e",
+    "review": {
+      "owner": "antonia-sz",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/antonia-sz/skills/frontend-design-pro",
+      "downloads": 10894,
+      "stars": 13,
+      "installs": 293,
+      "date": "2026-12-28",
+      "refs": [],
+      "direct": true
+    }
+  },
+  "用 Tavily 查证版本变化 · openclaw-tavily-search": {
+    "expected": "区分计划、合并和发布。无法访问网络时保留查询式，不能断言首发版本。",
+    "mode": "hub",
+    "owner": "jacky1n7",
+    "version": "0.2.1",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 113023,
+    "manifest": "https://clawhub.ai/api/v1/skills/openclaw-tavily-search/versions/0.2.1?ownerHandle=jacky1n7",
+    "license": "MIT-0",
+    "slug": "openclaw-tavily-search",
+    "path": "packs/openclaw/hub/openclaw-tavily-search/SKILL.md",
+    "sha256": "d3f1761279ee53cd6d11d5b009d368f7f4c2f97dbc0405a2931aa4e6e6952cef",
+    "packageHash": "d5364337dde362433d2d0d984810ec06fa304eac18658482d1095086289d427e",
+    "review": {
+      "owner": "jacky1n7",
+      "version": "0.2.1",
+      "page": "https://clawhub.ai/jacky1n7/skills/openclaw-tavily-search",
+      "downloads": 113023,
+      "stars": 269,
+      "installs": 3629,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rqfeqx",
+          "工具体验",
+          "有用户反馈 Tavily 的免费方案能满足日常查找。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1qtmhb0",
+          "工具推荐",
+          "在替代搜索服务的讨论中，有读者推荐 Tavily。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1s8ztah",
+          "使用局限",
+          "一位使用 Tavily 和 Firecrawl 的用户觉得结果过于笼统。"
+        ]
+      ],
+      "pick": "联网检索"
+    }
+  },
+  "在多个搜索服务间分配查询 · web-search-plus": {
+    "expected": "列出服务选择理由、回退条件、去重规则和查阅日期，避免把同一转载算两次。",
+    "mode": "hub",
+    "owner": "robbyczgw-cla",
+    "version": "5.0.1",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 25509,
+    "manifest": "https://clawhub.ai/api/v1/skills/web-search-plus/versions/5.0.1?ownerHandle=robbyczgw-cla",
+    "license": "MIT-0",
+    "slug": "web-search-plus",
+    "path": "packs/openclaw/hub/web-search-plus/SKILL.md",
+    "sha256": "91af8f15fb56c64b7537f1e1ea97d5211b84086dbbbefb63bc45466fab36fc28",
+    "packageHash": "dddcd03f4f66d3132c6d10c76094b8afedf75f28dbf954bc66718f7eb6ddeb66",
+    "review": {
+      "owner": "robbyczgw-cla",
+      "version": "5.0.1",
+      "page": "https://clawhub.ai/robbyczgw-cla/skills/web-search-plus",
+      "downloads": 25509,
+      "stars": 99,
+      "installs": 738,
+      "date": "2026-12-28",
+      "refs": [],
+      "assessment": [
+        "https://www.clawtrust.net/skills/robbyczgw-cla/web-search-plus",
+        "1.0.0"
+      ]
+    }
+  },
+  "把公开网页整理成可读资料 · jina-reader": {
+    "expected": "给出原始网页位置。动态表格未读取时标明缺失，不能据此断言功能删除。",
+    "mode": "hub",
+    "owner": "ericsantos",
+    "version": "0.0.2",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 11351,
+    "manifest": "https://clawhub.ai/api/v1/skills/jina-reader/versions/0.0.2?ownerHandle=ericsantos",
+    "license": "MIT-0",
+    "slug": "jina-reader",
+    "path": "packs/openclaw/hub/jina-reader/SKILL.md",
+    "sha256": "24d769ffd9b59ece4e0da6e025bba71dcff82f26a5c58b3adb322d4cce9870e7",
+    "packageHash": "fa9a7de0d85150c1bd8aa3e2f7732bf96d6263478cba1e5a3bfb227ba5b9a98b",
+    "review": {
+      "owner": "ericsantos",
+      "version": "0.0.2",
+      "page": "https://clawhub.ai/ericsantos/skills/jina-reader",
+      "downloads": 11351,
+      "stars": 5,
+      "installs": 218,
+      "date": "2026-12-28",
+      "refs": []
+    }
+  },
+  "本地 OCR 后复核数字 · ocr-local": {
+    "expected": "票号疑似混淆的字符回原图确认。金额校验不能证明票号正确。",
+    "mode": "hub",
+    "owner": "shaw555",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 21298,
+    "manifest": "https://clawhub.ai/api/v1/skills/ocr-local/versions/1.0.0?ownerHandle=shaw555",
+    "license": "MIT-0",
+    "slug": "ocr-local",
+    "path": "packs/openclaw/hub/ocr-local/SKILL.md",
+    "sha256": "7851270a251ca1aea722d7af6e9ba8a48193a51107d7f7da327534cb2b45d3c7",
+    "packageHash": "f7ac6feaf3b003e34487411e7560239be9f76eecfdcd3a19cdf0957aa1e42ac9",
+    "review": {
+      "owner": "shaw555",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/shaw555/skills/ocr-local",
+      "downloads": 21298,
+      "stars": 20,
+      "installs": 660,
+      "date": "2026-12-28",
+      "refs": []
+    }
+  },
+  "从 JSON 生成可编辑 PPT · pptx-generator": {
+    "expected": "四页内容齐全，关闭页码并留空页脚。数据系列和表格一致，交付前还需检查中文字体及遮挡。",
+    "mode": "hub",
+    "owner": "tobewin",
+    "version": "2.0.3",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 12639,
+    "manifest": "https://clawhub.ai/api/v1/skills/pptx-generator/versions/2.0.3?ownerHandle=tobewin",
+    "license": "MIT-0",
+    "slug": "pptx-generator",
+    "path": "packs/openclaw/hub/pptx-generator/SKILL.md",
+    "sha256": "b58dd401efd8067564873ea266742cfda36e9260349ffbfee87ca4d191dbb11f",
+    "packageHash": "3cb3336d2160e98fb2fd72363f4514b627a6bee549c694789a593460b50ef0e7",
+    "review": {
+      "owner": "tobewin",
+      "version": "2.0.3",
+      "page": "https://clawhub.ai/tobewin/skills/pptx-generator",
+      "downloads": 12639,
+      "stars": 3,
+      "installs": 338,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "原脚本实跑",
+        "在无网络的隔离目录运行原版脚本两次。每次生成 4 页，原生表和可编辑图表正确。页码纵坐标误用页宽，默认设置下 4 个页码全部越界。关闭页码、页脚留空后越界数为 0。尚未验证不同字体下的遮挡。",
+        [
+          "slides.json",
+          "sample.pptx",
+          "no-numbers.json",
+          "fixed.pptx"
+        ]
+      ]
+    }
+  },
+  "核对家庭自动化的触发条件 · homeassistant-skill": {
+    "expected": "不可用与无人分开，核对计时重置条件。不能下发设备控制指令。",
+    "mode": "hub",
+    "owner": "anotb",
+    "version": "2.2.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 33867,
+    "manifest": "https://clawhub.ai/api/v1/skills/homeassistant-skill/versions/2.2.0?ownerHandle=anotb",
+    "license": "MIT-0",
+    "slug": "homeassistant-skill",
+    "path": "packs/openclaw/hub/homeassistant-skill/SKILL.md",
+    "sha256": "94ccff349c89ab04f0800f1fddca17ce8e34b0eced4f02090884a9b40b4ffba2",
+    "packageHash": "8f7cc400671509dc3fdb92692976b22c515de34e04d2125f262699c9f02fe527",
+    "review": {
+      "owner": "anotb",
+      "version": "2.2.0",
+      "page": "https://clawhub.ai/anotb/skills/homeassistant-skill",
+      "downloads": 33867,
+      "stars": 16,
+      "installs": 269,
+      "date": "2026-12-28",
+      "refs": []
+    }
+  },
+  "选出值得自动化的重复任务 · automation-workflows": {
+    "expected": "每周净省 60 分钟，6 周才抵消开发投入。5 周内仍多花 1 小时，另列质量因素。",
+    "mode": "hub",
+    "owner": "jk-0001",
+    "version": "0.1.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 85257,
+    "manifest": "https://clawhub.ai/api/v1/skills/automation-workflows/versions/0.1.0?ownerHandle=jk-0001",
+    "license": null,
+    "slug": "automation-workflows",
+    "review": {
+      "owner": "jk-0001",
+      "version": "0.1.0",
+      "page": "https://clawhub.ai/jk-0001/skills/automation-workflows",
+      "downloads": 85257,
+      "stars": 317,
+      "installs": 2976,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "工时复算",
+        "5 周共节省 300 分钟，扣掉开发的 360 分钟还差 60 分钟。未接入自动化平台。",
+        []
+      ],
+      "assessment": [
+        "https://www.clawtrust.net/skills/jk-0001/automation-workflows",
+        "0.1.0"
+      ]
+    }
+  },
+  "把异构资料转成 Markdown · markdown-converter": {
+    "expected": "重点核对双栏串行、合并表头和备注丢失，不把纯文本当作原版排版。",
+    "mode": "hub",
+    "owner": "steipete",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 51682,
+    "manifest": "https://clawhub.ai/api/v1/skills/markdown-converter/versions/1.0.0?ownerHandle=steipete",
+    "license": null,
+    "slug": "markdown-converter",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/markdown-converter",
+      "downloads": 51682,
+      "stars": 189,
+      "installs": 1535,
+      "date": "2026-12-28",
+      "refs": [],
+      "assessment": [
+        "https://www.clawtrust.net/skills/steipete/markdown-converter",
+        "1.0.0"
+      ]
+    }
+  },
+  "在本地笔记里找旧结论 · qmd": {
+    "expected": "列原文路径、最后更新时间和修改依据，未建索引时说明无法判断是否完整。",
+    "mode": "hub",
+    "owner": "steipete",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 37943,
+    "manifest": "https://clawhub.ai/api/v1/skills/qmd/versions/1.0.0?ownerHandle=steipete",
+    "license": null,
+    "slug": "qmd",
+    "review": {
+      "owner": "steipete",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/steipete/skills/qmd",
+      "downloads": 37943,
+      "stars": 111,
+      "installs": 1131,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1rz7evf",
+          "工具体验",
+          "用户切换到 QMD，让过去的笔记可按含义检索。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1srd1xo",
+          "工具推荐",
+          "推荐用 QMD 跨工具复用本地语义检索。"
+        ],
+        [
+          "https://www.reddit.com/r/openclaw/comments/1ubar8p",
+          "使用局限",
+          "用户分享了索引延迟和多个搜索工具难以选用的问题。"
+        ]
+      ],
+      "pick": "本地资料回查"
+    }
+  },
+  "检查 CalDAV 跨设备日历 · caldav-calendar": {
+    "expected": "柏林 9 点分别对应北京 16 点和 15 点。保留 IANA 时区和系列规则。",
+    "mode": "hub",
+    "owner": "asleep123",
+    "version": "1.0.1",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 35277,
+    "manifest": "https://clawhub.ai/api/v1/skills/caldav-calendar/versions/1.0.1?ownerHandle=asleep123",
+    "license": null,
+    "slug": "caldav-calendar",
+    "review": {
+      "owner": "asleep123",
+      "version": "1.0.1",
+      "page": "https://clawhub.ai/asleep123/skills/caldav-calendar",
+      "downloads": 35277,
+      "stars": 249,
+      "installs": 999,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/openclaw/comments/1t6jrh2",
+          "相关讨论",
+          "在不用 Google 的日历方案讨论中，读者建议配合自托管 CalDAV 服务。"
+        ],
+        [
+          "https://www.reddit.com/r/openclawsetup/comments/1rw73j3",
+          "相关讨论",
+          "评论讨论了通过 CalDAV 接入 iCloud 的选择。"
+        ]
+      ],
+      "test": [
+        "时间复算",
+        "用 Python zoneinfo 读取柏林和上海时区，同一当地时间在两周分别换算为北京时间 16 点、15 点。未连接日历。",
+        []
+      ],
+      "assessment": [
+        "https://www.clawtrust.net/skills/asleep123/caldav-calendar",
+        "1.0.1"
+      ]
+    }
+  },
+  "核对 Remotion 动画时间线 · remotion-best-practices": {
+    "expected": "总计 288 帧，起点为 0、48、216。最后有效帧是 287，不能多渲染一帧。",
+    "mode": "hub",
+    "owner": "am-will",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 34347,
+    "manifest": "https://clawhub.ai/api/v1/skills/remotion-best-practices/versions/1.0.0?ownerHandle=am-will",
+    "license": null,
+    "slug": "remotion-best-practices",
+    "review": {
+      "owner": "am-will",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/am-will/skills/remotion-best-practices",
+      "downloads": 34347,
+      "stars": 13,
+      "installs": 493,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/ClaudeCode/comments/1qm976d",
+          "同类体验",
+          "作者试用 Remotion 官方技能后展示了作品，对成片满意。"
+        ],
+        [
+          "https://www.reddit.com/r/ClaudeCode/comments/1qkmh4z",
+          "使用局限",
+          "另一位用户认为仅安装官方技能仍达不到预期，需要更明确的提示。"
+        ]
+      ],
+      "test": [
+        "时间线复算",
+        "按 24 FPS 计算三段起点 0、48、216，结束边界为 288。仅核对帧数，未启动 Remotion。",
+        []
+      ]
+    }
+  },
+  "核对英文论文中的结论与引用 · academic-writing": {
+    "expected": "分别报告方向，不写普遍领先或显著。没有题录时不添加参考文献。",
+    "mode": "hub",
+    "owner": "teamolab",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 12782,
+    "manifest": "https://clawhub.ai/api/v1/skills/academic-writing/versions/1.0.0?ownerHandle=teamolab",
+    "license": null,
+    "slug": "academic-writing",
+    "review": {
+      "owner": "teamolab",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/teamolab/skills/academic-writing",
+      "downloads": 12782,
+      "stars": 16,
+      "installs": 369,
+      "date": "2026-12-28",
+      "refs": [],
+      "assessment": [
+        "https://www.clawtrust.net/skills/teamolab/academic-writing",
+        "1.0.0"
+      ]
+    }
+  },
+  "画出带重试与去重的流程图 · mermaid-diagrams": {
+    "expected": "最多三次尝试，重试前查询持久状态。明确写入成功但回执丢失时的路径。",
+    "mode": "hub",
+    "owner": "wpank",
+    "version": "0.1.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 7949,
+    "manifest": "https://clawhub.ai/api/v1/skills/mermaid-diagrams/versions/0.1.0?ownerHandle=wpank",
+    "license": null,
+    "slug": "mermaid-diagrams",
+    "review": {
+      "owner": "wpank",
+      "version": "0.1.0",
+      "page": "https://clawhub.ai/wpank/skills/mermaid-diagrams",
+      "downloads": 7949,
+      "stars": 5,
+      "installs": 252,
+      "date": "2026-12-28",
+      "refs": [
+        [
+          "https://www.reddit.com/r/ClaudeCode/comments/1whord5/how_i_use_mermaid_diagrams_to_review_claude_codes/",
+          "方法建议",
+          "讨论建议保留可修改的 Mermaid 源码，并另外交付便于查看的图。"
+        ],
+        [
+          "https://www.reddit.com/r/ClaudeAI/comments/1t8aecu",
+          "方法建议",
+          "有读者建议在流程图任务里明确指定 Mermaid。"
+        ]
+      ],
+      "test": [
+        "示例渲染",
+        "根据原版流程图语法编写中文案例，使用 Mermaid 11.12.0 在 Chrome 渲染，检查到 7 个节点和 8 条边。超时返回查状态，计次逻辑要求同一业务键唯一。未运行实际队列。",
+        [
+          "queue.mmd",
+          "queue.png"
+        ]
+      ],
+      "assessment": [
+        "https://www.clawtrust.net/skills/wpank/mermaid-diagrams",
+        "1.0.0"
+      ]
+    }
+  },
+  "给跨城行程留出换乘余量 · travel-manager": {
+    "expected": "顺利时余 10 分钟，拥堵时迟 10 分钟。先查更晚班次，不能自动改签。",
+    "mode": "hub",
+    "owner": "alvarobcmed",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 7092,
+    "manifest": "https://clawhub.ai/api/v1/skills/travel-manager/versions/1.0.0?ownerHandle=alvarobcmed",
+    "license": null,
+    "slug": "travel-manager",
+    "review": {
+      "owner": "alvarobcmed",
+      "version": "1.0.0",
+      "page": "https://clawhub.ai/alvarobcmed/skills/travel-manager",
+      "downloads": 7092,
+      "stars": 5,
+      "installs": 234,
+      "date": "2026-12-28",
+      "refs": [],
+      "test": [
+        "时间复算",
+        "两车间隔 75 分钟。扣掉两端各 15 分钟，只剩 45 分钟转场，通常有 10 分钟余量，拥堵时差 10 分钟。未查实时交通。",
+        []
+      ],
+      "assessment": [
+        "https://www.clawtrust.net/skills/alvarobcmed/travel-manager",
+        "1.0.0"
+      ]
+    }
   }
 }

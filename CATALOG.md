@@ -1,6 +1,6 @@
 # AI 工具与资源目录
 
-共 398 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
+共 424 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
 
 [使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)
 
@@ -52,6 +52,7 @@
 | [Paper Proof 投稿前复核](https://github.com/zch6a/paper-proof/blob/e9e89fc2db547fa7ed59d89348c845004f24faa7/plugin/skills/paper-proof/SKILL.md) | Skill | 查 LaTeX 表格、正文中的提升幅度与引用。 | 表 2 写基线 71.0、本文 73.0，但基线加粗，正文称“提高 2%”。找出要复核的地方，注明修订依据。 | 2026-12-28 |
 | [LaTeX 交叉引用排错](https://github.com/ndpvt-web/latex-document-skill/blob/d7a7dec0d3d2e4fd642192b1168b23d9400ad72c/SKILL.md) | Skill | 论文合并后排查失效的图表引用。 | 三个章节合并后，正文用图标签 fig:main，附录也用了同名标签。另一处引用 fig:abl 却没有定义。给一个最小修复方案和重编译检查步骤。 | 2026-12-28 |
 | [删掉论文开头的空话](https://x.com/MushtaqBilalPhD/status/1654776674100326409) | 社区 Prompt | 只处理引言里没有具体信息的铺垫句。 | 只判断第一句是否可以删除，别润色余下的英文。In recent years, AI has received much attention. We study why planners stall after a failed tool call. In 42 of 60 traces, the planner repeated the same request. 给出理由和删后的段落。 | 2026-12-28 |
+| [核对英文论文中的结论与引用 · academic-writing](https://clawhub.ai/teamolab/skills/academic-writing) | Skill | 原文含特定输出标签和编号式引用，先确认目标期刊格式。只使用已提供的文献。 | 两组独立试验里准确率分别提高 2 个百分点和下降 1 个百分点，没做显著性检验。改写 “Our method consistently and significantly outperforms all baselines.” 并列出需要补的证据。 | 2026-12-28 |
 
 <a id="group-2"></a>
 
@@ -118,6 +119,10 @@
 | [Brave Search 网页检索 · brave-search](https://clawhub.ai/steipete/skills/brave-search) | Skill | 依赖 Brave Search API。先限定站点范围和日期。 | 给开源软件的迁移指南找证据。优先官方文档和发行记录，另找一条用户反馈。列出标题、更新时间和需要进一步验证的参数。 | 2026-12-28 |
 | [Hacker News 社区跟踪 · hackernews](https://clawhub.ai/gchapim/skills/hackernews) | Skill | 读取公开讨论。保留评论链接和发表时间。 | 围绕“离线演示文稿”比较产品发布帖与 Ask HN 讨论。只归纳明确提到亲自使用的痛点，引用对应讨论位置。 | 2026-12-28 |
 | [用 Gemini CLI 交叉检查摘要 · gemini](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/gemini/SKILL.md) | Skill | 需要 Gemini CLI。只传入可以共享的材料。 | 简报说“交付周期减半”，原表是试点组 12 天到 6 天，对照组缺数据。写一句保留范围的摘要，再列出不能推出的结论。 | 2026-12-28 |
+| [用 Tavily 查证版本变化 · openclaw-tavily-search](https://clawhub.ai/jacky1n7/skills/openclaw-tavily-search) | Skill | 此包来自 jacky1n7，在线检索需 Tavily 密钥和 Python 脚本。只提交可公开的关键词。 | 调查一个开源项目何时开始支持离线导出。先写两个查询，再用发布说明和实际文档交叉核对。列出有证据的首个版本和检索盲区。 | 2026-12-28 |
+| [在多个搜索服务间分配查询 · web-search-plus](https://clawhub.ai/robbyczgw-cla/skills/web-search-plus) | Skill | 按查询类型选择提供商，留意服务费、结果缓存和第三方数据流向。 | 要判断某工具是否适合作论文检索。分别设计官方 API 查询、寻找相似论文和查用户反例的检索路径。若一个服务失效，怎样保留可复核记录？ | 2026-12-28 |
+| [把公开网页整理成可读资料 · jina-reader](https://clawhub.ai/ericsantos/skills/jina-reader) | Skill | Jina Reader 会把网址提交到外部服务。只用于公开、允许读取的页面。 | 分别读取项目的旧版与新版公开文档。只比较导出格式，排除导航、重复页脚与示例中的旧参数，给每项差异附小节名。 | 2026-12-28 |
+| [把异构资料转成 Markdown · markdown-converter](https://clawhub.ai/steipete/skills/markdown-converter) | Skill | 实际转换依赖 MarkItDown 等工具。提取文字后要核对表格、脚注和阅读顺序。 | 一份双栏 PDF、一个含合并单元格的表和一份含备注的幻灯片，要合并到知识库。设计抽检清单，保留页码、工作表和幻灯片号。 | 2026-12-28 |
 
 <a id="group-4"></a>
 
@@ -146,6 +151,7 @@
 | [Iris · 科研图色觉检查](https://github.com/JLSteenwyk/iris/blob/06a7b6da31a7da40974871f6b6a1f0f5c1f01048/skills/colorblind-friendly/SKILL.md) | Skill | 发现黑白打印或色觉差异下会混淆的曲线。 | 论文的两条曲线分别为红色实线与绿色实线，值为 A=[1,4,2]、B=[3,2,4]。在 80 mm 宽、白底下保留配色，增加线型与标记。检查灰度及三种色觉模拟，列出实际检查过的文件。 | 2026-12-28 |
 | [K-Dense · 科研方法示意图](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-schematics/SKILL.md) | Skill | 将方法段转成可核对的图形描述，避免混淆训练和推理。 | 训练阶段，两个编码器各读一种输入，共享分类头。推理时只用左支路。请给双栏方法图的节点、边、英文绘图提示和检查项，不调用外部服务。 | 2026-12-28 |
 | [K-Dense · 成对数据可视化](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-visualization/SKILL.md) | Skill | 展示同一对象前后的变化，避免总体均值掩盖退步。 | 四个对象 A、B、C、D 的前测为 4、8、6、5，后测为 7、7、8、5。请做 85 毫米宽的配对点图，保留编号、连线和单位“分”，黑白可读。 | 2026-12-28 |
+| [识别汇总数据里的反转 · data-analysis](https://clawhub.ai/ivangdavila/skills/data-analysis) | Skill | 先写决策问题、分母与分组，再比较汇总率和相同权重下的结果。 | A 组自然渠道留存 80/100、活动渠道 20/100。B 组分别为 18/20 和 54/180。应该停掉 B 吗？同时算合并率、分层率、渠道等权率，解释差异。 | 2026-12-28 |
 
 <a id="group-5"></a>
 
@@ -173,6 +179,7 @@
 | [从截图重建 draw.io](https://github.com/HKUSTDial/Supervisor-Skills/blob/30759eb2fb907f7263cbae40e2d9720f5294a526/others/drawio-reconstruction/SKILL.md) | Skill | 根据已有流程图恢复图形和连接线。 | 用我自己画的白板照片还原流程，保留虚线、泳道和节点名称，识别不了的文字标问号。 | 2026-12-28 |
 | [Archify · 交互时序图](https://github.com/tt-a1i/archify/blob/4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87/archify/SKILL.md) | Skill | 用可以切换视图的网页讲清一次请求。 | 把浏览器、API、缓存和数据库画成时序图。缓存命中直接返回，未命中才查库并回填。若数据库超时，返回错误且不写缓存。交付可在会议上打开的 HTML。 | 2026-12-28 |
 | [Penciled · 铅笔风架构草图](https://github.com/himanshu13ps/penciled/blob/75fd67aa378cab3f6e88396df8d53b8dbbe0f755/skills/penciled/SKILL.md) | Skill | 在手绘风系统图里检查交叉箭头和标签遮挡。 | 画一张横版草图。网页和手机端共用网关，网关写入队列，两个消费者并行读取，失败消息进同一个死信队列。先给 JSON 和布局问题，再输出预览。 | 2026-12-28 |
+| [画出带重试与去重的流程图 · mermaid-diagrams](https://clawhub.ai/wpank/skills/mermaid-diagrams) | Skill | 适合用 Mermaid 表达流程、时序和实体关系。先确认查看器支持目标语法。 | 作业入队后写入数据库，超时允许再试两次。画一张含去重键、已完成分支和人工复核出口的流程图，避免重复入账。 | 2026-12-28 |
 
 <a id="group-6"></a>
 
@@ -205,6 +212,8 @@
 | [Slidev · 幻灯片排版复查](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) | Skill | 用前端设计技能做网页演示，逐页检查溢出。 | 用三页讲清批量导出。第二页放 6 列 8 行参数表，第三页放一条超过 90 个字符的示例路径。按 1280×720 放映，截图标记截断处，再给修改后的 Markdown。 | 2026-12-28 |
 | [演示蓝图 · 先决定听众要做什么](https://x.com/viipin8/status/2026234353680805954) | 社区 Prompt | 用受众要做的决定筛掉多余的页面。 | 向实验室负责人汇报 5 分钟，争取借用两台空闲工作站做一周复现。目前只在一台机器上试过一次。给四页标题、每页要回答的问题和建议用时，不写宣传语。 | 2026-12-28 |
 | [把 HTML 看板放到演示设备 · canvas](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/canvas/SKILL.md) | Skill | 需要已配对且支持 Canvas 的 OpenClaw 节点。 | 把课程进度看板改成适合平板横屏的 HTML。标题、今天的三步任务和下一节时间要同时可见。先给本地预览。 | 2026-12-28 |
+| [核对 PPT 模板与可编辑图表 · powerpoint-pptx](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | Skill | 先列出母版、占位符、图表数据、备注，再分别检查内容和版面。 | 检查样例 sample.pptx 的四页。定位越出画布的对象，核对第 3 页两组柱状图与第 2 页人数表是否一致，能否改数据？先出问题单。 | 2026-12-28 |
+| [从 JSON 生成可编辑 PPT · pptx-generator](https://clawhub.ai/tobewin/skills/pptx-generator) | Skill | 上游脚本需要 Python 和 python-pptx。包版本 2.0.3，说明头部仍写 2.0.0。默认页码有越界问题。 | 把双渠道留存案例做成四页演示，依次放封面、人数表、两组可编辑柱状图和决策建议。使用 no-numbers.json，检查每页对象边界和图表工作簿。 | 2026-12-28 |
 
 <a id="group-7"></a>
 
@@ -232,6 +241,7 @@
 | [空间效果图 · 按层加描述](https://x.com/nickfloats/status/1628796356264435712) | 社区 Prompt | 逐层增加材质、光线和配色，定位画面跑偏的原因。 | 设计 12 平方米的阅读角，窗在左，靠墙长凳在右。给三轮英文绘图提示。先定空间和家具，再加浅木与亚麻，最后加阴天窗光。每轮列出新增的词。 | 2026-12-28 |
 | [图片生成与局部修改 · nano-banana-pro](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/nano-banana-pro/SKILL.md) | Skill | 历史适配使用 uv、Gemini API 与生成脚本。当前模型可用性需另核实。 | 给自有实验台照片写编辑指令。只替换背景为浅灰，保留仪器刻度、接口数量和标签。先列修改区域与验收步骤，不调用服务。 | 2026-12-28 |
 | [批量生成同主题视觉草图 · openai-image-gen](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openai-image-gen/SKILL.md) | Skill | 依赖 OpenAI Images API 及配套脚本。先评审提示词再考虑付费生成。 | 为校园旧书交换日拟三套横幅生图提示词。固定 3:2 构图、左侧书堆和右侧留白，只改变插画材质。 | 2026-12-28 |
+| [检查图片导出是否丢信息 · image](https://clawhub.ai/ivangdavila/skills/image) | Skill | 根据交付场景确认格式、像素尺寸、透明通道和需保留的署名。 | 有一张 2400×1600 的透明流程图，要同时放在深色网页、浅色讲义和投稿附件里。列出导出方案及最容易漏掉的三项检查。 | 2026-12-28 |
 
 <a id="group-8"></a>
 
@@ -265,6 +275,7 @@
 | [用云端接口转写录音 · openai-whisper-api](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openai-whisper-api/SKILL.md) | Skill | 依赖 OpenAI 语音转录 API。只处理允许上传的音频。 | 将获授权的英文访谈转成逐字稿，保留听不清的技术缩写，附一份需讲者复核的术语表。 | 2026-12-28 |
 | [为短视频准备旁白试听 · sag](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sag/SKILL.md) | Skill | sag 使用 ElevenLabs 服务。先用原创文字核对分句。 | 把我的展览导览词分成三段旁白，每段约 15 秒。标出停顿和数字读法，先估时，不调用语音服务。 | 2026-12-28 |
 | [离线朗读学习卡片 · sherpa-onnx-tts](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sherpa-onnx-tts/SKILL.md) | Skill | 准备本地 sherpa-onnx 运行时和支持目标语言的语音模型。 | 给十张英语单词卡规划离线朗读。每条含单词、例句和复习停顿，生成文件名与卡片编号的对照表。 | 2026-12-28 |
+| [核对 Remotion 动画时间线 · remotion-best-practices](https://clawhub.ai/am-will/skills/remotion-best-practices) | Skill | 依赖 React 与 Remotion 项目。先确定帧率和片段边界，检查关键帧后再渲染。 | 24 FPS 的无声流程演示共 12 秒。开场 2 秒、步骤展示 7 秒、结尾 3 秒。列出每段的起始帧、持续帧数和交界处抽查帧。 | 2026-12-28 |
 
 <a id="group-9"></a>
 
@@ -301,6 +312,11 @@
 | [Notion 项目数据库复核 · notion](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/notion/SKILL.md) | Skill | 需要 Notion 集成及明确共享的页面。先取字段定义。 | 检查项目表里的矛盾记录。甲状态为完成但验收人空白，乙仍在进行且截止日已过。给两条核对建议，不自行改状态。 | 2026-12-28 |
 | [核对密码库访问范围 · 1password](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/1password/SKILL.md) | Skill | 1Password CLI（op）依赖本机授权。示例只用虚构条目名。 | 团队库有 staging、production 两组服务。给新同事拟一份只读测试环境的授权检查单，禁止输出密钥值。 | 2026-12-28 |
 | [检查 macOS 界面操作 · peekaboo](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/peekaboo/SKILL.md) | Skill | macOS 的 Peekaboo 需要相应系统权限。只检查指定窗口。 | 我给你两张导出对话框截图。找出一张能直接保存、另一张按钮置灰的可见差异，列出下一步要检查的字段。 | 2026-12-28 |
+| [保留 Word 修订和编号 · word-docx](https://clawhub.ai/ivangdavila/skills/word-docx) | Skill | 修改前检查样式、分节和修订。示例文件见下方验证记录。 | 把 before.docx 中“回访20人”改成“回访12人”。数字保持加粗，第二项继续编号，表格和页眉必须保留。另存副本。 | 2026-12-28 |
+| [防止 Excel 吞掉编号和公式 · excel-xlsx](https://clawhub.ai/ivangdavila/skills/excel-xlsx) | Skill | 导入前把标识列设为文本，统一折扣使用绝对引用。 | 订单号 000127 和 123456789012345678 分别买 2 件 19.9 元商品和 3 件 35 元商品。H1 放 10% 折扣率，给出可下拉的折后金额公式，保留两位小数。 | 2026-12-28 |
+| [本地 OCR 后复核数字 · ocr-local](https://clawhub.ai/shaw555/skills/ocr-local) | Skill | 原包使用 Node 和 Tesseract.js。首次可能下载语言模型，确认离线要求后再处理材料。 | 有一张英文收据，票号 A0O1，单价 18.90，数量 2，合计 37.80。给出 OCR 后如何复查 O 和 0、金额及小数点的步骤。 | 2026-12-28 |
+| [选出值得自动化的重复任务 · automation-workflows](https://clawhub.ai/jk-0001/skills/automation-workflows) | Skill | 先算频次、维护工时和人工复核成本，画出异常路径。 | 每周手工合并 5 张表要 90 分钟。自动化要做 6 小时，每周复核 15 分钟、维护 15 分钟。剩余项目期 5 周，值得做吗？ | 2026-12-28 |
+| [检查 CalDAV 跨设备日历 · caldav-calendar](https://clawhub.ai/asleep123/skills/caldav-calendar) | Skill | 原版面向 Linux 的 vdirsyncer 与 khal。先核对本地只读导出，避免双向同步写入。 | 柏林同事安排每周一当地 9 点开会，跨夏令时变化。北京参会人的提醒仍固定为 16 点。请检查 2026 年 3 月 23 日和 30 日。 | 2026-12-28 |
 
 <a id="group-10"></a>
 
@@ -333,6 +349,8 @@
 | [核对 Hue 灯光场景 · openhue](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openhue/SKILL.md) | Skill | 使用 OpenHue CLI 查看自己的灯具与场景。 | 客厅同时有投影区和阅读区。为晚间演示列一份灯光变更预览，只处理投影区，结束后还原。 | 2026-12-28 |
 | [查找 Sonos 房间分组问题 · sonoscli](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sonoscli/SKILL.md) | Skill | 通过 Sonos CLI 读取已授权音响状态。 | 客厅和厨房本应同步播放播客，列表显示厨房属于卧室组。写出诊断和调整预览，保留原来的组信息。 | 2026-12-28 |
 | [整理播客播放队列 · spotify-player](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/spotify-player/SKILL.md) | Skill | 使用 spogo 或 spotify_player 查询播放信息。 | 我有 45 分钟通勤时间，三个已收藏的播客单集长 18、22、35 分钟。列出能完整听完且总时长最长的组合。 | 2026-12-28 |
+| [核对家庭自动化的触发条件 · homeassistant-skill](https://clawhub.ai/anotb/skills/homeassistant-skill) | Skill | 接入实体需要 Home Assistant 与授权。案例只使用模拟数据，无需连接设备。 | 客厅占用传感器暂时显示 unavailable，自动化约定连续空置十分钟才关灯。设计三种状态下的处理流程和只读检查方案。 | 2026-12-28 |
+| [在本地笔记里找旧结论 · qmd](https://clawhub.ai/steipete/skills/qmd) | Skill | QMD 需要本地集合和索引。可比较关键词查询、向量检索和重排结果。 | 我记得“实验遇到超时要计失败”，笔记里可能只写了 timeout。给出精确和语义查询，并检查后续会议是否推翻旧决定。 | 2026-12-28 |
 
 <a id="group-11"></a>
 
@@ -397,6 +415,8 @@
 | [给第二个模型准备最小材料包 · oracle](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/oracle/SKILL.md) | Skill | oracle CLI 可组合问题和文件。先审阅文件清单，暂不外发。 | 要复核图表排序错误。目录有 chart.py、匿名样本、全量客户表和环境文件。拟一个最小复现材料包和给评审模型的问题。 | 2026-12-28 |
 | [把重复任务写成可复用技能 · skill-creator](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/skill-creator/SKILL.md) | Skill | 参考早期 AgentSkills 编写规范，先定义触发条件和输入输出。 | 我每周都要检查 CSV 列名、重复编号和缺失日期。起草一份只读校验技能，并给两个该触发、一个不该触发的例子。 | 2026-12-28 |
 | [查看后台作业进度 · tmux](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/tmux/SKILL.md) | Skill | 只读指定 tmux 窗格的输出，先核对会话名。 | 训练窗格显示第 8 轮验证结束，导出窗格最后一行是“开始保存”。写一条交接记录，标出还缺哪些完成证据。 | 2026-12-28 |
+| [跨会话继续复杂任务 · planning-with-files](https://clawhub.ai/othmanadi/skills/planning-with-files) | Skill | 把任务范围、事实与进度分开保存。只借鉴文件结构，按需使用项目内文件，不启用钩子。 | 60 篇论文已去重 8 篇，剩余 52 篇里已筛 30 篇，其中 9 篇待全文。刚收到新限制“只收 2024 年以后”。给出计划、发现、进度三份交接草稿，让新会话能从正确位置继续。 | 2026-12-28 |
+| [检查网页在小屏幕上的交互 · frontend-design-pro](https://clawhub.ai/antonia-sz/skills/frontend-design-pro) | Skill | 从信息层级、键盘操作和小屏布局入手，附上可复现的问题。 | 审核工具库的搜索页。手机宽 390 像素，用户只想找能复制原文的 PPT 工具。走一次搜索、筛选、打开详情、关闭和清空，列出最妨碍操作的地方。 | 2026-12-28 |
 
 <a id="group-12"></a>
 
@@ -416,6 +436,7 @@
 | [假设地图](https://github.com/deanpeters/Product-Manager-Skills/blob/222e27f4101d38146583874a92720593679dd809/plugins/pm-discover/skills/assumption-mapping/SKILL.md) | Skill | 按影响和证据强度筛选产品假设。 | 我们想上线批量审批。仅两名管理员提过需求，但预计工程要三周。列出需求、权限和采用率风险。 | 2026-12-28 |
 | [Clarity · 从回放定位卡点](https://github.com/BayramAnnakov/clarity-session-review/blob/0e38712f0e316a45d3153269208ee0d67e50bf89/SKILL.md) | Skill | 把界面回放中的可见行为与原因推测分开。 | 演示记录 A 在付款页点了三次返回，B 点优惠码区域没有响应，C 提交后离开。找出最该复看的片段，列出验证原因需要的事件，不读取线上账号。 | 2026-12-28 |
 | [Superpowers · 先定产品边界](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) | Skill | 用小步提问把模糊需求变成可讨论的设计。 | 实验室说要“开放预约”，但外部用户不能看到成员姓名。现有预约按整天计。先问一个决定访问边界的问题，等确认后再给两种方案。先不写文件。 | 2026-12-28 |
+| [从试用意向估计真实需求 · market-research](https://clawhub.ai/ivangdavila/skills/market-research) | Skill | 先明确是否值得扩大试点，区分可触达人数、实际行为和未验证假设。 | 校园工具面对 2 万学生，合作院系可触达 3000 人。120 人参加演示，48 人表示愿买，6 人真的付费。估算已观察转化率和试点上限，提出下一次验证方法。 | 2026-12-28 |
 
 <a id="group-13"></a>
 
@@ -469,6 +490,9 @@
 | [在 iMessage 历史里找最终约定 · imsg](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/imsg/SKILL.md) | Skill | macOS 的 imsg 需消息访问权限。可用脱敏摘录。 | 同事先说 15 点在东门见，之后改发“晚半小时，原地”。按时间整理最后的约定并起草确认语，不发送。 | 2026-12-28 |
 | [起草电话通知和确认流程 · voice-call](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/voice-call/SKILL.md) | Skill | 需要 OpenClaw 通话插件。演练时不拨号。 | 为社区活动改期写一段 20 秒电话通知。原定周五改周日，地点不变。分接听与转语音信箱两种版本。 | 2026-12-28 |
 | [按日期回查 WhatsApp 对话 · wacli](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/wacli/SKILL.md) | Skill | wacli 需要已授权的账户。可先用导出的单个群聊。 | 只看筹备群本周的记录，找出已确认的场地、仍待定的设备和对应消息日期。写一份待确认清单。 | 2026-12-28 |
+| [把开发记录写成周报 · smart-weekly-report](https://clawhub.ai/wscats/skills/smart-weekly-report) | Skill | 用脱敏日志，按职责提取已完成、阻塞与下周动作。 | 我是后端工程师。周一合并检索接口，周三发现误召回，周四回滚。修复分支过了 12 个单测，灰度要等周二。把这段写成给产品负责人的简短周报。 | 2026-12-28 |
+| [逐题模拟岗位面试 · interview-simulator](https://clawhub.ai/wscats/skills/interview-simulator) | Skill | 只给目标岗位、经验层级和匿名项目背景。每轮答完再追问。 | 面试数据产品经理。我在简历上写“优化后次日留存提高 12%”。先问我一个核实指标的问题，等我回答后再按证据深挖。 | 2026-12-28 |
+| [用岗位要求核对简历 · resume-assistant](https://clawhub.ai/wscats/skills/resume-assistant) | Skill | 把招聘要求和实际证据分开，优先使用脱敏文字。 | 岗位要求独立维护数据管道。我只参与过清洗脚本维护，修过 3 次失败任务，未负责上线。改写一条经历，再列两条需要我补证据的地方。 | 2026-12-28 |
 
 <a id="group-16"></a>
 
@@ -501,6 +525,7 @@
 | [简化技术英语 ASD-STE100](https://github.com/danyuchn/asd-ste100-skill/blob/d0840dcf1696a499e86b80a1f49af674b53f419c/SKILL.md) | Skill | 用受控英语减少英文操作说明的歧义。 | 改写“If the file is invalid, retry it after checking it.” 已知应先校验输入文件，再重新运行导入命令。 | 2026-12-28 |
 | [技术翻译 · 暂存不确定术语](https://www.reddit.com/r/ChatGPT/comments/1uos8ht) | 社区 Prompt | 把拿不准的词从译文里单独列出来复核。 | 翻译“将母线接至端子排后，再检查屏端连接”。现有术语表只确认端子排为 terminal block。先译成英文，给未确定的术语标号，说明要看哪张图才能定稿。 | 2026-12-28 |
 | [论文中译英 · 直译、诊断与重写](https://x.com/dotey/status/1737732791993794676) | 社区 Prompt | 把信息遗漏与英文表达问题分开检查。 | 把“只在固定起点下，策略 A 的平均回报比 B 高 3.2。换地图后差异缩小，未进行统计检验。”译成论文英文。先直译，再指出可能误读处，最后交一版结果段。 | 2026-12-28 |
+| [中文通知与会议材料校对 · chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | Skill | 正式发文前核对主体、事项权限和未确认字段。文种或单位模板由使用者确定。 | 学院拟下周组织科研数据培训。讲师已定，时间和教室待定。起草一份给课题组负责人的预通知，请各组先统计人数，别发出去。 | 2026-12-28 |
 
 <a id="group-18"></a>
 
@@ -547,6 +572,7 @@
 | [复核历史订单与再次下单 · food-order](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/food-order/SKILL.md) | Skill | 需要 ordercli 和 Foodora 账户。只做订单预览。 | 上次两份套餐共 80 元。这次一份已下架，另有 8 元配送费。做一份变更清单，替换品和新总价等我确认。 | 2026-12-28 |
 | [检索会场附近的午餐地点 · local-places](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/local-places/SKILL.md) | Skill | 需要本地地点代理及 Google Places API。 | 从会场附近找周日中午营业、可供六人就餐的店，按步行距离列三家。把需要电话确认的条件单列。 | 2026-12-28 |
 | [跟踪外卖订单状态 · ordercli](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/ordercli/SKILL.md) | Skill | Foodora 的 ordercli 可查看已有订单。 | 两笔模拟订单分别显示已送达和预计 19:10 到。把订单号、状态、时间及需要跟进的情况写成一条家庭提醒草稿。 | 2026-12-28 |
+| [给跨城行程留出换乘余量 · travel-manager](https://clawhub.ai/alvarobcmed/skills/travel-manager) | Skill | 先统一当地时间，再判断同站换乘、跨站交通和行李约束。实时班次需单独核实。 | 列车 14:10 到站，另一车站 15:25 发车。出站和进站各需 15 分钟，路上通常 35 分钟、拥堵 55 分钟。算余量并给一个保守方案。 | 2026-12-28 |
 
 <a id="group-21"></a>
 

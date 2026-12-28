@@ -393,10 +393,21 @@ def build_library(tools,cats,base_only=False):
         mode, slug = c['mode'], c['slug']
         require(mode in ('bundled','hub') and re.fullmatch('[a-z0-9-]+',slug),slug)
         require(all(url.startswith('https://') for _,url,_ in c.get('related',[])),slug)
+        review=c.get('review')
+        if review:
+            require(review['page']==f"https://clawhub.ai/{review['owner']}/skills/{slug}",slug)
+            require(all(u.startswith('https://') for u,_,_ in review['refs']),slug)
+            require(not review.get('assessment') or review['assessment'][0].startswith('https://www.clawtrust.net/skills/'),slug)
+            require(not review.get('direct') or c.get('path'),slug)
+            require(all(re.fullmatch(r'[a-z0-9.-]+',f) and (ROOT/'reports/clawhub'/f).is_file()
+                        for f in review.get('test',[None,None,[]])[2]),slug)
+            if mode=='hub':
+                require(review['downloads']==c['downloads'] and review['version']==c['version']
+                        and review['owner']==c['owner'],slug)
         item.update(claw=c, trial=True)
         if mode == 'hub':
             require(item['url']==f"https://clawhub.ai/{c['owner']}/skills/{slug}",slug)
-            require(c['history'].startswith('https://github.com/VoltAgent/awesome-openclaw-skills/blob/')
+            require(('history' not in c or c['history'].startswith('https://github.com/VoltAgent/awesome-openclaw-skills/blob/'))
                     and c['manifest']==f"https://clawhub.ai/api/v1/skills/{slug}/versions/{c['version']}?ownerHandle={c['owner']}",slug)
             item['sourceLabel']='ClawHub · @'+c['owner']
         else:

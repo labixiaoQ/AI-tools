@@ -1032,6 +1032,16 @@
 
 来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/paired-run-audit/SKILL.md)
 
+### [按任务选用 ClawHub 原版](../.agents/skills/clawhub-guide/SKILL.md)
+
+从项目根目录输入技能名，附上相关材料和目标格式。
+
+`$clawhub-guide 用 excel-xlsx 设计导入方案。订单号有 000127 和 18 位纯数字，折扣率统一放在 H1，不能丢前导零。`
+
+验收要点　按作者与版本找到原文，订单号按文本保留，折扣率用绝对引用。
+
+来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/clawhub-guide/SKILL.md)
+
 ### [简化已有代码](../.agents/skills/code-simplification/SKILL.md)
 
 在仓库根目录输入下面的示例，按需替换材料。

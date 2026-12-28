@@ -2,9 +2,9 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、20 个按需 Skill、104 条提示词和 398 个外部条目（含 27 条社区 Prompt）。** 部分外部条目也有本地副本。
+**GitHub 版覆盖 21 个领域，包含 22 个项目 Skill、20 个按需 Skill、104 条提示词和 424 个外部条目（含 27 条社区 Prompt）。** 部分外部条目也有本地副本。
 
-[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [OpenClaw 专题](OPENCLAW.md) · [多帖讨论与可复制原文](FIELDNOTES.md) · [首轮海外 46 个案例](GLOBAL.md) · [中文社区 70 个案例](COMMUNITY.md) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
+[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [ClawHub 选用与测试](CLAWHUB.md) · [OpenClaw 专题](OPENCLAW.md) · [多帖讨论与可复制原文](FIELDNOTES.md) · [首轮海外 46 个案例](GLOBAL.md) · [中文社区 70 个案例](COMMUNITY.md) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
 每条卡片都能点「来源」回到原文。中文用法、试用任务和验收要点由本库编写。第三方原文、项目推荐与本库原创分别标注。
 
@@ -64,9 +64,10 @@ $scientific-writing 修改英文结果段 “Our method is consistently superior
 2. 点击「用法与案例」，复制 Codex 案例。将输入换成自己的材料。在 CLI 或 IDE 中也可以输入 `$` 选择技能。项目发现机制见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
 3. 先用不敏感的资料测试，对照验收要点检查结果。案例使用教学输入。费用、兼容性和真实任务效果取决于使用环境。制作文件、访问网页、生成图片视频等取决于当前可用工具。
 
-五个原创工作流可直接用。例如在对话框里输入以下任意一行。
+六个原创工作流可直接用。例如在对话框里输入以下任意一行。
 
 ```text
+$clawhub-guide data-analysis A 组两渠道留存 80/100、20/100，B 组 18/20、54/180。汇总和分层结论一致吗？
 $paper-claim-edit A 成功12/20，B 成功10/20，未检验。请修改“我们显著提升了10%”。
 $source-comparison 甲称可离线编辑，乙只说支持导出。仅据上述材料，哪款更适合断网写作？
 $figure-to-slides 写3分钟组会逐页稿。图1是流程，表2为10次试验成功6次，未设基线。
@@ -74,9 +75,15 @@ $shot-continuity 蓝色小球由左向右过桥，滚入纸盒。拆成12秒竖�
 $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致和漏跑的样本。
 ```
 
+## ClawHub 分领域选用
+
+[优先试用 10 项](https://labixiaoq.github.io/AI-tools/?via=hubpick) · [全部 36 项](https://labixiaoq.github.io/AI-tools/?via=focus) · [可直接读原文的 12 个用法](https://labixiaoq.github.io/AI-tools/?via=hubdirect) · [社区讨论](https://labixiaoq.github.io/AI-tools/?via=voices) · [案例验证](https://labixiaoq.github.io/AI-tools/?via=hubtests)
+
+[选用手册与样例文件](CLAWHUB.md)覆盖 14 类任务，新增 26 项，回查 10 项。可以复制中文任务或原文，也可以从工具库根目录输入 `$clawhub-guide` 加技能名和任务。独立社区体验、模型评价和本站检查分开列出。
+
 ## OpenClaw 早期技能
 
-[在线查 66 个案例](https://labixiaoq.github.io/AI-tools/?via=openclaw) · [52 个早期内置](https://labixiaoq.github.io/AI-tools/?via=bundled) · [14 个 ClawHub 社区技能](https://labixiaoq.github.io/AI-tools/?via=hub) · [54 份可复制原文](https://labixiaoq.github.io/AI-tools/?via=clawcopy) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)
+[在线查 92 个案例](https://labixiaoq.github.io/AI-tools/?via=openclaw) · [52 个早期内置](https://labixiaoq.github.io/AI-tools/?via=bundled) · [40 个 ClawHub 社区技能](https://labixiaoq.github.io/AI-tools/?via=hub) · [72 份可复制原文](https://labixiaoq.github.io/AI-tools/?via=clawcopy) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)
 
 在主站搜 OpenClaw、Open Claw、Clawdbot、Moltbot 或小龙虾。想试试它能不能解决手头的问题，点「用法与案例」复制中文输入。已下载仓库时，可在根目录用「复制 Codex 调用」让它先读对应文件。需要运行外部程序的任务还要单独准备环境和授权。
 
@@ -114,7 +121,7 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 - [科研图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=4)、[流程图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=5) 和 [PPT](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=6) 分开选，先看交付物需要改字、改数据还是仅用于投影。
 - [求是的 11 个入口](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill) 仍可单独查看。所有按需 Skill 都在 `packs/` 下，复制网页案例即可从项目根目录读取。
 
-公开版的 41 个 Skill 中有 5 个原创工作流，104 条提示词中有 57 条中文原创模板。其余 83 份第三方原文按 MIT 或 CC0 收录，另有 67 个外部技能附原版入口文件，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+公开版的 42 个 Skill 中有 6 个原创工作流，104 条提示词中有 57 条中文原创模板。其余 83 份第三方原文按 MIT 或 CC0 收录，另有 85 个外部技能附原版入口文件，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 
