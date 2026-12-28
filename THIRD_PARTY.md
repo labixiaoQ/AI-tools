@@ -112,3 +112,9 @@ Reddit 和 X 帖子保留链接。社区 Prompt 的中文案例由本库根据�
 [讨论与版本](data/fieldnotes.json) 记录本轮技能原文件、配套文档和校验值。packs/reading 只保留入口与选用的 Markdown 参考材料，未收录可执行脚本、插件环境或完整素材库。本库没有自动启用这些技能。中文案例、检查项和讨论摘要由本库编写。
 
 prompts.chat 的提示词数据按照[原仓库说明](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/README.md#-license)以 CC0 1.0 发布。每份 PROMPT.md 是对应 CSV 记录的完整 prompt 字段，保留字段内部换行与原文拼写，去掉 CSV 序列化符号。原文可能带示例问题，使用时请替换。具体行号和贡献者见 [FIELDNOTES.md](FIELDNOTES.md)。Fabric 提示词保留完整 system.md。
+
+## OpenClaw
+
+[52 份官方早期技能入口文件](https://github.com/openclaw/openclaw/tree/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/)来自 openclaw/openclaw，保留 [MIT 许可](packs/openclaw/bundled/LICENSE) 和 [skill-creator 单独所附 Apache 2.0 许可](packs/openclaw/bundled/skill-creator/license.txt)。[两份社区入口文件](packs/openclaw/hub/)来自 ClawHub 的 pskoett/self-improving-agent 和 adamkristopher/youtube-analytics，版本清单标记 [MIT-0](packs/openclaw/hub/LICENSE)。[逐项来源](OPENCLAW.md) · [文件 SHA-256 与版本](data/openclaw.json)。
+
+早期索引摘取 [VoltAgent 清单](https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L66)的名称、作者路径、类别和行号，保留其 [MIT 许可](data/openclaw-list-LICENSE)。分类中文名、案例与验收建议由本站编写。

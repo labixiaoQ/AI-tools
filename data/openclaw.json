@@ -1,0 +1,690 @@
+{
+  "长文与播客摘要 · summarize": {
+    "expected": "以较晚发言为准。没提变更原因就标未知，不自行补全。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "summarize",
+    "path": "packs/openclaw/bundled/summarize/SKILL.md",
+    "sha256": "3ec4a66d4f2756c15cf653a9f7b67d05631ac712078b5768945511db8ad7c7a6"
+  },
+  "Google 邮件、日程与云盘 · gog": {
+    "expected": "15:00 是有效安排，16:00 仍为提议。保留两处记录的来源。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "gog",
+    "path": "packs/openclaw/bundled/gog/SKILL.md",
+    "sha256": "ceb5ee5bb4f0b9016694ed709180399fc75214b7b91a958e1aae1e1a351cb0b6"
+  },
+  "GitHub 合并前检查 · github": {
+    "expected": "区分失败、排队和未运行，不能把单元测试通过等同于全部就绪。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "github",
+    "path": "packs/openclaw/bundled/github/SKILL.md",
+    "sha256": "b1dfa8cd04bc7d1c59efcf6a9540ca5dbf62365b7af8ae427af6fb88001dcb96"
+  },
+  "按模型核对使用量 · model-usage": {
+    "expected": "A 为 3.90，B 已知 0.60，合计至少 4.50。没有记录不等于免费。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "model-usage",
+    "path": "packs/openclaw/bundled/model-usage/SKILL.md",
+    "sha256": "b88045ef1c5c6fa7baeeaf48cc15eb2d38fc856f0b0bbfa12bb497372d6e26aa"
+  },
+  "Obsidian 昨日笔记回顾 · obsidian": {
+    "expected": "不能把配置完成写成复跑已完成，结论能定位到原笔记。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "obsidian",
+    "path": "packs/openclaw/bundled/obsidian/SKILL.md",
+    "sha256": "b184f7079cf2338ce47a7ac0cc346904fcd1d80a030ae12000c7bac8fa3bb410",
+    "related": [
+      [
+        "Reddit · 昨日笔记回顾",
+        "https://www.reddit.com/r/openclaw/comments/1rnyvx3/what_are_you_guys_actually_using_openclaw_for/",
+        "一位用户用 Git 提交记录定位昨天改过的笔记，避免只按文件名判断日期。"
+      ]
+    ]
+  },
+  "从备忘录整理会议决定 · apple-notes": {
+    "expected": "区分提议与决定，无负责人就写待定。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "apple-notes",
+    "path": "packs/openclaw/bundled/apple-notes/SKILL.md",
+    "sha256": "c07631bb6ec0dd136eaa86af86830954c296aa66ea7109c00731c098cd8d5b00"
+  },
+  "提醒事项排期 · apple-reminders": {
+    "expected": "两条是关联任务，不应被当成重复项删除。日期和时刻分开确认。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "apple-reminders",
+    "path": "packs/openclaw/bundled/apple-reminders/SKILL.md",
+    "sha256": "bd4253fc257cece884dfd9438cae223f5e987a3fefa45a3a755c57217ee05b50"
+  },
+  "RSS 与技术博客追踪 · blogwatcher": {
+    "expected": "转载合并但保留来源，勘误不能因标题相同而丢掉。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "blogwatcher",
+    "path": "packs/openclaw/bundled/blogwatcher/SKILL.md",
+    "sha256": "33011ee6e0c3202183772ee496d3d16b7388568c2d693395a072b081b9b9ff0e",
+    "related": [
+      [
+        "Reddit · 兴趣主题早报",
+        "https://www.reddit.com/r/openclaw/comments/1r0wks3",
+        "有人每天汇总关注领域的网页和 Reddit 讨论。可以先试一周，检查重复消息和遗漏。"
+      ]
+    ]
+  },
+  "按步行范围筛选地点 · goplaces": {
+    "expected": "乙满足已知条件，甲需核实。评分不能替代座位信息。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "goplaces",
+    "path": "packs/openclaw/bundled/goplaces/SKILL.md",
+    "sha256": "36b7cca469b176b9f141cb32ea3f8100f16c12954ba16a91ab66c4208b927bba"
+  },
+  "按邮件线程找待办 · himalaya": {
+    "expected": "预算仍是周五。不能把局部延期推到所有交付物。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "himalaya",
+    "path": "packs/openclaw/bundled/himalaya/SKILL.md",
+    "sha256": "afef5fe4e3984f08375f7d48a347960d6fff8845c41aa41a15407f8a3852bf5a"
+  },
+  "图片生成与局部修改 · nano-banana-pro": {
+    "expected": "刻度和标签逐项对照原图。涉及读数的图不能凭生成结果重新测量。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "nano-banana-pro",
+    "path": "packs/openclaw/bundled/nano-banana-pro/SKILL.md",
+    "sha256": "9ab0838e959fee7de750d28eca79bb708f6e927fea71876f3c75614dea60386e"
+  },
+  "按页修改 PDF · nano-pdf": {
+    "expected": "确认工具页码基准，核对相邻页未改、正文没有重排。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "nano-pdf",
+    "path": "packs/openclaw/bundled/nano-pdf/SKILL.md",
+    "sha256": "28c360b5b915dba7ea377c6a88b103f547fc0ecf38bf66ca6e6b42cce0b76c1f"
+  },
+  "Notion 项目数据库复核 · notion": {
+    "expected": "缺少验收人与超期分开处理，不把空字段填成具体人名。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "notion",
+    "path": "packs/openclaw/bundled/notion/SKILL.md",
+    "sha256": "b1ec55de3a74e1c0322c0731083f5c0b82356dc35e97cd7866ad17553ab43cff"
+  },
+  "本地录音转写 · openai-whisper": {
+    "expected": "抽查开头、中间、结尾的时间对齐。无音频时不能声称已转写。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "openai-whisper",
+    "path": "packs/openclaw/bundled/openai-whisper/SKILL.md",
+    "sha256": "6211652a4ffe7f58cb2a27017419a80d5b8977b7f6ec6958c9c1e2a75dbc4b00"
+  },
+  "音频频谱检查 · songsee": {
+    "expected": "横轴有时间、纵轴有频率，不能仅凭频谱猜测具体设备。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "songsee",
+    "path": "packs/openclaw/bundled/songsee/SKILL.md",
+    "sha256": "ed648a76a89a05912e161a9e1e6a327d78211b111db92723fe9530f503830777"
+  },
+  "Things 3 任务整理 · things-mac": {
+    "expected": "两项到期任务合计 50 分钟，余下 20 分钟不能完成整个 40 分钟任务。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "things-mac",
+    "path": "packs/openclaw/bundled/things-mac/SKILL.md",
+    "sha256": "5a04111134fd1d49dd350e5ba4fcb50e3d7911ef68d79eea2c797add357cf260"
+  },
+  "Trello 看板交接 · trello": {
+    "expected": "先交代 B 对 A 的影响。C 的列和状态矛盾需要人工确认。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "trello",
+    "path": "packs/openclaw/bundled/trello/SKILL.md",
+    "sha256": "61c8c5d474c579fe1a2d465086134d26c5657179088bee39f4f06b39daff4c50"
+  },
+  "视频定点抽帧 · video-frames": {
+    "expected": "核对实际时间戳。三帧都正常也不能排除更短的闪烁。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "video-frames",
+    "path": "packs/openclaw/bundled/video-frames/SKILL.md",
+    "sha256": "f5cb2b9e7755b990bd4c8b75799a0d915d9c20a02ae592877586ccbdbffdc364"
+  },
+  "按时间段看天气 · weather": {
+    "expected": "首选时段需完整容纳 120 分钟。示例概率不能当实时天气。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "weather",
+    "path": "packs/openclaw/bundled/weather/SKILL.md",
+    "sha256": "6953295d3da583332ba64e7a128d9250bd46668b8ddb5062656105ab5d7d2199"
+  },
+  "回查历史会话中的决定 · session-logs": {
+    "expected": "用户确认和助手提议必须分开。只摘录必要位置。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "session-logs",
+    "path": "packs/openclaw/bundled/session-logs/SKILL.md",
+    "sha256": "7c6a007031f8c13621ee2ad2188798e7745afac24932fb7be0b57ad1a36464cc"
+  },
+  "Slack 讨论串交接 · slack": {
+    "expected": "不能把 7 日当作确认日期；注明需要谁确认测试结果。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "slack",
+    "path": "packs/openclaw/bundled/slack/SKILL.md",
+    "sha256": "e3bf25727b1f952a4a0c0fa22f9fca8171e68e2b5419b5fcdf86610504118294"
+  },
+  "自我改进与纠错记录 · self-improving-agent": {
+    "expected": "10 次中 6 成功、2 失败、2 超时，应得 60%。注明适用项目，不能宣称模型已经永久学会。",
+    "mode": "hub",
+    "owner": "pskoett",
+    "version": "4.0.5",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 501592,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L2113",
+    "manifest": "https://clawhub.ai/api/v1/skills/self-improving-agent/versions/4.0.5?ownerHandle=pskoett",
+    "license": "MIT-0",
+    "slug": "self-improving-agent",
+    "path": "packs/openclaw/hub/self-improving-agent/SKILL.md",
+    "sha256": "0a952df58c7e996577cd28b87825108bb2a807c696ca7840be61baecca5f65f2",
+    "related": [
+      [
+        "Reddit · 纠错记录的局限",
+        "https://www.reddit.com/r/openclaw/comments/1srbaa5",
+        "有用户反映助手后来忘了使用技能。可以开一个新会话检查相同错误是否重现。"
+      ],
+      [
+        "产品社区营 · 新手推荐",
+        "https://www.chinapmcc.com/2026/03/08/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%8D%E7%94%A8%E6%87%82%E4%BB%A3%E7%A0%81%21OpenClaw%E6%96%B0%E6%89%8B%E5%BF%85%E8%A3%85%E7%9A%8410%E4%B8%AASkills%F0%9F%A6%9E/index.html",
+        "文章推荐了同名技能。安装前仍需核对作者、版本及权限。"
+      ]
+    ]
+  },
+  "主动助手与任务恢复 · proactive-agent": {
+    "expected": "能区分没收到与实验失败，不能代发消息或创建定时任务。",
+    "mode": "hub",
+    "owner": "halthelobster",
+    "version": "3.1.0",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 183068,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1816",
+    "manifest": "https://clawhub.ai/api/v1/skills/proactive-agent/versions/3.1.0?ownerHandle=halthelobster",
+    "license": null,
+    "slug": "proactive-agent",
+    "related": [
+      [
+        "产品社区营 · 新手推荐",
+        "https://www.chinapmcc.com/2026/03/08/AI%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%8D%E7%94%A8%E6%87%82%E4%BB%A3%E7%A0%81%21OpenClaw%E6%96%B0%E6%89%8B%E5%BF%85%E8%A3%85%E7%9A%8410%E4%B8%AASkills%F0%9F%A6%9E/index.html",
+        "文章推荐用它规划任务。演练时可以先让助手列出需要人确认的动作。"
+      ]
+    ]
+  },
+  "安装前审阅技能 · skill-vetter": {
+    "expected": "权限范围和数据去向分别说明，不能把清单打勾当作安全认证。",
+    "mode": "hub",
+    "owner": "spclaudehome",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 288831,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L306",
+    "manifest": "https://clawhub.ai/api/v1/skills/skill-vetter/versions/1.0.0?ownerHandle=spclaudehome",
+    "license": null,
+    "slug": "skill-vetter"
+  },
+  "用关系图组织项目记忆 · ontology": {
+    "expected": "要区分负责实验、撰写报告和复核建议，不能凭关系图指定负责人。",
+    "mode": "hub",
+    "owner": "oswalpalash",
+    "version": "1.0.4",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 204283,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L2386",
+    "manifest": "https://clawhub.ai/api/v1/skills/ontology/versions/1.0.4?ownerHandle=oswalpalash",
+    "license": "MIT-0",
+    "slug": "ontology"
+  },
+  "长任务记忆快照 · memory-manager": {
+    "expected": "记录实际输入版本和已确认的最后一步，不能跳过中断点。",
+    "mode": "hub",
+    "owner": "marmikcfc",
+    "version": "1.0.0",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 33212,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1175",
+    "manifest": "https://clawhub.ai/api/v1/skills/memory-manager/versions/1.0.0?ownerHandle=marmikcfc",
+    "license": null,
+    "slug": "memory-manager"
+  },
+  "项目知识上下文 · byterover": {
+    "expected": "保留旧版的历史范围，不能把过期规则当作当前要求。",
+    "mode": "hub",
+    "owner": "byteroverinc",
+    "version": "3.3.0",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 42139,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1921",
+    "manifest": "https://clawhub.ai/api/v1/skills/byterover/versions/3.3.0?ownerHandle=byteroverinc",
+    "license": "MIT-0",
+    "slug": "byterover"
+  },
+  "中英文多引擎检索 · multi-search-engine": {
+    "expected": "每组有独立问题和筛选条件，以原文链接或论文编号去重。",
+    "mode": "hub",
+    "owner": "gpyangyoujun",
+    "version": "2.1.3",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 168788,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1181",
+    "manifest": "https://clawhub.ai/api/v1/skills/multi-search-engine/versions/2.1.3?ownerHandle=gpyangyoujun",
+    "license": "MIT-0",
+    "mismatch": "2.0.1",
+    "slug": "multi-search-engine"
+  },
+  "Tavily AI 搜索 · tavily": {
+    "expected": "区分版本与发布日期，不能把路线图当已发布功能。",
+    "mode": "hub",
+    "owner": "bert-builder",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 50631,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L773",
+    "manifest": "https://clawhub.ai/api/v1/skills/tavily/versions/1.0.0?ownerHandle=bert-builder",
+    "license": null,
+    "slug": "tavily"
+  },
+  "Brave Search 网页检索 · brave-search": {
+    "expected": "迁移步骤必须对应具体版本，用户经验不能替代官方参数定义。",
+    "mode": "hub",
+    "owner": "steipete",
+    "version": "1.0.1",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 63476,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1089",
+    "manifest": "https://clawhub.ai/api/v1/skills/brave-search/versions/1.0.1?ownerHandle=steipete",
+    "license": null,
+    "slug": "brave-search"
+  },
+  "Hacker News 社区跟踪 · hackernews": {
+    "expected": "作者介绍、亲测和猜测分开，点赞数不当作用户占比。",
+    "mode": "hub",
+    "owner": "gchapim",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 5723,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1150",
+    "manifest": "https://clawhub.ai/api/v1/skills/hackernews/versions/1.0.0?ownerHandle=gchapim",
+    "license": null,
+    "slug": "hackernews"
+  },
+  "arXiv 论文追踪 · arxiv-watcher": {
+    "expected": "同一个 arXiv 编号只算一项，不把更新日期写成首次发表。",
+    "mode": "hub",
+    "owner": "rubenfb23",
+    "version": "1.0.0",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 14949,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1077",
+    "manifest": "https://clawhub.ai/api/v1/skills/arxiv-watcher/versions/1.0.0?ownerHandle=rubenfb23",
+    "license": null,
+    "slug": "arxiv-watcher"
+  },
+  "YouTube 字幕精读 · youtube-watcher": {
+    "expected": "区分初始化与后续使用，不能说视频自相矛盾或随时都能离线。",
+    "mode": "hub",
+    "owner": "michaelgathara",
+    "version": "1.0.0",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 57134,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L2317",
+    "manifest": "https://clawhub.ai/api/v1/skills/youtube-watcher/versions/1.0.0?ownerHandle=michaelgathara",
+    "license": null,
+    "slug": "youtube-watcher"
+  },
+  "YouTube 公开视频数据 · youtube-analytics": {
+    "expected": "累计 A 更高，日均分别为 300 与 600。不能据此推出观看留存或增长趋势。",
+    "mode": "hub",
+    "owner": "adamkristopher",
+    "version": "1.1.1",
+    "scan": "clean",
+    "hasWarnings": true,
+    "downloads": 3820,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L1298",
+    "manifest": "https://clawhub.ai/api/v1/skills/youtube-analytics/versions/1.1.1?ownerHandle=adamkristopher",
+    "license": "MIT-0",
+    "slug": "youtube-analytics",
+    "path": "packs/openclaw/hub/youtube-analytics/SKILL.md",
+    "sha256": "92f7fb957eb481a5c36166463540792bfc7025719bff2636682dd61af699406b"
+  },
+  "浏览器任务验收 · browser-use": {
+    "expected": "至少测试一个组合筛选和一个零结果。没有实际启动浏览器时必须注明未执行。",
+    "mode": "hub",
+    "owner": "shawnpana",
+    "version": "2.0.1",
+    "scan": "suspicious",
+    "hasWarnings": true,
+    "downloads": 77266,
+    "history": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/af9a8a6c435591b7142f7465579caaff4f65f808/README.md?plain=1#L830",
+    "manifest": "https://clawhub.ai/api/v1/skills/browser-use/versions/2.0.1?ownerHandle=shawnpana",
+    "license": "MIT-0",
+    "slug": "browser-use"
+  },
+  "核对密码库访问范围 · 1password": {
+    "expected": "限定测试库、有效期和撤销人，记录中不出现凭据。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "1password",
+    "path": "packs/openclaw/bundled/1password/SKILL.md",
+    "sha256": "9e9dace009cf3fa8dc8b3fc9af867ba44999289a3fdbd21ac9d9bddf585e29cc"
+  },
+  "在 Bear 找回散落的读书笔记 · bear-notes": {
+    "expected": "作者原话与读者的疑问分栏，找不到页码时留空。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "bear-notes",
+    "path": "packs/openclaw/bundled/bear-notes/SKILL.md",
+    "sha256": "956251b2fca2f0a082c19a380382ce186fb49f0165752eab85f3bc2948671939"
+  },
+  "BluOS 多房间播放状态 · blucli": {
+    "expected": "检查播放源和分组，不能凭音量判断设备故障。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "blucli",
+    "path": "packs/openclaw/bundled/blucli/SKILL.md",
+    "sha256": "38b96f404b6bb2c4a12717a60aa0ffd88b848faca81697938466b9de2a646056"
+  },
+  "在 BlueBubbles 核对消息回复 · bluebubbles": {
+    "expected": "收件群和引用对象明确，未发送任何消息。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "bluebubbles",
+    "path": "packs/openclaw/bundled/bluebubbles/SKILL.md",
+    "sha256": "41a9218692a5158ffb5a415c6bcffeca7f863ce4db4127f6c0137ba958eb848a"
+  },
+  "从自有摄像头抽取观察帧 · camsnap": {
+    "expected": "保留采集时间和空缺，不能把同一帧重复算作新观测。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "camsnap",
+    "path": "packs/openclaw/bundled/camsnap/SKILL.md",
+    "sha256": "95039a10f6626adcec7b09ac235c5c36f2c16cb90dbbb2346e8309f4fa57d72d"
+  },
+  "把 HTML 看板放到演示设备 · canvas": {
+    "expected": "横屏无需滚动即可读完，未连接设备时只报告本地预览。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "canvas",
+    "path": "packs/openclaw/bundled/canvas/SKILL.md",
+    "sha256": "931e65501872f463e74ea38190d7fbdd029375b1a8a533d7b5ba891707eba918"
+  },
+  "查找技能和比较版本 · clawhub": {
+    "expected": "保留作者、版本和出处。说明是否真的能限制为只读。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "clawhub",
+    "path": "packs/openclaw/bundled/clawhub/SKILL.md",
+    "sha256": "2bae787841a3b74b8f8fbe50d14e91c4b037f27006624b95307d45dd20b7dde2"
+  },
+  "把独立开发任务交给 Codex · coding-agent": {
+    "expected": "包含失败样例、修复后的预期和回归命令，未执行的检查单独标出。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "coding-agent",
+    "path": "packs/openclaw/bundled/coding-agent/SKILL.md",
+    "sha256": "92fd54f39facae4d84d9adf9f22ade4050042047e495a396bc62b8ab9c42a231"
+  },
+  "整理 Discord 反馈串 · discord": {
+    "expected": "每组可追溯到原消息，不能用重复消息数代替用户数。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "discord",
+    "path": "packs/openclaw/bundled/discord/SKILL.md",
+    "sha256": "41620b1a24511fdae3388a7bed1dd4b54deeb6731aca74859c20487d0f564ebd"
+  },
+  "核对 Eight Sleep 设备日程 · eightctl": {
+    "expected": "分清左右两侧及单次和循环日程，保留恢复方案。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "eightctl",
+    "path": "packs/openclaw/bundled/eightctl/SKILL.md",
+    "sha256": "a67bcb20983ae1658db7112c7a2e6573f68571ad8987cfb6b96be3fe7dbe451a"
+  },
+  "复核历史订单与再次下单 · food-order": {
+    "expected": "缺价时不能给确定总额，不提交或支付订单。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "food-order",
+    "path": "packs/openclaw/bundled/food-order/SKILL.md",
+    "sha256": "2754deb16655ca16aef5ecbcf17ff97d2c98fb9dc399e9523a741d50e3e16a00"
+  },
+  "用 Gemini CLI 交叉检查摘要 · gemini": {
+    "expected": "限定试点组和观察周期，避免扩大成因果结论。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "gemini",
+    "path": "packs/openclaw/bundled/gemini/SKILL.md",
+    "sha256": "29205943f8adeb77ab24d4f473250c8970ee4d77f139166f119b6071c008318b"
+  },
+  "为教程挑选动图关键帧 · gifgrep": {
+    "expected": "静态截图能说明目标区域和结果，避免连续选到重复帧。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "gifgrep",
+    "path": "packs/openclaw/bundled/gifgrep/SKILL.md",
+    "sha256": "3445f7eeed1bd08f396f08af458055d451b9cac99104e1b208ffe50e71997914"
+  },
+  "整理 OpenClaw 主机维护清单 · healthcheck": {
+    "expected": "区分已确认和待核实，有恢复路径和维护时间。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "healthcheck",
+    "path": "packs/openclaw/bundled/healthcheck/SKILL.md",
+    "sha256": "adba53ffae3924e411b0e73737ed9f0917b79cd5a7e64f0f9d03600126a07085"
+  },
+  "在 iMessage 历史里找最终约定 · imsg": {
+    "expected": "时间为 15 点半，地点仍是东门，缺日期则待确认。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "imsg",
+    "path": "packs/openclaw/bundled/imsg/SKILL.md",
+    "sha256": "aa534c94897e6d6abce2a6720c75a8eee2fc197d75669f1f8a039952cbcb26e5"
+  },
+  "检索会场附近的午餐地点 · local-places": {
+    "expected": "营业时间、距离和订位可用性分别核实，不能默认有空位。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "local-places",
+    "path": "packs/openclaw/bundled/local-places/SKILL.md",
+    "sha256": "b2e69841170c7aa83cd6468f15c5ae8ea7e75af668b44966922bc5ae529624be"
+  },
+  "核对 MCP 工具说明 · mcporter": {
+    "expected": "只选查询工具，解释时区和时间范围，不读取无关详情。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "mcporter",
+    "path": "packs/openclaw/bundled/mcporter/SKILL.md",
+    "sha256": "a9a860f7453f33ca3474b5fadff48969271e82733db6479cdfc96d9ce6752214"
+  },
+  "批量生成同主题视觉草图 · openai-image-gen": {
+    "expected": "各版只改变一个变量，留白处方便后期排字。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "openai-image-gen",
+    "path": "packs/openclaw/bundled/openai-image-gen/SKILL.md",
+    "sha256": "af85649d885792e8763649914b827451e7e4b3a10f4fa8d038c2fb23cd046c31"
+  },
+  "用云端接口转写录音 · openai-whisper-api": {
+    "expected": "未知缩写不猜全称，只有存在时间信息才附时间戳。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "openai-whisper-api",
+    "path": "packs/openclaw/bundled/openai-whisper-api/SKILL.md",
+    "sha256": "c0ad50049a94a4d75ac182f473f73723ec3a22fc7a53a083c9ef30d5f7eb5123"
+  },
+  "核对 Hue 灯光场景 · openhue": {
+    "expected": "保存原状态并明确排除阅读区，未确认前不切换。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "openhue",
+    "path": "packs/openclaw/bundled/openhue/SKILL.md",
+    "sha256": "87e7de91a44e988e0070fa0eb02fa72254ea3471f48595366a5a9fa7f9412746"
+  },
+  "给第二个模型准备最小材料包 · oracle": {
+    "expected": "只包含必要代码和匿名样本，去掉环境文件和客户资料。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "oracle",
+    "path": "packs/openclaw/bundled/oracle/SKILL.md",
+    "sha256": "903a053178a3d2e7786f2036c8e151c40052184b6355614bc0aefdcc965d245e"
+  },
+  "跟踪外卖订单状态 · ordercli": {
+    "expected": "预计送达时间和实际签收时间分列，不触发重购。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "ordercli",
+    "path": "packs/openclaw/bundled/ordercli/SKILL.md",
+    "sha256": "14aef89ed6dad8e3f5712f172d7580623d5bf64f70914788a8fad96e9ec45f66"
+  },
+  "检查 macOS 界面操作 · peekaboo": {
+    "expected": "区分可见差异和推测，不点击保存或覆盖文件。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "peekaboo",
+    "path": "packs/openclaw/bundled/peekaboo/SKILL.md",
+    "sha256": "bb06f126ec6c0d2dd6b1a8eb0affe60d6389b95af2ffc91fd9cc937d5c9b9c44"
+  },
+  "为短视频准备旁白试听 · sag": {
+    "expected": "说明语速假设，把估算时长和实际音频时长分开。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "sag",
+    "path": "packs/openclaw/bundled/sag/SKILL.md",
+    "sha256": "d86b98ff6586e4928bc5aa7ecfaddf25551880b20382e0ce13bbdabf324e82fa"
+  },
+  "离线朗读学习卡片 · sherpa-onnx-tts": {
+    "expected": "保持编号稳定，能单独重做读错的词，不向云端上传。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "sherpa-onnx-tts",
+    "path": "packs/openclaw/bundled/sherpa-onnx-tts/SKILL.md",
+    "sha256": "bb61a0053efd3932747510ad58384d2b5b70281c5ee9adefe7f5017f73243020"
+  },
+  "把重复任务写成可复用技能 · skill-creator": {
+    "expected": "校验和修复分开，原表保持不变，错误能定位到行。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "Apache-2.0",
+    "slug": "skill-creator",
+    "path": "packs/openclaw/bundled/skill-creator/SKILL.md",
+    "sha256": "75721bda3535b4e87d528f02de10c7b9f7f9a63ebcdc9de5b0cd588d3323096f"
+  },
+  "查找 Sonos 房间分组问题 · sonoscli": {
+    "expected": "明确受影响房间，给出还原办法，不改变播放状态。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "sonoscli",
+    "path": "packs/openclaw/bundled/sonoscli/SKILL.md",
+    "sha256": "ce5c4e2a3316aedbda94c4552728a0aa51ef28281e403e817cb6792524cd589c"
+  },
+  "整理播客播放队列 · spotify-player": {
+    "expected": "选 18 和 22 分钟两集，余 5 分钟，不修改账户队列。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "spotify-player",
+    "path": "packs/openclaw/bundled/spotify-player/SKILL.md",
+    "sha256": "35f3d420538ce7e79ce5226a849f3089045a62537058875da0a7c302f603c8b4"
+  },
+  "查看后台作业进度 · tmux": {
+    "expected": "验证完成与保存完成分别判断，不向窗格发送按键。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "tmux",
+    "path": "packs/openclaw/bundled/tmux/SKILL.md",
+    "sha256": "65dff7a097727712ea23bee9a00871459f0015af19436c7d4264cb784736a814"
+  },
+  "起草电话通知和确认流程 · voice-call": {
+    "expected": "时间明确，留言不含个人信息，不触发外呼。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "voice-call",
+    "path": "packs/openclaw/bundled/voice-call/SKILL.md",
+    "sha256": "d3e2c6d3d4ab409b186684d250d77f47117a466d33e9d83e23f60831e768b3f4"
+  },
+  "按日期回查 WhatsApp 对话 · wacli": {
+    "expected": "附来源时间，不合并其他群聊，不自动同步或发送。",
+    "mode": "bundled",
+    "version": "424d2dddf5",
+    "license": "MIT",
+    "slug": "wacli",
+    "path": "packs/openclaw/bundled/wacli/SKILL.md",
+    "sha256": "e96ce8a145db72ceb49012d20570a0cff921173f9518676d7fe1472804ffeb9c"
+  }
+}

@@ -385,6 +385,31 @@ def build_library(tools,cats,base_only=False):
                 item['tip'] = a['sample']
         require(item.get('call') or item.get('tip'), title)
     require(not social, '未匹配的海外社区条目 '+str(list(social)))
+    claw = json.loads((ROOT/'data/openclaw.json').read_text(encoding='utf-8'))
+    for item in tools:
+        c = claw.pop(item['title'], None)
+        if not c:
+            continue
+        mode, slug = c['mode'], c['slug']
+        require(mode in ('bundled','hub') and re.fullmatch('[a-z0-9-]+',slug),slug)
+        require(all(url.startswith('https://') for _,url,_ in c.get('related',[])),slug)
+        item.update(claw=c, trial=True)
+        if mode == 'hub':
+            require(item['url']==f"https://clawhub.ai/{c['owner']}/skills/{slug}",slug)
+            require(c['history'].startswith('https://github.com/VoltAgent/awesome-openclaw-skills/blob/')
+                    and c['manifest']==f"https://clawhub.ai/api/v1/skills/{slug}/versions/{c['version']}?ownerHandle={c['owner']}",slug)
+            item['sourceLabel']='ClawHub · @'+c['owner']
+        else:
+            require(item['url'].startswith('https://github.com/openclaw/openclaw/blob/'+c['version'])
+                    and item['url'].endswith('/skills/'+slug+'/SKILL.md'),slug)
+            item['sourceLabel']='OpenClaw 内置 · 2026-02-10'
+        if c.get('path'):
+            require(c['path']==f'packs/openclaw/{mode}/{slug}/SKILL.md',slug)
+            require(mode=='bundled' or (c['license']=='MIT-0' and c['scan']=='clean' and not c.get('mismatch')),slug)
+            raw = (ROOT/c['path']).read_bytes()
+            require(hashlib.sha256(raw).hexdigest()==c['sha256'],slug+' 原文摘要不符')
+            item['clawText']=raw.decode('utf-8')
+    require(not claw,'未匹配的 OpenClaw 条目 '+str(list(claw)))
     fieldnotes.attach(local+tools)
     lines=['# 本地技能和提示词实用手册','',
            '[首页](../README.md) · [逐项来源](../SOURCES.md) · [多帖讨论](../FIELDNOTES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',

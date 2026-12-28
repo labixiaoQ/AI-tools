@@ -2,7 +2,7 @@
 
 [在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)
 
-共 477 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
+共 543 条。每个条目列出原文件、项目或产品页面。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
 
 推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。
 
@@ -102,6 +102,7 @@
 | Wenxian 文献标识转 BibTeX | Skill | [njzjz/wenxian](https://github.com/njzjz/wenxian/blob/fc365238b834803787b9aebe53df28147948173f/skill/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L97) |
 | Lit Fetch Ladder · 文献归档 | Skill | [ShoRoy/lit-fetch-ladder](https://github.com/ShoRoy/lit-fetch-ladder/blob/442c3edfde85d8b97c635b15cb43f95ebe074eda/skills/fetch/SKILL.md) · [Reddit · r/zotero · 作者自荐](https://www.reddit.com/r/zotero/comments/1yiif1h/litfetchladder_fetch_the_papers_for_a_literature/) | — |
 | 读摘要 · 从类比回到术语 | 社区 Prompt | [X · @MushtaqBilalPhD · 提示词分享](https://x.com/MushtaqBilalPhD/status/1654776635839901703) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1654776633189085185.html) | — |
+| arXiv 论文追踪 · arxiv-watcher | Skill | [ClawHub · @rubenfb23](https://clawhub.ai/rubenfb23/skills/arxiv-watcher) | — |
 
 <a id="src-3"></a>
 
@@ -137,6 +138,13 @@
 | 花叔 · 研究报告编排 | Skill | [alchaincyf/huashu-report](https://github.com/alchaincyf/huashu-report/blob/0956bb6b84e79d7b4efa9c7dcad2b5ca520b4561/SKILL.md) | — |
 | 四轮调研 · 把争议留在报告里 | 社区 Prompt | [Reddit · r/ChatGPTPromptGenius · 实用经验](https://www.reddit.com/r/ChatGPTPromptGenius/comments/1urn0fe) | — |
 | 同行基准 · 先选可比对象 | 社区 Prompt | [X · @BoucherNicolas · 提示词分享](https://x.com/BoucherNicolas/status/1950615622829695003) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1950615606828654823.html) | — |
+| 长文与播客摘要 · summarize | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/summarize/SKILL.md) | — |
+| RSS 与技术博客追踪 · blogwatcher | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/blogwatcher/SKILL.md) | — |
+| 中英文多引擎检索 · multi-search-engine | Skill | [ClawHub · @gpyangyoujun](https://clawhub.ai/gpyangyoujun/skills/multi-search-engine) | — |
+| Tavily AI 搜索 · tavily | Skill | [ClawHub · @bert-builder](https://clawhub.ai/bert-builder/skills/tavily) | — |
+| Brave Search 网页检索 · brave-search | Skill | [ClawHub · @steipete](https://clawhub.ai/steipete/skills/brave-search) | — |
+| Hacker News 社区跟踪 · hackernews | Skill | [ClawHub · @gchapim](https://clawhub.ai/gchapim/skills/hackernews) | — |
+| 用 Gemini CLI 交叉检查摘要 · gemini | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/gemini/SKILL.md) | — |
 
 <a id="src-4"></a>
 
@@ -239,6 +247,7 @@
 | SenseNova · 逐页报告提纲 | Skill | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills/blob/cc23e0c32bcaccc548d8a8015afcedd5455fc3e8/skills/sn-ppt-story/SKILL.md) · [Reddit · r/BestGitHubRepos · 项目介绍](https://www.reddit.com/r/BestGitHubRepos/comments/1ximiu6/sensenovaskills_83_agent_skills_for_office_work/) | — |
 | Slidev · 幻灯片排版复查 | Skill | [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) · [Reddit · r/ClaudeAI · 用户推荐](https://www.reddit.com/r/ClaudeAI/comments/1tvszn6) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L150) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L102) · [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L166) · [清单收录 · heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills/blob/27538c869b48ffd6736d8782add31f85e2307f02/README.md?plain=1#L148) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L65) · [清单收录 · ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L101) |
 | 演示蓝图 · 先决定听众要做什么 | 社区 Prompt | [X · @viipin8 · 提示词分享](https://x.com/viipin8/status/2026234353680805954) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2026234350648647980.html) | — |
+| 把 HTML 看板放到演示设备 · canvas | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/canvas/SKILL.md) | — |
 
 <a id="src-7"></a>
 
@@ -269,6 +278,8 @@
 | 城市天气卡片提示词 | Prompt库 | [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/2558bf0bb825be150c5d1aeab918cd90004882d3/README.md?plain=1#L1036-L1048) · [作者原帖](https://x.com/dotey/status/1995720976068137048) | [清单收录 · GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily/blob/5108d021a173c2e53684b39b5972e6c2b2750c71/README.md?plain=1#L964) |
 | 产品图 · 白底与使用场景 | 社区 Prompt | [Reddit · r/Aiarty · 实用经验](https://www.reddit.com/r/Aiarty/comments/1pnx8qu) | — |
 | 空间效果图 · 按层加描述 | 社区 Prompt | [X · @nickfloats · 实用经验](https://x.com/nickfloats/status/1628796356264435712) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1628796348446253057.html) | — |
+| 图片生成与局部修改 · nano-banana-pro | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/nano-banana-pro/SKILL.md) | — |
+| 批量生成同主题视觉草图 · openai-image-gen | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openai-image-gen/SKILL.md) | — |
 
 <a id="src-8"></a>
 
@@ -302,6 +313,15 @@
 | 纸片拼贴视频 | Skill | [cyberlesterr/paper-collage-video](https://github.com/cyberlesterr/paper-collage-video/blob/d6b9a422d6e1cc0ee9e4170fc9c0c5340c0d458e/plugins/paper-collage-video/skills/make-paper-collage-video/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L118) |
 | 自有视频拆镜与剪辑计划 | 社区 Prompt | [Reddit · r/PromptEngineering · 提示词分享](https://www.reddit.com/r/PromptEngineering/comments/1x52y0l/a_prompt_for_turning_a_reference_video_into_a/) | — |
 | Veo · 同首帧试两种运镜 | 社区 Prompt | [X · @GeminiApp · 官方示例](https://x.com/GeminiApp/status/1979244057219207635) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1979244051460427965.html) | — |
+| 本地录音转写 · openai-whisper | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openai-whisper/SKILL.md) | — |
+| 音频频谱检查 · songsee | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/songsee/SKILL.md) | — |
+| 视频定点抽帧 · video-frames | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/video-frames/SKILL.md) | — |
+| YouTube 字幕精读 · youtube-watcher | Skill | [ClawHub · @michaelgathara](https://clawhub.ai/michaelgathara/skills/youtube-watcher) | — |
+| 从自有摄像头抽取观察帧 · camsnap | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/camsnap/SKILL.md) | — |
+| 为教程挑选动图关键帧 · gifgrep | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/gifgrep/SKILL.md) | — |
+| 用云端接口转写录音 · openai-whisper-api | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openai-whisper-api/SKILL.md) | — |
+| 为短视频准备旁白试听 · sag | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sag/SKILL.md) | — |
+| 离线朗读学习卡片 · sherpa-onnx-tts | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sherpa-onnx-tts/SKILL.md) | — |
 
 <a id="src-9"></a>
 
@@ -339,6 +359,14 @@
 | 花叔 Excel · 脏表核账 | Skill | [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel/blob/99356b40eeb74e59185aa3742a6d611df1c5f261/SKILL.md) | — |
 | Excel Audit · 查公式断点 | Skill | [fivetaku/claude-office-skills](https://github.com/fivetaku/claude-office-skills/blob/039902691e7d0a735ef4e67ee007d7832da9fcab/claude-in-excel/audit-xls/SKILL.md) · [Reddit · r/claude · 社区转介](https://www.reddit.com/r/claude/comments/1sfnmcp) | — |
 | Excel · 跨表查找重名键 | 社区 Prompt | [X · @BoucherNicolas · 提示词分享](https://x.com/BoucherNicolas/status/1950615610620035465) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1950615606828654823.html) | — |
+| Google 邮件、日程与云盘 · gog | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/gog/SKILL.md) | — |
+| 从备忘录整理会议决定 · apple-notes | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/apple-notes/SKILL.md) | — |
+| 提醒事项排期 · apple-reminders | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/apple-reminders/SKILL.md) | — |
+| 按邮件线程找待办 · himalaya | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/himalaya/SKILL.md) | — |
+| 按页修改 PDF · nano-pdf | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/nano-pdf/SKILL.md) | — |
+| Notion 项目数据库复核 · notion | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/notion/SKILL.md) | — |
+| 核对密码库访问范围 · 1password | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/1password/SKILL.md) | — |
+| 检查 macOS 界面操作 · peekaboo | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/peekaboo/SKILL.md) | — |
 
 <a id="src-10"></a>
 
@@ -371,6 +399,15 @@
 | 跨会话考试复习 | Skill | [ZeKaiNie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill/blob/5a9e16c03e220d5d1a1e8117509a75950f86dccb/full/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L770) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L148) |
 | 错题日志 · 记录当时怎么想的 | 社区 Prompt | [Reddit · r/CollegeWithAI · 实用经验](https://www.reddit.com/r/CollegeWithAI/comments/1yuj45k/i_made_ai_keep_a_mistake_log_for_me_for_14_days/) | — |
 | 主动回忆卡与复习日程 | 社区 Prompt | [X · @aivanlogic · 提示词分享](https://x.com/aivanlogic/status/1966464887603024058) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1966464516902044034.html) | — |
+| Obsidian 昨日笔记回顾 · obsidian | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/obsidian/SKILL.md) | — |
+| Things 3 任务整理 · things-mac | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/things-mac/SKILL.md) | — |
+| 用关系图组织项目记忆 · ontology | Skill | [ClawHub · @oswalpalash](https://clawhub.ai/oswalpalash/skills/ontology) | — |
+| 在 Bear 找回散落的读书笔记 · bear-notes | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/bear-notes/SKILL.md) | — |
+| BluOS 多房间播放状态 · blucli | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/blucli/SKILL.md) | — |
+| 核对 Eight Sleep 设备日程 · eightctl | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/eightctl/SKILL.md) | — |
+| 核对 Hue 灯光场景 · openhue | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/openhue/SKILL.md) | — |
+| 查找 Sonos 房间分组问题 · sonoscli | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sonoscli/SKILL.md) | — |
+| 整理播客播放队列 · spotify-player | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/spotify-player/SKILL.md) | — |
 
 <a id="src-11"></a>
 
@@ -426,6 +463,22 @@
 | Superpowers · 先写会失败的测试 | Skill | [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md) · [本地原文](packs/reading/test-driven-development/SKILL.md) · [Reddit · r/ClaudeCode · 讨论](https://www.reddit.com/r/ClaudeCode/comments/1tmkyab) · [X · @Suryanshti777 · 推荐](https://x.com/Suryanshti777/status/2067995817852666242) · [X · @shannholmberg · 用法](https://x.com/shannholmberg/status/2038636871270424794) · [Reddit · r/claudeskills · 项目讨论](https://www.reddit.com/r/claudeskills/comments/1yuxyw5/building_a_crm_with_claude_code_superpowers_600/) | [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L634) · [清单收录 · libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills/blob/3159af9b36eda650e6e4e7ac7ff8bd59f24f4983/README.md?plain=1#L244) · [清单收录 · travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills/blob/1da55aa810f206d3fe2005e7e3989b15a275d942/README.md?plain=1#L101) · [清单收录 · ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md?plain=1#L129) |
 | Matt Pocock · 诊断间歇故障 | Skill | [mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/diagnosing-bugs/SKILL.md) · [本地原文](packs/reading/diagnosing-bugs/SKILL.md) · [Reddit · r/claudeskills · 实测](https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/) · [Reddit · r/claudeskills · 实测](https://www.reddit.com/r/claudeskills/comments/1wv6eoq/matt_pocock_and_superpowers_are_overratedfor/) · [X · @RahulTechX · 推荐](https://x.com/RahulTechX/status/2072551695805202605) | — |
 | Matt Pocock · 按行为逐项测试 | Skill | [mattpocock/skills](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/tdd/SKILL.md) · [本地原文](packs/reading/tdd/SKILL.md) · [Reddit · r/claudeskills · 实测](https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/) · [X · @RahulTechX · 推荐](https://x.com/RahulTechX/status/2072551695805202605) | — |
+| GitHub 合并前检查 · github | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/github/SKILL.md) | — |
+| 按模型核对使用量 · model-usage | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/model-usage/SKILL.md) | — |
+| 回查历史会话中的决定 · session-logs | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/session-logs/SKILL.md) | — |
+| 自我改进与纠错记录 · self-improving-agent | Skill | [ClawHub · @pskoett](https://clawhub.ai/pskoett/skills/self-improving-agent) | — |
+| 主动助手与任务恢复 · proactive-agent | Skill | [ClawHub · @halthelobster](https://clawhub.ai/halthelobster/skills/proactive-agent) | — |
+| 安装前审阅技能 · skill-vetter | Skill | [ClawHub · @spclaudehome](https://clawhub.ai/spclaudehome/skills/skill-vetter) | — |
+| 长任务记忆快照 · memory-manager | Skill | [ClawHub · @marmikcfc](https://clawhub.ai/marmikcfc/skills/memory-manager) | — |
+| 项目知识上下文 · byterover | Skill | [ClawHub · @byteroverinc](https://clawhub.ai/byteroverinc/skills/byterover) | — |
+| 浏览器任务验收 · browser-use | Skill | [ClawHub · @shawnpana](https://clawhub.ai/shawnpana/skills/browser-use) | — |
+| 查找技能和比较版本 · clawhub | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/clawhub/SKILL.md) | — |
+| 把独立开发任务交给 Codex · coding-agent | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/coding-agent/SKILL.md) | — |
+| 整理 OpenClaw 主机维护清单 · healthcheck | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/healthcheck/SKILL.md) | — |
+| 核对 MCP 工具说明 · mcporter | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/mcporter/SKILL.md) | — |
+| 给第二个模型准备最小材料包 · oracle | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/oracle/SKILL.md) | — |
+| 把重复任务写成可复用技能 · skill-creator | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/skill-creator/SKILL.md) | — |
+| 查看后台作业进度 · tmux | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/tmux/SKILL.md) | — |
 
 <a id="src-12"></a>
 
@@ -475,6 +528,7 @@
 | 长文章拆成社媒短帖 | Skill | [JeffLi1993/content-repurposing-skills](https://github.com/JeffLi1993/content-repurposing-skills/blob/64bd0ad95c658412a2a06df133e01f48eef5c210/long-blog-to-viral-social-posts/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L85) |
 | 写文章前先找证据缺口 | 社区 Prompt | [Reddit · r/ThinkingDeeplyAI · 提示词分享](https://www.reddit.com/r/ThinkingDeeplyAI/comments/1tdksz9) | — |
 | 从产品事实提炼卖点 | 社区 Prompt | [X · @hey_madni · 提示词分享](https://x.com/hey_madni/status/1682283153371668481) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1682283144248999936.html) | — |
+| YouTube 公开视频数据 · youtube-analytics | Skill | [ClawHub · @adamkristopher](https://clawhub.ai/adamkristopher/skills/youtube-analytics) | — |
 
 <a id="src-14"></a>
 
@@ -514,6 +568,13 @@
 | 面试工具箱 · 逐轮演练 | Skill | [chen3tu/interview-master-skill](https://github.com/chen3tu/interview-master-skill/blob/9e4405a9743e7d3b2d2a4f73d5c4ccd40136ae05/skills/interview-practice/SKILL.md) | [清单收录 · shishirui/awesome-claude-skills-zh](https://github.com/shishirui/awesome-claude-skills-zh/blob/960c0a04c7bcb7edf6b28dfcbb91ab63fc409bce/README.md?plain=1#L215) |
 | 面试准备 · 找回真实经历 | 社区 Prompt | [Reddit · r/interviews · 实用经验](https://www.reddit.com/r/interviews/comments/1jlckhd) | — |
 | 求职 · 从经历反查岗位名 | 社区 Prompt | [X · @TechByKillian · 提示词分享](https://x.com/TechByKillian/status/2083422520980730179) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2083422518917140658.html) | — |
+| Trello 看板交接 · trello | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/trello/SKILL.md) | — |
+| Slack 讨论串交接 · slack | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/slack/SKILL.md) | — |
+| 在 BlueBubbles 核对消息回复 · bluebubbles | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/bluebubbles/SKILL.md) | — |
+| 整理 Discord 反馈串 · discord | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/discord/SKILL.md) | — |
+| 在 iMessage 历史里找最终约定 · imsg | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/imsg/SKILL.md) | — |
+| 起草电话通知和确认流程 · voice-call | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/voice-call/SKILL.md) | — |
+| 按日期回查 WhatsApp 对话 · wacli | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/wacli/SKILL.md) | — |
 
 <a id="src-16"></a>
 
@@ -614,6 +675,11 @@
 | 把行程放到地图上 | Skill | [hiyeshu/trip-map-builder](https://github.com/hiyeshu/trip-map-builder/blob/195fff619cb6bc68cf02b64f53456dd922babf46/SKILL.md) | — |
 | 行李清单 · 只带一个小包 | 社区 Prompt | [Reddit · r/ChatOn_AI · 实用经验](https://www.reddit.com/r/ChatOn_AI/comments/1rw9krg) | — |
 | 旅行备用路线 · 下雨或闭馆 | 社区 Prompt | [X · @codeby_abir · 提示词分享](https://x.com/codeby_abir/status/2105989625877852472) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2105989566800994347.html) | — |
+| 按步行范围筛选地点 · goplaces | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/goplaces/SKILL.md) | — |
+| 按时间段看天气 · weather | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/weather/SKILL.md) | — |
+| 复核历史订单与再次下单 · food-order | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/food-order/SKILL.md) | — |
+| 检索会场附近的午餐地点 · local-places | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/local-places/SKILL.md) | — |
+| 跟踪外卖订单状态 · ordercli | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/ordercli/SKILL.md) | — |
 
 <a id="src-21"></a>
 
