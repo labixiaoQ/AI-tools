@@ -113,3 +113,13 @@
 验收要点　林的任务有截止日。张的责任和上线日期保持未确认，不自动发送。
 
 来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L89-L100) · MIT
+
+### [文本表格练习](../../patterns/chat-excel-sheet/PROMPT.md)
+
+先让模型输出空表，再分轮发坐标与公式。它模拟表格，正式数字要用真实软件复算。
+
+`读取 patterns/chat-excel-sheet/PROMPT.md 中的完整提示词，用于下面的材料。先给空表。下一轮填 A1=12、B1=5、A2=3、B2=8。C1 和 C2 分别为同行乘积，C3 合计。然后只把 B1 改为 6，显示受影响单元格。`
+
+验收要点　初次合计 84，修改后 C1 为 72，C2 仍为 24，C3 为 96。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L9) · CC0 1.0 · prompts.csv 第 9 行 · Excel Sheet · f

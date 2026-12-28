@@ -67,3 +67,13 @@
 验收要点　在矢量编辑器中单独改掉 12，核对其余元素没有被栅格化或错位。
 
 来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Text/%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%BD%AC%E5%8F%AF%E7%BC%96%E8%BE%91SVG.md?plain=1#L22-L39) · MIT
+
+### [Graphviz · 生成可编辑关系图](../../patterns/chat-diagram-generator/PROMPT.md)
+
+替换原版末尾的主题和节点数，把必要的边写清楚。用 Graphviz 检查语法和方向。
+
+`读取 patterns/chat-diagram-generator/PROMPT.md 中的完整提示词，用于下面的材料。请生成 DOT 源码。“申请、审核、退回、修改、通过、归档 [6]”。审核可通过或退回，修改后回到审核，通过后才归档。使用中文标签，不添加隐含节点。`
+
+验收要点　共 6 个节点，存在退回→修改→审核的环路。检查没有从退回直接连到归档的边。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L233) · CC0 1.0 · prompts.csv 第 233 行 · Diagram Generator · philogicae

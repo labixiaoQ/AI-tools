@@ -1,6 +1,6 @@
 # 第三方材料与许可
 
-[使用手册](library/README.md) 提供中文说明和教学案例。下列原文件按各自的 MIT 许可收录，著作权归原作者，许可证随文件保留。外部项目链接仅用于导航，下载、修改或分发前请单独检查其授权。
+[使用手册](library/README.md) 提供中文说明和教学案例。下列原文件按表中各自的许可收录，著作权归原作者，许可证随文件保留。外部项目链接仅用于导航，下载、修改或分发前请单独检查其授权。
 
 | 本地文件 | 项目与版本 | 许可 |
 |---|---|---|
@@ -30,7 +30,7 @@
 | [basel](patterns/basel/PROMPT.md) | [SlideSpeak/presentation-design-prompts · aba875b3cd](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/basel/PROMPT.md) | [MIT](patterns/basel/LICENSE) |
 | [economist-style](patterns/economist-style/PROMPT.md) | [SlideSpeak/presentation-design-prompts · aba875b3cd](https://github.com/SlideSpeak/presentation-design-prompts/blob/aba875b3cd64e9505fc995aabe7a52985f1a1a7e/prompts/economist-style/PROMPT.md) | [MIT](patterns/economist-style/LICENSE) |
 | [citation-verification](.agents/skills/citation-verification/SKILL.md) | [Galaxy-Dawn/claude-scholar · edc023c5a0](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) | [MIT](.agents/skills/citation-verification/LICENSE) |
-| [humanizer](.agents/skills/humanizer/SKILL.md) | [blader/humanizer · 772ddef05e](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) | [MIT](.agents/skills/humanizer/LICENSE) |
+| [humanizer](.agents/skills/humanizer/SKILL.md) | [blader/humanizer · 772ddef05e](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/SKILL.md) | [MIT](.agents/skills/humanizer/LICENSE) |
 | [grilling](.agents/skills/grilling/SKILL.md) | [mattpocock/skills · a4351dd7ce](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/productivity/grilling/SKILL.md) | [MIT](.agents/skills/grilling/LICENSE) |
 | [code-simplification](.agents/skills/code-simplification/SKILL.md) | [addyosmani/agent-skills · 702dac3bb2](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md) | [MIT](.agents/skills/code-simplification/LICENSE) |
 | [academic-concise-zh](patterns/academic-concise-zh/PROMPT.md) | [Adkid-Zephyr/anti-defensive-writing-Skill · e65bd9d8bf](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/%E7%B2%BE%E7%AE%80%E7%89%88%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) | [MIT](patterns/academic-concise-zh/LICENSE) |
@@ -73,9 +73,42 @@
 | [上线前的失败预演](packs/community/skills/pre-mortem/SKILL.md) | [aniganti/pm-superpowers · a07be1b7ca](https://github.com/aniganti/pm-superpowers/blob/a07be1b7ca4d8091be52436a35c3fcaa766a5664/plugins/pm-superpowers/skills/pre-mortem/SKILL.md) | [MIT](packs/community/skills/pre-mortem/LICENSE) |
 | [dbt · 从 SQL 补字段说明](packs/community/skills/documenting-dbt-models/SKILL.md) | [AltimateAI/data-engineering-skills · 9026f3cd03](https://github.com/AltimateAI/data-engineering-skills/blob/9026f3cd03d3c5795f36da89a9d325bce5f3dbdb/skills/dbt/documenting-dbt-models/SKILL.md) | [MIT](packs/community/skills/documenting-dbt-models/LICENSE) |
 | [Godot · 排查重复触发](packs/community/skills/godot-debugging/SKILL.md) | [SufficientDaikon/godot-kit · 6c8a69b6e7](https://github.com/SufficientDaikon/godot-kit/blob/6c8a69b6e791174f6dea2766f1481eac92dd8541/skills/godot-debugging/SKILL.md) | [MIT](packs/community/skills/godot-debugging/LICENSE) |
+| [Superpowers · 先定产品边界](packs/reading/brainstorming/SKILL.md) | [obra/superpowers · 522986dabe](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) | [MIT](packs/reading/brainstorming/LICENSE) |
+| [Superpowers · 把规格写成实施计划](packs/reading/writing-plans/SKILL.md) | [obra/superpowers · 522986dabe](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md) | [MIT](packs/reading/writing-plans/LICENSE) |
+| [Superpowers · 从复现到根因](packs/reading/systematic-debugging/SKILL.md) | [obra/superpowers · 522986dabe](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) | [MIT](packs/reading/systematic-debugging/LICENSE) |
+| [Superpowers · 先写会失败的测试](packs/reading/test-driven-development/SKILL.md) | [obra/superpowers · 522986dabe](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md) | [MIT](packs/reading/test-driven-development/LICENSE) |
+| [Matt Pocock · 诊断间歇故障](packs/reading/diagnosing-bugs/SKILL.md) | [mattpocock/skills · a4351dd7ce](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/diagnosing-bugs/SKILL.md) | [MIT](packs/reading/diagnosing-bugs/LICENSE) |
+| [Matt Pocock · 按行为逐项测试](packs/reading/tdd/SKILL.md) | [mattpocock/skills · a4351dd7ce](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/tdd/SKILL.md) | [MIT](packs/reading/tdd/LICENSE) |
+| [Taste Skill](packs/reading/design-taste-frontend/SKILL.md) | [Leonxlnx/taste-skill · 033b4aa632](https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md) | [MIT](packs/reading/design-taste-frontend/LICENSE) |
+| [Frontend Slides](packs/reading/frontend-slides/SKILL.md) | [zarazhangrui/frontend-slides · 9906a34d64](https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/SKILL.md) | [MIT](packs/reading/frontend-slides/LICENSE) |
+| [Last30Days](packs/reading/last30days/SKILL.md) | [mvanhorn/last30days-skill · d95277f2d6](https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/skills/last30days/SKILL.md) | [MIT](packs/reading/last30days/LICENSE) |
+| [Marketing Skills · 页面文案](packs/reading/copywriting/SKILL.md) | [coreyhaines31/marketingskills · 52e78c716a](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md) | [MIT](packs/reading/copywriting/LICENSE) |
+| [Literature Review](packs/reading/literature-review/SKILL.md) | [K-Dense-AI/scientific-agent-skills · cf1d86a151](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/literature-review/SKILL.md) | [MIT](packs/reading/literature-review/LICENSE) |
+| [K-Dense · 科研方法示意图](packs/reading/scientific-schematics/SKILL.md) | [K-Dense-AI/scientific-agent-skills · cf1d86a151](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-schematics/SKILL.md) | [MIT](packs/reading/scientific-schematics/LICENSE) |
+| [K-Dense · 成对数据可视化](packs/reading/scientific-visualization/SKILL.md) | [K-Dense-AI/scientific-agent-skills · cf1d86a151](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-visualization/SKILL.md) | [MIT](packs/reading/scientific-visualization/LICENSE) |
+| [Fabric · 提取长访谈中的观点](patterns/fabric-extract-wisdom/PROMPT.md) | [danielmiessler/Fabric · 7acd62d369](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/extract_wisdom/system.md) | [MIT](patterns/fabric-extract-wisdom/LICENSE) |
+| [Fabric · 视频转录稿摘要](patterns/fabric-summarize/PROMPT.md) | [danielmiessler/Fabric · 7acd62d369](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/summarize/system.md) | [MIT](patterns/fabric-summarize/LICENSE) |
+| [英文翻译与表达改进](patterns/chat-english-translator-and-improver/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L4) | [CC0 1.0](patterns/chat-english-translator-and-improver/LICENSE) |
+| [岗位模拟面试官](patterns/chat-job-interviewer/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L5-L7) | [CC0 1.0](patterns/chat-job-interviewer/LICENSE) |
+| [文本表格练习](patterns/chat-excel-sheet/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L9) | [CC0 1.0](patterns/chat-excel-sheet/LICENSE) |
+| [英语口语纠错陪练](patterns/chat-spoken-english-teacher-and-improver/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L11) | [CC0 1.0](patterns/chat-spoken-english-teacher-and-improver/LICENSE) |
+| [旅行向导 · 限定附近去处](patterns/chat-travel-guide/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L12) | [CC0 1.0](patterns/chat-travel-guide/LICENSE) |
+| [辩论者 · 分开陈述双方的论据](patterns/chat-debater/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L21) | [CC0 1.0](patterns/chat-debater/LICENSE) |
+| [数学教师 · 从错误解法入手](patterns/chat-math-teacher/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L32) | [CC0 1.0](patterns/chat-math-teacher/LICENSE) |
+| [AI 写作导师 · 先评再改](patterns/chat-ai-writing-tutor/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L33) | [CC0 1.0](patterns/chat-ai-writing-tutor/LICENSE) |
+| [期刊评阅 · 核对证据是否足够](patterns/chat-journal-reviewer/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L122) | [CC0 1.0](patterns/chat-journal-reviewer/LICENSE) |
+| [苏格拉底式逐句追问](patterns/chat-socratic-method/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L126) | [CC0 1.0](patterns/chat-socratic-method/LICENSE) |
+| [Midjourney 场景描述生成器](patterns/chat-midjourney-prompt-generator/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L193) | [CC0 1.0](patterns/chat-midjourney-prompt-generator/LICENSE) |
+| [Graphviz · 生成可编辑关系图](patterns/chat-diagram-generator/PROMPT.md) | [f/prompts.chat · 64bdd6e5c3](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L233) | [CC0 1.0](patterns/chat-diagram-generator/LICENSE) |
 
 [来源登记表](data/curated.json) 记录原文路径及 SHA-256。求是的 11 份 SKILL.md 保留原文，配套 original-texts.md 为本库添加的出处导航，出版物摘录请在原项目查阅。
 
 本轮收录的多模板文件只提取对应的完整提示词区块，原文链接标出起止行。完整角色文档保留原文件。中文案例由本库另写。
 
 Reddit 和 X 帖子保留链接。社区 Prompt 的中文案例由本库根据原帖方法编写，没有收录帖子全文。
+
+## 多帖讨论与原文
+
+[讨论与版本](data/fieldnotes.json) 记录本轮技能原文件、配套文档和校验值。packs/reading 只保留入口与选用的 Markdown 参考材料，未收录可执行脚本、插件环境或完整素材库。本库没有自动启用这些技能。中文案例、检查项和讨论摘要由本库编写。
+
+prompts.chat 的提示词数据按照[原仓库说明](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/README.md#-license)以 CC0 1.0 发布。每份 PROMPT.md 是对应 CSV 记录的完整 prompt 字段，保留字段内部换行与原文拼写，去掉 CSV 序列化符号。原文可能带示例问题，使用时请替换。具体行号和贡献者见 [FIELDNOTES.md](FIELDNOTES.md)。Fabric 提示词保留完整 system.md。

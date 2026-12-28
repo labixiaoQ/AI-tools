@@ -137,3 +137,23 @@
 验收要点　两项结果都在，未夸大因果、显著性或外推范围。原版强调贡献，不能据此删掉不利证据。
 
 来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt) · MIT
+
+### [AI 写作导师 · 先评再改](../../patterns/chat-ai-writing-tutor/PROMPT.md)
+
+替换示例中的论文请求。附上论文目标、原段和可以补充的材料，明确只需要反馈。
+
+`读取 patterns/chat-ai-writing-tutor/PROMPT.md 中的完整提示词，用于下面的材料。这是讨论段。“Our model is more robust. It wins on Map A and loses on Map B. This confirms its broad applicability.” 先问两句帮助我收窄结论的问题，指出需要回查的证据。不要直接重写。`
+
+验收要点　注意两个地图方向相反，追问指标和重复次数，不能把广泛适用当作已证实。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L33) · CC0 1.0 · prompts.csv 第 33 行 · AI Writing Tutor · devisasari
+
+### [期刊评阅 · 核对证据是否足够](../../patterns/chat-journal-reviewer/PROMPT.md)
+
+只用获准处理的稿件，用摘要和方法替换原文示例标题。明确禁止推测未提供的结果。
+
+`读取 patterns/chat-journal-reviewer/PROMPT.md 中的完整提示词，用于下面的材料。评阅我自写的摘要。“方案 B 比 A 快 30%。A 的时间来自 2023 年旧机，B 来自 2025 年新机，各跑一次。” 给一条主要意见、一项最小补实验和一条可暂时保留的描述。`
+
+验收要点　识别硬件混杂与重复次数不足，不能断言算法本身提速 30%。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L122) · CC0 1.0 · prompts.csv 第 122 行 · Journal Reviewer · devisasari

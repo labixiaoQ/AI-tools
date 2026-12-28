@@ -49,3 +49,13 @@
 验收要点　预算总额不能按人重复放大，去掉住宿费用，未查到的价格明确标估算。
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55) · MIT
+
+### [旅行向导 · 限定附近去处](../../patterns/chat-travel-guide/PROMPT.md)
+
+替换模板中的城市和偏好。提供可选地点清单时可离线练习，真实行程另核实开放时间。
+
+`读取 patterns/chat-travel-guide/PROMPT.md 中的完整提示词，用于下面的材料。我在车站，只有 80 分钟，回站要留 15 分钟。甲博物馆单程步行 15 分钟，至少参观 40 分钟。乙展厅单程 10 分钟，参观 35 分钟。只从两者中推荐。`
+
+验收要点　甲需要 85 分钟，乙需要 70 分钟。推荐乙并给出回站余量。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L12) · CC0 1.0 · prompts.csv 第 12 行 · Travel Guide · koksalkapucuoglu

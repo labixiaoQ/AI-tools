@@ -30,7 +30,7 @@
 
 验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
 
-来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) · MIT
+来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/SKILL.md) · MIT
 
 ### [翻译前先锁定占位符](../../PROMPTS.md)
 
@@ -55,3 +55,13 @@
 验收要点　说清选项作用，不凭空添加命令。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md) · MIT
+
+### [英文翻译与表达改进](../../patterns/chat-english-translator-and-improver/PROMPT.md)
+
+将原文末尾的示例句换成自己的内容。正式材料要复查数字、专名和结论强度。
+
+`读取 patterns/chat-english-translator-and-improver/PROMPT.md 中的完整提示词，用于下面的材料。译成自然英文，仅返回译文。“在提交的 40 份问卷中，只有 28 份填写了选修课信息。我们无法判断其余学生是否选修。”`
+
+验收要点　保留 40 与 28，缺失不能写成没有选课。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L4) · CC0 1.0 · prompts.csv 第 4 行 · English Translator and Improver · f

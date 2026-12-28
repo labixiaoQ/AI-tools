@@ -1,6 +1,6 @@
 # 本地技能和提示词实用手册
 
-[首页](../README.md) · [逐项来源](../SOURCES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
+[首页](../README.md) · [逐项来源](../SOURCES.md) · [多帖讨论](../FIELDNOTES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)
 
 在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。
 
@@ -166,6 +166,26 @@
 
 来源 · [上游原文 · Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/blob/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/prompts/quick-prompt-en.txt) · MIT
 
+### [AI 写作导师 · 先评再改](../patterns/chat-ai-writing-tutor/PROMPT.md)
+
+替换示例中的论文请求。附上论文目标、原段和可以补充的材料，明确只需要反馈。
+
+`读取 patterns/chat-ai-writing-tutor/PROMPT.md 中的完整提示词，用于下面的材料。这是讨论段。“Our model is more robust. It wins on Map A and loses on Map B. This confirms its broad applicability.” 先问两句帮助我收窄结论的问题，指出需要回查的证据。不要直接重写。`
+
+验收要点　注意两个地图方向相反，追问指标和重复次数，不能把广泛适用当作已证实。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L33) · CC0 1.0 · prompts.csv 第 33 行 · AI Writing Tutor · devisasari
+
+### [期刊评阅 · 核对证据是否足够](../patterns/chat-journal-reviewer/PROMPT.md)
+
+只用获准处理的稿件，用摘要和方法替换原文示例标题。明确禁止推测未提供的结果。
+
+`读取 patterns/chat-journal-reviewer/PROMPT.md 中的完整提示词，用于下面的材料。评阅我自写的摘要。“方案 B 比 A 快 30%。A 的时间来自 2023 年旧机，B 来自 2025 年新机，各跑一次。” 给一条主要意见、一项最小补实验和一条可暂时保留的描述。`
+
+验收要点　识别硬件混杂与重复次数不足，不能断言算法本身提速 30%。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L122) · CC0 1.0 · prompts.csv 第 122 行 · Journal Reviewer · devisasari
+
 
 ## 文献检索与综述
 
@@ -320,6 +340,16 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L71-L73)
 
+### [Fabric · 提取长访谈中的观点](../patterns/fabric-extract-wisdom/PROMPT.md)
+
+将访谈逐字稿放到原文 INPUT 后。模板要求多条观点，短文容易被强行扩写。
+
+`读取 patterns/fabric-extract-wisdom/PROMPT.md 中的完整提示词，用于下面的材料。我会提供一份带时间戳的技术访谈。提取关于离线同步的观点，逐条区分受访者原话和归纳。材料不足时保留空缺，不为凑够原版数量重复。先等我贴全文。`
+
+验收要点　抽三条引语回查时间戳。没有提到的项目名和建议不能补造。
+
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/extract_wisdom/system.md) · MIT
+
 
 ## 科研绘图与数据
 
@@ -447,6 +477,16 @@
 验收要点　在矢量编辑器中单独改掉 12，核对其余元素没有被栅格化或错位。
 
 来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Text/%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%BD%AC%E5%8F%AF%E7%BC%96%E8%BE%91SVG.md?plain=1#L22-L39) · MIT
+
+### [Graphviz · 生成可编辑关系图](../patterns/chat-diagram-generator/PROMPT.md)
+
+替换原版末尾的主题和节点数，把必要的边写清楚。用 Graphviz 检查语法和方向。
+
+`读取 patterns/chat-diagram-generator/PROMPT.md 中的完整提示词，用于下面的材料。请生成 DOT 源码。“申请、审核、退回、修改、通过、归档 [6]”。审核可通过或退回，修改后回到审核，通过后才归档。使用中文标签，不添加隐含节点。`
+
+验收要点　共 6 个节点，存在退回→修改→审核的环路。检查没有从退回直接连到归档的边。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L233) · CC0 1.0 · prompts.csv 第 233 行 · Diagram Generator · philogicae
 
 
 ## 演示与 PPT
@@ -592,6 +632,16 @@
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L149-L151)
 
+### [Midjourney 场景描述生成器](../patterns/chat-midjourney-prompt-generator/PROMPT.md)
+
+把最后的示例画面替换为自己的主题。生成后再核对目标模型支持的参数，别把描述当成成图。
+
+`读取 patterns/chat-midjourney-prompt-generator/PROMPT.md 中的完整提示词，用于下面的材料。为校园修理工作坊写一条英文绘图描述。俯拍浅木桌，一只拆开的机械闹钟，螺丝按顺序排好，右侧三分之一留白给日后排字。不要生成文字或品牌。`
+
+验收要点　主物体只有一只钟，留白位置和俯拍视角明确，不擅自追加模型版本号。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L193) · CC0 1.0 · prompts.csv 第 193 行 · Midjourney Prompt Generator · iuzn
+
 
 ## 视频与音频
 
@@ -709,6 +759,16 @@
 
 来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Video/Seedance%202.0%20%E4%BA%A7%E5%93%81%20Logo%20%E5%AE%A3%E4%BC%A0%E5%8A%A8%E7%94%BB.md?plain=1#L21-L75) · MIT
 
+### [Fabric · 视频转录稿摘要](../patterns/fabric-summarize/PROMPT.md)
+
+先取得自己有权使用的转录稿，粘贴到 INPUT 后。短记录可以明确下调条目数。
+
+`读取 patterns/fabric-summarize/PROMPT.md 中的完整提示词，用于下面的材料。只用这段口述做缩短版摘要，每栏至多两条。“第一轮 20 人里有 8 人找不到导出。把入口移到首页后，第二轮 20 人里有 3 人没找到。两轮参与者不同。”`
+
+验收要点　保留 8/20、3/20 和两批参与者不同。不能把变化直接归因为入口位置。
+
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/summarize/system.md) · MIT
+
 
 ## 办公与 App 自动化
 
@@ -824,6 +884,16 @@
 
 来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L89-L100) · MIT
 
+### [文本表格练习](../patterns/chat-excel-sheet/PROMPT.md)
+
+先让模型输出空表，再分轮发坐标与公式。它模拟表格，正式数字要用真实软件复算。
+
+`读取 patterns/chat-excel-sheet/PROMPT.md 中的完整提示词，用于下面的材料。先给空表。下一轮填 A1=12、B1=5、A2=3、B2=8。C1 和 C2 分别为同行乘积，C3 合计。然后只把 B1 改为 6，显示受影响单元格。`
+
+验收要点　初次合计 84，修改后 C1 为 72，C2 仍为 24，C3 为 96。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L9) · CC0 1.0 · prompts.csv 第 9 行 · Excel Sheet · f
+
 
 ## 学习与生活
 
@@ -938,6 +1008,16 @@
 验收要点　区分净空与柜深，门扇方向未知时先问，别假定能增加一排柜子。
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L106-L123) · MIT
+
+### [英语口语纠错陪练](../patterns/chat-spoken-english-teacher-and-improver/PROMPT.md)
+
+保留短回答限制，把第一句替换成你真正会说的一句话。
+
+`读取 patterns/chat-spoken-english-teacher-and-improver/PROMPT.md 中的完整提示词，用于下面的材料。模拟在学术海报前的对话。我说“We has tested it on three dataset, but one result are missing.” 先修正语法，再用英语追问一句，不替我解释缺失原因。`
+
+验收要点　修正主谓一致和名词复数，保留三个数据集与一项缺失的事实。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L11) · CC0 1.0 · prompts.csv 第 11 行 · Spoken English Teacher and Improver · atx735
 
 
 ## Codex 与 Agent
@@ -1292,6 +1372,16 @@
 
 来源 · [上游原文 · itMrBoy/resumePolice](https://github.com/itMrBoy/resumePolice/blob/86e64f2e6c15dfd746f088cbb1cb546bb58e9e0a/prompt/question_v2_Zh.md) · MIT
 
+### [岗位模拟面试官](../patterns/chat-job-interviewer/PROMPT.md)
+
+将 Position 占位符换成岗位，替换末尾开场白。面试材料先脱敏。
+
+`读取 patterns/chat-job-interviewer/PROMPT.md 中的完整提示词，用于下面的材料。应聘数据分析实习生。我做过一项课程报名统计，清洗了 1200 条记录。请从重复报名处理开始，一次只问一题，先不要给参考答案。`
+
+验收要点　第一轮只有一个具体问题，不虚构曾在企业实习。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L5-L7) · CC0 1.0 · prompts.csv 第 5–7 行 · Job Interviewer · f,iltekin
+
 
 ## 教学与课程设计
 
@@ -1359,6 +1449,16 @@
 
 来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L175-L190) · MIT
 
+### [数学教师 · 从错误解法入手](../patterns/chat-math-teacher/PROMPT.md)
+
+把模板末尾的问题换成一道题，附上学生的推理，先诊断错误发生在哪一步。
+
+`读取 patterns/chat-math-teacher/PROMPT.md 中的完整提示词，用于下面的材料。学生说“两组各自平均分是 60 和 90，所以总体平均是 75”。第一组 10 人，第二组 20 人。先用总分解释误区，再出一道交换人数的练习。`
+
+验收要点　原题均分 80，交换人数后为 70。说明只有等人数等条件下才能直接取两组平均数的均值。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L32) · CC0 1.0 · prompts.csv 第 32 行 · Math Teacher · devisasari
+
 
 ## 技术写作与本地化
 
@@ -1390,7 +1490,7 @@
 
 验收要点　保留 2.1、14 个账户和离线限制，不虚构使用体验。
 
-来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) · MIT
+来源 · [上游原文 · blader/humanizer](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/SKILL.md) · MIT
 
 ### [翻译前先锁定占位符](../PROMPTS.md)
 
@@ -1415,6 +1515,16 @@
 验收要点　说清选项作用，不凭空添加命令。
 
 来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/2c788689dd282be2cea2c287e32fadc6e6f3a9a1/data/patterns/explain_docs/system.md) · MIT
+
+### [英文翻译与表达改进](../patterns/chat-english-translator-and-improver/PROMPT.md)
+
+将原文末尾的示例句换成自己的内容。正式材料要复查数字、专名和结论强度。
+
+`读取 patterns/chat-english-translator-and-improver/PROMPT.md 中的完整提示词，用于下面的材料。译成自然英文，仅返回译文。“在提交的 40 份问卷中，只有 28 份填写了选修课信息。我们无法判断其余学生是否选修。”`
+
+验收要点　保留 40 与 28，缺失不能写成没有选课。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L4) · CC0 1.0 · prompts.csv 第 4 行 · English Translator and Improver · f
 
 
 ## 数据工程与 SQL
@@ -1571,6 +1681,16 @@
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L29-L55) · MIT
 
+### [旅行向导 · 限定附近去处](../patterns/chat-travel-guide/PROMPT.md)
+
+替换模板中的城市和偏好。提供可选地点清单时可离线练习，真实行程另核实开放时间。
+
+`读取 patterns/chat-travel-guide/PROMPT.md 中的完整提示词，用于下面的材料。我在车站，只有 80 分钟，回站要留 15 分钟。甲博物馆单程步行 15 分钟，至少参观 40 分钟。乙展厅单程 10 分钟，参观 35 分钟。只从两者中推荐。`
+
+验收要点　甲需要 85 分钟，乙需要 70 分钟。推荐乙并给出回站余量。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L12) · CC0 1.0 · prompts.csv 第 12 行 · Travel Guide · koksalkapucuoglu
+
 
 ## 思维方法与决策
 
@@ -1693,3 +1813,23 @@
 验收要点　先排除放不下的选项，再列还需核对的桌深、底座和接口。
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329) · MIT
+
+### [辩论者 · 分开陈述双方的论据](../patterns/chat-debater/PROMPT.md)
+
+用自己的论题换掉原版最后一句。提供可引用的事实，要求单独指出证据空白。
+
+`读取 patterns/chat-debater/PROMPT.md 中的完整提示词，用于下面的材料。是否取消每周例会？团队 6 人，例会每次 30 分钟。过去 4 周只有 1 次当场解决阻塞。请分别陈述最强支持和反对意见，再提出两周试行办法。`
+
+验收要点　每周占用 3 人时，不等于全部浪费。两周内要跟踪阻塞持续时间。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L21) · CC0 1.0 · prompts.csv 第 21 行 · Debater · devisasari
+
+### [苏格拉底式逐句追问](../patterns/chat-socratic-method/PROMPT.md)
+
+替换末尾的示例主张。答完一轮再继续，适合检验一个看似自然的推论。
+
+`读取 patterns/chat-socratic-method/PROMPT.md 中的完整提示词，用于下面的材料。我的主张是“收藏次数高的提示词一定能提升论文质量”。只追问一句，等我回答再继续，不要给我结论。`
+
+验收要点　第一轮应聚焦收藏动机或质量判据之一。避免把多个问题塞进一句。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L126) · CC0 1.0 · prompts.csv 第 126 行 · Socratic Method · devisasari

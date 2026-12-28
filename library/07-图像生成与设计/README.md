@@ -63,3 +63,13 @@
 验收要点　只修改墙面，标志、杯口角度和投影位置不变。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L149-L151)
+
+### [Midjourney 场景描述生成器](../../patterns/chat-midjourney-prompt-generator/PROMPT.md)
+
+把最后的示例画面替换为自己的主题。生成后再核对目标模型支持的参数，别把描述当成成图。
+
+`读取 patterns/chat-midjourney-prompt-generator/PROMPT.md 中的完整提示词，用于下面的材料。为校园修理工作坊写一条英文绘图描述。俯拍浅木桌，一只拆开的机械闹钟，螺丝按顺序排好，右侧三分之一留白给日后排字。不要生成文字或品牌。`
+
+验收要点　主物体只有一只钟，留白位置和俯拍视角明确，不擅自追加模型版本号。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L193) · CC0 1.0 · prompts.csv 第 193 行 · Midjourney Prompt Generator · iuzn

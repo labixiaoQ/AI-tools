@@ -2,9 +2,9 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、20 个按需 Skill、90 条提示词和 324 个外部条目（含 27 条社区 Prompt）。** 部分外部条目也有本地副本。
+**GitHub 版覆盖 21 个领域，包含 21 个项目 Skill、20 个按需 Skill、104 条提示词和 332 个外部条目（含 27 条社区 Prompt）。** 部分外部条目也有本地副本。
 
-[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [Reddit 与 X 的 46 个案例](GLOBAL.md) · [中文社区 70 个案例](COMMUNITY.md) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
+[**在线搜索与复制**](https://labixiaoq.github.io/AI-tools/) · [多帖讨论与可复制原文](FIELDNOTES.md) · [首轮海外 46 个案例](GLOBAL.md) · [中文社区 70 个案例](COMMUNITY.md) · [逐项来源](SOURCES.md) · [GitHub 高星与推荐](POPULAR.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip) · [10 个完整案例](WORKFLOWS.md) · [按领域找用法](library/README.md) · [更多原始出处](UPSTREAM.md) · [第三方许可](THIRD_PARTY.md)
 
 每条卡片都能点「来源」回到原文。中文用法、试用任务和验收要点由本库编写。第三方原文、项目推荐与本库原创分别标注。
 
@@ -74,9 +74,21 @@ $shot-continuity 蓝色小球由左向右过桥，滚入纸盒。拆成12秒竖�
 $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致和漏跑的样本。
 ```
 
-## Reddit 与 X 的使用经验
+## 多帖讨论与可复制原文
 
-[查看全部 46 个案例](https://labixiaoq.github.io/AI-tools/?via=world) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer) · [阅读原帖与用法](GLOBAL.md)
+[查看 29 项原文](https://labixiaoq.github.io/AI-tools/?via=field) · [多处推荐或试用](https://labixiaoq.github.io/AI-tools/?via=repeat) · [只看含用户试用结果的 14 项](https://labixiaoq.github.io/AI-tools/?via=results) · [逐项核对来源](FIELDNOTES.md)
+
+本轮新增 22 个条目，另给 7 项补充资料。每张卡片都能复制原文。点「用法与反馈」可单独复制中文任务或 Codex 调用。提示词的英文示例仍保留在原文里，请按任务替换。帖子中既有正面体验也有反例。多个链接可能来自同一作者或转载，不能当作独立推荐人数。
+
+- [论文改稿](https://labixiaoq.github.io/AI-tools/?via=field&group=1)　比较写作导师和论文评阅的侧重点。[Humanizer 的实际反馈](https://labixiaoq.github.io/AI-tools/?via=field&group=17) 也有改稿变差的例子。
+- [科研图](https://labixiaoq.github.io/AI-tools/?via=field&group=4) 与 [网页演示](https://labixiaoq.github.io/AI-tools/?via=field&group=6)　先看成图依赖、图表检查项和模板要求。
+- [调试与测试](https://labixiaoq.github.io/AI-tools/?via=field&group=11)　对照几种排错方式在同一组缺陷上的结果和时间成本。
+
+技能入口及部分配套文档存放在 `packs/reading`，供阅读和复制，未自动加载。原版入口中涉及的脚本、资源和插件不一定随附，网页提供固定版本的上游完整项目下载链接。使用前请核对权限与外部服务要求。
+
+## 首轮 Reddit 与 X 的使用经验
+
+[查看首轮 46 个案例](https://labixiaoq.github.io/AI-tools/?via=previous) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer) · [阅读原帖与用法](GLOBAL.md)
 
 覆盖 21 个领域，新增 16 个 Skill 和 27 条社区 Prompt，给 3 张已有卡片补上讨论和案例。社区 Prompt 的中文任务可直接复制，原帖单独链接。X 串文附公开展开页。用户实测只代表帖中描述的经验，部分评论推荐整个项目。这里没有给工具做效果排名。
 
@@ -94,7 +106,7 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 - [科研图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=4)、[流程图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=5) 和 [PPT](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=6) 分开选，先看交付物需要改字、改数据还是仅用于投影。
 - [求是的 11 个入口](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill) 仍可单独查看。所有按需 Skill 都在 `packs/` 下，复制网页案例即可从项目根目录读取。
 
-公开版的 41 个 Skill 中有 5 个原创工作流，90 条提示词中有 57 条中文原创模板。其余 69 份第三方原文按各自的 MIT 许可收录，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+公开版的 41 个 Skill 中有 5 个原创工作流，104 条提示词中有 57 条中文原创模板。其余 83 份第三方原文按 MIT 或 CC0 收录，另有 13 个外部技能附原版入口文件，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 
@@ -115,6 +127,7 @@ python3 .agents/skills/paired-run-audit/scripts/audit.py .agents/skills/paired-r
 - [第三方原文清单](data/curated.json) 记录来源版本、文件摘要、用法和案例。更新原文时请同步检查许可和配套文件，更新 [署名表](THIRD_PARTY.md)。
 - [GitHub 星标快照与推荐来源](data/github.json) 以仓库为单位。维护者登录 GitHub CLI 后，可运行 `python3 scripts/github_stats.py` 更新星标和归档状态，再重新生成页面。推荐记录需人工核实。普通浏览不请求 GitHub API。
 - [中文社区案例](data/community.json) 用条目名称关联外部用法、验收项与作者原帖。本库收录的原文案例仍在第三方登记表中维护。
+- [多帖记录](data/fieldnotes.json) 保存逐项讨论链接、反馈摘要和本地技能阅读包校验值。
 - [海外讨论与案例](data/social.json) 按条目标题关联原帖、出处类型、展开页、使用方法与验收要点。
 - [本轮更新清单](data/latest.json) 用技能目录名、上游提示词编号、原创模板标题和外部条目名称标记新增内容。新一轮可替换此清单，历史条目仍可搜索。
 - 生成器要求 Python 3.9 或更高版本，仅用标准库。修改数据后在根目录运行下面的命令。请直接修改源文件，生成的目录和页面会被覆盖。

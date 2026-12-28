@@ -65,3 +65,13 @@
 验收要点　提交格式与评分点明确，平均数为 24，中位数为 5。
 
 来源 · [上游原文 · Ronnie2025/ai-workflow-prompts-zh](https://github.com/Ronnie2025/ai-workflow-prompts-zh/blob/ddc9d9e82a8d349628124eef095519af1118ee07/prompts.md?plain=1#L175-L190) · MIT
+
+### [数学教师 · 从错误解法入手](../../patterns/chat-math-teacher/PROMPT.md)
+
+把模板末尾的问题换成一道题，附上学生的推理，先诊断错误发生在哪一步。
+
+`读取 patterns/chat-math-teacher/PROMPT.md 中的完整提示词，用于下面的材料。学生说“两组各自平均分是 60 和 90，所以总体平均是 75”。第一组 10 人，第二组 20 人。先用总分解释误区，再出一道交换人数的练习。`
+
+验收要点　原题均分 80，交换人数后为 70。说明只有等人数等条件下才能直接取两组平均数的均值。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L32) · CC0 1.0 · prompts.csv 第 32 行 · Math Teacher · devisasari

@@ -3,6 +3,7 @@ import argparse
 import hashlib
 from library import build_library, provenance, social_guide
 import github_stats
+import fieldnotes
 import csv
 import datetime
 import json
@@ -61,7 +62,7 @@ def catalogue(tools, cats):
     return "\n".join(lines) + "\n"
 
 
-COMMON_FILES = ["data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
+COMMON_FILES = ["scripts/fieldnotes.py", "data/fieldnotes.json", "data/social.json", "data/community.json", "reports/discovery.md", "data/trials.json", "reports/qiushi.md", "scripts/discover.py", "data/github.json", "scripts/github_stats.py", "data/curated.json", "UPSTREAM.md", "WORKFLOWS.md", "THIRD_PARTY.md", "data/latest.json", "reports/工具库第二轮.md",
                 ".agents/skills/paired-run-audit/assets/demo.csv",
                 ".agents/skills/paired-run-audit/scripts/audit.py"]
 
@@ -95,7 +96,7 @@ def community_guide(local,tools,cats):
 
 
 def portable_files():
-    files=[]
+    files=list(fieldnotes.archive_files())
     for item in json.loads(read("data/curated.json")):
         parent=(ROOT/item["path"]).parent
         files.append(item["path"])
@@ -120,6 +121,7 @@ def main():
     public = [i for i in local if i.get("upstream")]
     outputs["POPULAR.md"] = github_stats.report(github_stats.attach(tools + public))
     outputs["SOURCES.md"] = provenance(local,tools)
+    outputs["FIELDNOTES.md"] = fieldnotes.report(local+tools, cats)
     outputs["GLOBAL.md"] = social_guide(local+tools, cats)
     outputs["COMMUNITY.md"] = community_guide(local,tools,cats)
     audit = "experiments/skill-audit/"
@@ -207,6 +209,7 @@ def main():
         starter, pages = build_library(tools, cats, True)
         pages["POPULAR.md"] = github_stats.report(github_stats.attach(tools + [i for i in starter if i.get("upstream")]))
         pages["SOURCES.md"] = provenance(starter,tools)
+        pages["FIELDNOTES.md"] = fieldnotes.report(starter+tools, cats)
         pages["GLOBAL.md"] = social_guide(starter+tools, cats)
         pages["COMMUNITY.md"] = community_guide(starter,tools,cats)
         data = json.dumps(starter+tools, ensure_ascii=False, separators=(",",":")).replace("<",r"\u003c")

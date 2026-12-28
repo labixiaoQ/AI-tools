@@ -1,6 +1,6 @@
 # AI 工具与资源目录
 
-共 324 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
+共 332 条外部资源，按任务分类。点击名称查看原始来源。日期表示查阅页面的时间，不代表功能实测或最后发布日。
 
 [使用说明](README.md) · [逐项来源](SOURCES.md) · [中文提示词](PROMPTS.md) · [离线检索页](index.html)
 
@@ -136,6 +136,8 @@
 | [Academic Figure · 方法图](https://github.com/TingxiYu/academic-figure-skill/blob/1df9940dd01ac939f072b12fe28d6353b79b90f9/SKILL.md) | Skill | 把论文中的技术流程拆成图形元素与关系。 | 输入数据先去重，再按用户分训练集和测试集，归一化只拟合训练集。请先输出图的节点和边。 | 2026-12-28 |
 | [Matplotlib · 单栏小图](https://github.com/tvhahn/matplotlib-skill/blob/5ac8032ee55c028ab2a5ae420b4ac594d1354781/skills/matplotlib/SKILL.md) | Skill | 把统计图按论文最终印刷尺寸排版。 | 把三个任务的成功次数画在一张 85 mm 宽的图上。方法 A 为 7、11、9，B 为 8、10、12，每项各跑 15 次。标出每对差值，交付 Python 和 PDF。 | 2026-12-28 |
 | [Iris · 科研图色觉检查](https://github.com/JLSteenwyk/iris/blob/06a7b6da31a7da40974871f6b6a1f0f5c1f01048/skills/colorblind-friendly/SKILL.md) | Skill | 发现黑白打印或色觉差异下会混淆的曲线。 | 论文的两条曲线分别为红色实线与绿色实线，值为 A=[1,4,2]、B=[3,2,4]。在 80 mm 宽、白底下保留配色，增加线型与标记。检查灰度及三种色觉模拟，列出实际检查过的文件。 | 2026-12-28 |
+| [K-Dense · 科研方法示意图](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-schematics/SKILL.md) | Skill | 将方法段转成可核对的图形描述，避免混淆训练和推理。 | 训练阶段，两个编码器各读一种输入，共享分类头。推理时只用左支路。请给双栏方法图的节点、边、英文绘图提示和检查项，不调用外部服务。 | 2026-12-28 |
+| [K-Dense · 成对数据可视化](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-visualization/SKILL.md) | Skill | 展示同一对象前后的变化，避免总体均值掩盖退步。 | 四个对象 A、B、C、D 的前测为 4、8、6、5，后测为 7、7、8、5。请做 85 毫米宽的配对点图，保留编号、连线和单位“分”，黑白可读。 | 2026-12-28 |
 
 <a id="group-5"></a>
 
@@ -337,6 +339,11 @@
 | [Rust 编程陪练](https://github.com/Akvicor/code-tutor-skills/blob/66bc8566dd52e099a3431a2568a2d6cb768ced5e/rust-tutor/SKILL.md) | Skill | 通过短练习和进度记录学习 Rust。 | 我会 Python，刚学 Rust。用一段所有权转移失败的小程序让我先猜错误，只在我回答后展示修复。 | 2026-12-28 |
 | [Claude 到 Codex · 技能迁移清单](https://github.com/zuharz/ccode-to-codex/blob/51b96c318377cb9b51e767cfb6b593637b46c654/.codex/skills/migrate-to-codex/SKILL.md) | Skill | 先识别原技能依赖，再判断哪些行为能保留。 | 我的技能含 SKILL.md、相对路径读取的 rules.md 和一个 Claude 专用的保存钩子。列迁移映射、可能改变的行为、最小回归任务。不要写入全局配置。 | 2026-12-28 |
 | [把陌生代码讲成 HTML 导览](https://x.com/bcherny/status/2017742759218794768) | 社区 Prompt | 用一段调用路径解释项目结构，便于新人自查。 | 给新人做一个离线 HTML 导览。入口 app.py 调用 parse.py，再由 store.py 写入本地文件。解析失败会直接返回。画两条执行路径，标出新同事应该先读哪个文件。 | 2026-12-28 |
+| [Superpowers · 把规格写成实施计划](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md) | Skill | 把已定方案拆成小任务，写清改动位置和验证方式。 | 仓库有 src/export.py 和 tests/test_export.py。导出 CSV 时必须保留编号 0012，带逗号的姓名必须正确转义。拆出两个可单独验收的任务，只给计划，不改文件。 | 2026-12-28 |
+| [Superpowers · 从复现到根因](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) | Skill | 用证据区分故障发生点和症状出现点。 | 购物车原价 100。首次访问打九折为 90，刷新变 81，再刷新变 72.9。记录显示数据库每次写入折后价。区分展示层问题和持久化问题，给最小证伪办法。 | 2026-12-28 |
+| [Superpowers · 先写会失败的测试](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md) | Skill | 验证测试能发现已有缺陷，再做最小修改。 | 现有 Python 函数 def eligible(n): return n > 10。规则是满 10 件可用券。先补 pytest 边界用例并确认失败，再做最小修改，最后复查 9、10、11。 | 2026-12-28 |
+| [Matt Pocock · 诊断间歇故障](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/diagnosing-bugs/SKILL.md) | Skill | 先建立可重复观测的失败信号，缩小排错范围。 | 导入 100 行总成功，1000 行约五次失败一次。失败总在 30 秒左右，日志最后一条为 waiting for worker。先设计最小诊断循环，区分队列拥塞、固定超时和输入异常。 | 2026-12-28 |
+| [Matt Pocock · 按行为逐项测试](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/tdd/SKILL.md) | Skill | 从对外可见的行为选择测试，减少对内部实现的绑定。 | 为图书续借接口设计测试。已预约的书拒绝续借，失败后到期日不变。第一轮只写一条调用公开接口的测试，别检查私有函数调用次数。 | 2026-12-28 |
 
 <a id="group-12"></a>
 
@@ -355,6 +362,7 @@
 | [用户访谈教学](https://github.com/lifafa0616/yinxi-user-research-skills/blob/67ef831608190703c814188e602548009c893d8e/Skill/yinxi-user-research/yinxi-user-research-interview/SKILL.md) | Skill | 围绕真实行为组织追问，把推测留给后续核实。 | 用户说“这个导出太麻烦了”。帮我准备五个不诱导对方的追问，从最近一次操作开始。 | 2026-12-28 |
 | [假设地图](https://github.com/deanpeters/Product-Manager-Skills/blob/222e27f4101d38146583874a92720593679dd809/plugins/pm-discover/skills/assumption-mapping/SKILL.md) | Skill | 按影响和证据强度筛选产品假设。 | 我们想上线批量审批。仅两名管理员提过需求，但预计工程要三周。列出需求、权限和采用率风险。 | 2026-12-28 |
 | [Clarity · 从回放定位卡点](https://github.com/BayramAnnakov/clarity-session-review/blob/0e38712f0e316a45d3153269208ee0d67e50bf89/SKILL.md) | Skill | 把界面回放中的可见行为与原因推测分开。 | 演示记录 A 在付款页点了三次返回，B 点优惠码区域没有响应，C 提交后离开。找出最该复看的片段，列出验证原因需要的事件，不读取线上账号。 | 2026-12-28 |
+| [Superpowers · 先定产品边界](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) | Skill | 用小步提问把模糊需求变成可讨论的设计。 | 实验室说要“开放预约”，但外部用户不能看到成员姓名。现有预约按整天计。先问一个决定访问边界的问题，等确认后再给两种方案。先不写文件。 | 2026-12-28 |
 
 <a id="group-13"></a>
 

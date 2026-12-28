@@ -113,3 +113,13 @@
 验收要点　区分净空与柜深，门扇方向未知时先问，别假定能增加一排柜子。
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L106-L123) · MIT
+
+### [英语口语纠错陪练](../../patterns/chat-spoken-english-teacher-and-improver/PROMPT.md)
+
+保留短回答限制，把第一句替换成你真正会说的一句话。
+
+`读取 patterns/chat-spoken-english-teacher-and-improver/PROMPT.md 中的完整提示词，用于下面的材料。模拟在学术海报前的对话。我说“We has tested it on three dataset, but one result are missing.” 先修正语法，再用英语追问一句，不替我解释缺失原因。`
+
+验收要点　修正主谓一致和名词复数，保留三个数据集与一项缺失的事实。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L11) · CC0 1.0 · prompts.csv 第 11 行 · Spoken English Teacher and Improver · atx735

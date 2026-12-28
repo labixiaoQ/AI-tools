@@ -81,6 +81,12 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 #body .discussion{color:inherit;font-size:inherit}
 #body .discussion a{font-size:14px}
 [data-type="社区 Prompt"] .tag{background:#fff0d9;color:#924e1b}
+.post{padding:11px 0;border-bottom:1px solid var(--edge);font-size:14px}
+.post a{margin-right:12px;font-weight:600;font-size:13px}
+.post div{margin-top:4px}.fieldnotes{margin:15px 0}
+.fieldinfo{font-size:12px;color:#176147;margin-top:9px;font-weight:600}
+#body #direct{background:var(--green);color:white}
+#body #direct:hover{background:#103f36}
 </style>
 </head>
 <body>
@@ -93,10 +99,10 @@ dialog::backdrop{background:#122e28a6}dialog h2{margin:0;font-size:21px}dialog .
 <section><div id="types" role="group" aria-label="按类型筛选"><button id="latest" aria-pressed="false">本轮新增</button></div>
 <div id="signals" role="group" aria-label="按仓库与社区出处筛选">
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
-<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="world">Reddit 和 X 全部</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
-<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择 Reddit 或 X 可查看讨论和中文案例。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
+<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择「多帖讨论」可复制原文、查看用户反馈。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
 <div class="row"><h2 id="heading" aria-live="polite"></h2><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>没有符合这些条件的资源。试试减少关键词或清除筛选。</div></section></main>
 <footer class="wrap">外部条目按公开资料整理，未逐项试用。使用前请核对费用、许可、数据去向与所需权限。</footer>
@@ -154,14 +160,18 @@ function discussion(i,full=false){
 function accepts(i,via){
   switch(via){
     case '':return true;
-    case 'world':return !!i.social;
-    case 'reddit':return i.social?.platform==='Reddit';
-    case 'x':return i.social?.platform==='X';
-    case 'peer':return ['用户推荐','用户实测'].includes(i.social?.tag);
+    case 'field':return !!i.posts;
+    case 'results':return i.observed;
+    case 'repeat':return i.repeat;
+    case 'previous':return !!i.social;
+    case 'world':return !!(i.posts||i.social);
+    case 'reddit':return i.social?.platform==='Reddit'||i.posts?.some(p=>p.label.startsWith('Reddit'));
+    case 'x':return i.social?.platform==='X'||i.posts?.some(p=>p.label.startsWith('X ·'));
+    case 'peer':return ['用户推荐','用户实测'].includes(i.social?.tag)||i.posts?.some(p=>['推荐','实测'].includes(p.tag));
     case 'self':return i.social?.tag==='作者自荐';
     case 'roundcn':return i.community;
     case 'cn':return i.community&&i.refs?.length;
-    case 'any':return i.refs?.length||!!i.social;
+    case 'any':return i.refs?.length||!!(i.posts||i.social);
     default:return i.refs?.some(r=>r[0]===sources[via]);
   }
 }
@@ -182,7 +192,47 @@ function addEvidence(body,i){
   }
   body.append(refs);
 }
-function guide(i){
+function fieldPanel(i){
+  const note=el('div','','fieldnotes');
+  note.append(el('h4','社区讨论与试用反馈'),el('small','反馈来自原帖，可能使用不同版本。转载和同一作者的帖子不能用来推算推荐人数。'));
+  for(const p of i.posts){
+    const row=el('div','','post');
+    for(const [label,url] of [[p.label+' · '+p.tag,p.url],['展开页',p.reader]]){
+      if(!url)continue;
+      const a=el('a',label+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';row.append(a);
+    }
+    row.append(el('div',p.note));note.append(row);
+  }
+  return note;
+}
+function fieldGuide(i){
+  const file=i.entryFile||i.url, skill=!!(i.entryFile||i.source), raw=i.entryText||i.source||i.copy;
+  detail(i.title,'');
+  const body=$('body'), source=sourceLink(i);
+  const original=button(skill?'复制 SKILL.md 原文':'复制提示词原文',()=>clip(raw,original));
+  original.id='direct';
+  const sample=button('复制中文案例',()=>clip(i.fieldSample,sample));sample.id='try';
+  const call=button('复制 Codex 调用',()=>clip('读取 '+file+'，本次只参考其中的文字说明，不安装插件或运行配套脚本。'+i.fieldSample,call));
+  const toggle=el('details','');toggle.id='raw';
+  toggle.append(el('summary',skill?'查看 SKILL.md 原文':'查看提示词原文'),el('pre',raw));
+  body.append(original,sample,call,toggle,source,el('small','本地文件　'+file));
+  if(i.locator)body.append(el('small',i.locator));
+  if(skill){
+    const zip=el('a','下载上游完整项目 ZIP ↗');
+    zip.href=i.sourceUrl.replace(/\/blob\/([a-f0-9]{40})\/.+$/,'/archive/$1.zip');
+    zip.target='_blank';zip.rel='noopener noreferrer';
+    body.append(el('small','本地保留 MIT 许可的入口文件。部分文档链接、脚本与素材需使用完整项目。'),zip);
+  }else body.append(el('small','原文许可　'+i.origin.split(' · ').at(-1)));
+  body.append(el('h4','使用方法'),el('div',i.fieldMethod),el('h4','中文案例 · 本库编写'),el('pre',i.fieldSample),
+    el('h4','验收要点'),el('div',i.fieldCheck),fieldPanel(i));
+  if(i.social)body.append(discussion(i,true));
+  if(i.source){
+    const prev=button('查看原有用法与案例',()=>guide(i,true));
+    body.append(prev);
+  }
+}
+function guide(i,previous=false){
+  if(i.posts&&!previous){fieldGuide(i);return}
   if(!i.copy){
     detail(i.title,'',i.tip,i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务');
     const body=$('body');
@@ -245,6 +295,8 @@ async function clip(value,target){
 }
 $('close').onclick=()=>$('dialog').close();
 $('help').onclick=()=>detail('如何使用这本手册',[
+  '「多处推荐或试用」只保留至少两处推荐或用户试用反馈，包含负面评价，排除单纯转载和清单。',
+  '选择「多帖讨论 · 可复制原文」查看有多处材料的工具。「含用户试用结果」包括失败和负面反馈。复制原文会保留英文占位符和示例。复制 Codex 调用需要先打开本库目录。',
   '在来源筛选中选择 Reddit 或 X，点击讨论链接查看原帖。社区 Prompt 可以复制中文案例。中文案例均由本库编写，用户实测指帖子里的经历。',
   '「中文社区推荐与收录」只筛选中文补查中有可追溯中文荐文或清单的仓库。作者自己的介绍单列。每个新案例都有原文件和验收要点。',
   '求是 Skill 在「思维方法与决策」中。按需 Skill 保存在 packs 文件夹，复制案例后在项目中读取对应文件，不会全局生效。',
@@ -272,8 +324,9 @@ function card(i){
   box.append(meta,el('h3',i.title),el('p',i.what.length>69?i.what.slice(0,68)+'…':i.what));
   if(i.source)box.append(el('code',i.optional||i.call.split(' ')[0],'cmd'));
 
-  if(i.tip&&!i.community&&!i.social)box.append(el('p',i.tip,'tip'));
+  if(i.tip&&!i.community&&!i.social&&!i.posts)box.append(el('p',i.tip,'tip'));
   box.append(sourceLink(i));
+  if(i.posts)box.append(el('div','原文可复制 · '+i.posts.length+' 处材料'+(i.observed?' · 含试用结果':''),'fieldinfo'));
   if(i.social)box.append(discussion(i));
   if(i.repo){
     const line=el('div','','signal'),star=el('a','★ '+i.stars.toLocaleString('en-US'));
@@ -291,7 +344,9 @@ function card(i){
     }
   }
   const foot=el('div','','foot');
-  if(i.copy){
+  if(i.posts){
+    foot.append(button('用法与反馈',()=>guide(i)),button('复制原文',()=>clip(i.entryText||i.source||i.copy)));
+  }else if(i.copy){
     foot.append(button('用法与案例',()=>guide(i)),
                 button(i.source?'复制调用示例':'复制提示词',()=>clip(i.copy)));
   }else{
@@ -331,7 +386,7 @@ for(const id of ['stars','via']){
 let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
 $('rank').onclick=()=>{byStars=!byStars;render()};
 const methodTerms={'contradiction-analysis':' 矛盾论 主要矛盾','practice-cognition':' 实践论','investigation-first':' 反对本本主义'};
-const index=items.map(({audit,paired,...i})=>normal(Object.values(i).join(' ')+(i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+(i.community&&i.refs?.length?' 中文社区推荐 收录':'')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
+const index=items.map(({audit,paired,entryText,posts,...i})=>normal(Object.values(i).join(' ')+(posts?' '+posts.map(p=>[p.label,p.note,p.tag].join(' ')).join(' '):'')+(i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+(i.community&&i.refs?.length?' 中文社区推荐 收录':'')+(i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':'')));
 function render(){
   [...$('cats').children].forEach((b,n)=>b.setAttribute('aria-pressed',cats[n]===cat));
   $('latest').setAttribute('aria-pressed',recentOnly);
@@ -360,6 +415,7 @@ function render(){
   $('heading').textContent=recentOnly?(cat===cats[0]?'本轮新增':cat+' · 新增'):cat;$('heading').append(el('span',hits.length+' 条'));
   $('empty').hidden=hits.length>0;
   if((min||via||byStars||recentOnly)&&hits.some(i=>i.repo))$('heading').append(el('span',new Set(hits.map(i=>i.repo).filter(Boolean)).size+' 个仓库'));
+  if(['field','repeat','results'].includes(via)&&!byStars)hits.sort((a,b)=>Number(b.repeat)-Number(a.repeat)||Number(b.observed)-Number(a.observed));
   if(byStars)hits.sort((a,b)=>(b.stars??-1)-(a.stars??-1));
   else if(terms[0])hits.sort((a,b)=>Number(normal(b.title).includes(terms[0]))-Number(normal(a.title).includes(terms[0])));
   $('grid').replaceChildren(...hits.map(card));

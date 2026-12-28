@@ -121,3 +121,23 @@
 验收要点　先排除放不下的选项，再列还需核对的桌深、底座和接口。
 
 来源 · [上游原文 · dalingdao/awesome-ai-prompts-zh](https://github.com/dalingdao/awesome-ai-prompts-zh/blob/15cd620ed93802ec8f5c8f82bb3e6de7961e7e77/life-assistant/README.md?plain=1#L306-L329) · MIT
+
+### [辩论者 · 分开陈述双方的论据](../../patterns/chat-debater/PROMPT.md)
+
+用自己的论题换掉原版最后一句。提供可引用的事实，要求单独指出证据空白。
+
+`读取 patterns/chat-debater/PROMPT.md 中的完整提示词，用于下面的材料。是否取消每周例会？团队 6 人，例会每次 30 分钟。过去 4 周只有 1 次当场解决阻塞。请分别陈述最强支持和反对意见，再提出两周试行办法。`
+
+验收要点　每周占用 3 人时，不等于全部浪费。两周内要跟踪阻塞持续时间。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L21) · CC0 1.0 · prompts.csv 第 21 行 · Debater · devisasari
+
+### [苏格拉底式逐句追问](../../patterns/chat-socratic-method/PROMPT.md)
+
+替换末尾的示例主张。答完一轮再继续，适合检验一个看似自然的推论。
+
+`读取 patterns/chat-socratic-method/PROMPT.md 中的完整提示词，用于下面的材料。我的主张是“收藏次数高的提示词一定能提升论文质量”。只追问一句，等我回答再继续，不要给我结论。`
+
+验收要点　第一轮应聚焦收藏动机或质量判据之一。避免把多个问题塞进一句。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L126) · CC0 1.0 · prompts.csv 第 126 行 · Socratic Method · devisasari

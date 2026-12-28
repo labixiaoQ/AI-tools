@@ -115,3 +115,13 @@
 验收要点　输出可交给视频生成器的提示词，保留轮廓、时长和镜头连续性。
 
 来源 · [上游原文 · op7418/guizang-s-prompt](https://github.com/op7418/guizang-s-prompt/blob/f6ced226627e7175120f19f6e278b592209ab72f/Video/Seedance%202.0%20%E4%BA%A7%E5%93%81%20Logo%20%E5%AE%A3%E4%BC%A0%E5%8A%A8%E7%94%BB.md?plain=1#L21-L75) · MIT
+
+### [Fabric · 视频转录稿摘要](../../patterns/fabric-summarize/PROMPT.md)
+
+先取得自己有权使用的转录稿，粘贴到 INPUT 后。短记录可以明确下调条目数。
+
+`读取 patterns/fabric-summarize/PROMPT.md 中的完整提示词，用于下面的材料。只用这段口述做缩短版摘要，每栏至多两条。“第一轮 20 人里有 8 人找不到导出。把入口移到首页后，第二轮 20 人里有 3 人没找到。两轮参与者不同。”`
+
+验收要点　保留 8/20、3/20 和两批参与者不同。不能把变化直接归因为入口位置。
+
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/summarize/system.md) · MIT

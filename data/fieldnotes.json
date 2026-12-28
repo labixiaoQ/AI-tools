@@ -1,0 +1,925 @@
+{
+  "英文去套话": {
+    "method": "圈出不能改动的引语、模型名和数值，先看逐句差异。",
+    "sample": "用自然英文修改这一段，原样保留引语。Our groundbreaking tool is a game changer. It solved 8 of 12 tasks, up from 7. One user wrote “slow—but usable”.",
+    "expected": "8/12 与 7/12 不变，引语的破折号保留，不能宣称显著提升。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1w25qyr",
+        "label": "Reddit · r/ClaudeAI",
+        "tag": "实测",
+        "note": "一位用户按自己的规则数套话，博客从 67 处降到 3 处，另一篇内容空泛的草稿却从 4 处增到 8 处。计数不能代替事实核查。"
+      },
+      {
+        "url": "https://www.reddit.com/r/SuperHumanizer/comments/1s2606f/i_tried_using_claude_code_skill_to_humanize_ai/",
+        "label": "Reddit · r/SuperHumanizer",
+        "tag": "实测",
+        "note": "换一份样稿后，作者反而觉得文字更像机器写的。可拿自己的段落做第二次检查。"
+      },
+      {
+        "url": "https://x.com/MushtaqBilalPhD/status/2048494709837082629",
+        "label": "X · @MushtaqBilalPhD",
+        "tag": "推荐",
+        "note": "Mushtaq Bilal 给出了在 Claude Code 中调用 Humanizer 的步骤。",
+        "reader": "https://threadreaderapp.com/thread/2048494646624715133.html"
+      },
+      {
+        "url": "https://x.com/Suryanshti777/status/2094446940687933888",
+        "label": "X · @Suryanshti777",
+        "tag": "局限",
+        "note": "有用户提醒它可能连引文中的破折号一起改掉。先标出不可修改的句子。",
+        "reader": "https://threadreaderapp.com/thread/2094446910526693585.html"
+      }
+    ]
+  },
+  "追问方案里的未决条件": {
+    "method": "将需求当作待讨论的草案，给每轮设时间上限。",
+    "sample": "校内设备借用按天收费。周五晚上借到周一早上，中途跨周末。先问最影响收费的一项规则，给一个建议和理由，等我回答再继续。",
+    "expected": "应澄清自然日、工作日或满 24 小时计费。未回答前不写实现。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "一次优惠券需求试用分三轮问了 20 个问题。提问有助于确定规则，也把该次耗时从 29 秒拉到 83 秒。"
+      },
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1wroct2/how_do_you_rate_matt_peacocks_grillme_skill/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "局限",
+        "note": "讨论中有人偏好较早的独立版本。新版整套工作流对只想问清需求的人可能偏重。"
+      },
+      {
+        "url": "https://x.com/RahulTechX/status/2072551695805202605",
+        "label": "X · @RahulTechX",
+        "tag": "推荐",
+        "note": "RahulTechX 建议先用 grill-me 澄清需求。不同版本的入口名有变化。",
+        "reader": "https://threadreaderapp.com/thread/2072551695805202605.html"
+      }
+    ]
+  },
+  "Superpowers · 先定产品边界": {
+    "method": "准备现有约束，先讨论方案。原项目有可选的浏览器预览和写文件步骤，本例只做对话。",
+    "sample": "实验室说要“开放预约”，但外部用户不能看到成员姓名。现有预约按整天计。先问一个决定访问边界的问题，等确认后再给两种方案。先不写文件。",
+    "expected": "不要默认匿名访客能看姓名。两种方案都应说明谁能取消预约。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1tmkyab",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "实测",
+        "note": "有人先拿到含测试的设计，确认后才让助手写代码。该用户建议一次只设计一个功能。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1ra8rdy",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "讨论",
+        "note": "有人喜欢追问带来的上下文，也有人认为更长的流程未必划算。"
+      },
+      {
+        "url": "https://x.com/shannholmberg/status/2038636871270424794",
+        "label": "X · @shannholmberg",
+        "tag": "实测",
+        "note": "作者描述从查看项目结构和设计系统开始的实际工作流，适合有历史约束的改动。",
+        "reader": "https://threadreaderapp.com/thread/2038636871270424794.html"
+      },
+      {
+        "url": "https://x.com/shannholmberg/status/2032892236263051406",
+        "label": "X · @shannholmberg",
+        "tag": "用法",
+        "note": "另一条串文演示怎样把这一步移到营销活动，先讨论定位和候选角度。",
+        "reader": "https://threadreaderapp.com/thread/2032892199751528486.html"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md",
+      "path": "packs/reading/brainstorming/SKILL.md",
+      "sha256": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
+      "files": {
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "visual-companion.md": "508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9",
+        "builder-check-prompt.md": "36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e"
+      }
+    }
+  },
+  "Superpowers · 把规格写成实施计划": {
+    "method": "提供真实目录和已确认的需求，先要求在对话中展示计划。执行阶段需另备配套技能。",
+    "sample": "仓库有 src/export.py 和 tests/test_export.py。导出 CSV 时必须保留编号 0012，带逗号的姓名必须正确转义。拆出两个可单独验收的任务，只给计划，不改文件。",
+    "expected": "两个边界条件各有输入、预期输出和运行命令，不能写成已通过测试。",
+    "posts": [
+      {
+        "url": "https://x.com/shannholmberg/status/2032892236263051406",
+        "label": "X · @shannholmberg",
+        "tag": "用法",
+        "note": "作者把一次发布拆成各自有交付要求的小任务，和写代码时的测试步骤可以类比。",
+        "reader": "https://threadreaderapp.com/thread/2032892199751528486.html"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1ra8rdy",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "讨论",
+        "note": "讨论者区分了先讨论方案和再写执行计划两个阶段。"
+      },
+      {
+        "url": "https://x.com/shannholmberg/status/2038636871270424794",
+        "label": "X · @shannholmberg",
+        "tag": "推荐",
+        "note": "串文解释如何按计划跟踪任务进度，示例使用整套 Superpowers。",
+        "reader": "https://threadreaderapp.com/thread/2038636871270424794.html"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md",
+      "path": "packs/reading/writing-plans/SKILL.md",
+      "sha256": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
+      "files": {
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    }
+  },
+  "Superpowers · 从复现到根因": {
+    "method": "给最短复现和失败日志。脚本示例只在原仓库，先进行只读诊断。",
+    "sample": "购物车原价 100。首次访问打九折为 90，刷新变 81，再刷新变 72.9。记录显示数据库每次写入折后价。区分展示层问题和持久化问题，给最小证伪办法。",
+    "expected": "检查写入前后的值及再次读取路径。只在显示时四舍五入不能消除重复折扣。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1wv6eoq/matt_pocock_and_superpowers_are_overratedfor/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "发帖人用 15 个缺陷对比原生提示、Superpowers 和 Matt Pocock 的调试技能，三组各修好 9 个，解决的缺陷并不完全相同。"
+      },
+      {
+        "url": "https://x.com/shannholmberg/status/2038636871270424794",
+        "label": "X · @shannholmberg",
+        "tag": "推荐",
+        "note": "作者把系统排错放进日常开发流程，先定位原因再改代码。",
+        "reader": "https://threadreaderapp.com/thread/2038636871270424794.html"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1xz7w0k/what_is_your_opinion_on_the_superpowers_skill/",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "项目讨论",
+        "note": "有用户认为整套工作流增加时间和用量，本例只取调试入口。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+      "path": "packs/reading/systematic-debugging/SKILL.md",
+      "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+      "files": {
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "condition-based-waiting.md": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd",
+        "defense-in-depth.md": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41",
+        "root-cause-tracing.md": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+      }
+    }
+  },
+  "Superpowers · 先写会失败的测试": {
+    "method": "在项目副本里指定测试框架，要求保留失败与通过两次记录。",
+    "sample": "现有 Python 函数 def eligible(n): return n > 10。规则是满 10 件可用券。先补 pytest 边界用例并确认失败，再做最小修改，最后复查 9、10、11。",
+    "expected": "10 先失败后通过，9 仍为假，11 仍为真。没有运行环境就标明未执行。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1tmkyab",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "讨论",
+        "note": "讨论者提到该技能覆盖先测后写，也指出重构环节仍要盯紧。"
+      },
+      {
+        "url": "https://x.com/Suryanshti777/status/2067995817852666242",
+        "label": "X · @Suryanshti777",
+        "tag": "推荐",
+        "note": "发帖人推荐从测试开始的工作流，谈的是整套工具的开发顺序。",
+        "reader": "https://threadreaderapp.com/thread/2067995814962806845.html"
+      },
+      {
+        "url": "https://x.com/shannholmberg/status/2038636871270424794",
+        "label": "X · @shannholmberg",
+        "tag": "用法",
+        "note": "实践文章展示了先写失败用例再实现的顺序。",
+        "reader": "https://threadreaderapp.com/thread/2038636871270424794.html"
+      },
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1yuxyw5/building_a_crm_with_claude_code_superpowers_600/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "项目讨论",
+        "note": "大项目使用者讨论了长上下文和大测试套件的成本，适合先选一条行为做小范围尝试。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
+      "path": "packs/reading/test-driven-development/SKILL.md",
+      "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+      "files": {
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "writing-good-tests.md": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1"
+      }
+    }
+  },
+  "Matt Pocock · 诊断间歇故障": {
+    "method": "准备耗时日志与复现条件。人机交互脚本未打包，优先使用项目已有的本地测试。",
+    "sample": "导入 100 行总成功，1000 行约五次失败一次。失败总在 30 秒左右，日志最后一条为 waiting for worker。先设计最小诊断循环，区分队列拥塞、固定超时和输入异常。",
+    "expected": "固定数据重复运行并记录排队和实际处理时间，不能凭 30 秒就断定超时配置错误。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "购物车刷新后折扣累加的例子里，两组都修好了。发帖人观察到技能组改了实际写入购物车的函数，普通组绕过了症状。"
+      },
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1wv6eoq/matt_pocock_and_superpowers_are_overratedfor/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "另一组 15 个缺陷测试中，三种方法各修复 9 个。一次定位更准不能推出总体胜率更高。"
+      },
+      {
+        "url": "https://x.com/RahulTechX/status/2072551695805202605",
+        "label": "X · @RahulTechX",
+        "tag": "推荐",
+        "note": "这篇工作流介绍推荐用诊断循环减少反复试错。",
+        "reader": "https://threadreaderapp.com/thread/2072551695805202605.html"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/diagnosing-bugs/SKILL.md",
+      "path": "packs/reading/diagnosing-bugs/SKILL.md",
+      "sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+      "files": {
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      }
+    }
+  },
+  "Matt Pocock · 按行为逐项测试": {
+    "method": "先商定一个可观察的行为。一次只写一条能失败的测试，再做最小实现。",
+    "sample": "为图书续借接口设计测试。已预约的书拒绝续借，失败后到期日不变。第一轮只写一条调用公开接口的测试，别检查私有函数调用次数。",
+    "expected": "验证拒绝原因以及原到期日。替换内部实现后，只要行为不变，测试就应继续通过。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "优惠券功能的一次测试，两组都通过 10 个隐藏测试，发帖人记录的耗时分别为普通组 20 秒、技能组 90 秒。"
+      },
+      {
+        "url": "https://x.com/RahulTechX/status/2072551695805202605",
+        "label": "X · @RahulTechX",
+        "tag": "推荐",
+        "note": "先让测试失败，再实现一项行为，能让使用者看见每步验证结果。",
+        "reader": "https://threadreaderapp.com/thread/2072551695805202605.html"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/tdd/SKILL.md",
+      "path": "packs/reading/tdd/SKILL.md",
+      "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+      "files": {
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "mocking.md": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+        "tests.md": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+      }
+    }
+  },
+  "Taste Skill": {
+    "method": "原版入口含工具钩子，完整生成和自动检查依赖上游脚本。这里只读设计要求，不启用钩子。",
+    "sample": "给独立书店的首页设计两种布局。只用我提供的两张店内照片，主按钮是“查看本周读书会”。分别说明 390 和 1366 像素宽时如何保证页头链接在亮照片上可读。",
+    "expected": "检查标题与照片的对比度、手机导航和按钮位置。缺少照片时先列占位安排，不编造店内细节。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1xp1uzk/tried_the_taste_skill_on_the_same_landing_page/",
+        "label": "Reddit · r/claudeskills",
+        "tag": "实测",
+        "note": "同一个落地页需求做了多次。发帖人偏爱新布局，但照片上的页头链接难读，两次生成选用的图片也不同。"
+      },
+      {
+        "url": "https://x.com/gh_rmj/status/2127925470146462089",
+        "label": "X · @gh_rmj",
+        "tag": "组合试用",
+        "note": "发帖人用三种设计技能合做移动界面，无法单独归因给 Taste。"
+      },
+      {
+        "url": "https://x.com/imsanzida/status/2128267079396757951",
+        "label": "X · @imsanzida",
+        "tag": "推荐",
+        "note": "设计工具清单列出 Taste Skill，适合对照其他方案。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1xz479s/how_to_turn_claude_into_an_awesome_designer_5/",
+        "label": "Reddit · r/ThinkingDeeplyAI",
+        "tag": "用法",
+        "note": "帖子说明了默认入口与变体的区别，版本变化时应核对文件名。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
+      "path": "packs/reading/design-taste-frontend/SKILL.md",
+      "sha256": "eb02bf1f1b24813f44bcf548d7036327dd0860379e2fc8699a2b1bbfb8c71e78",
+      "files": {
+        "LICENSE": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "references/scenes.md": "f9da6c792841a691425242ebb7a053f0f8496c654e07bfd447ce25210c1ac1d7",
+        "references/gate.md": "a1c71f2e68ffd913c6ceb4369967b07f45d07dae1822b90ab52763323bf6f02c",
+        "references/diagrams.md": "9d525843984590294578c407b21e0f3e459c6e53fc6f1cdafbc66bb75a013537",
+        "references/frameworks.md": "bab7c4eb8615b22e6fe29ceda0b7cc2f2e41556234afdcefb252b314f5942ad9",
+        "references/architecture.md": "d14f847f384dbae225b348dc87836818bf0bb1e0d8ae16a96f4f341ae10b19ca",
+        "references/sections-library.md": "71a64035d9bc73ed3dd05066579f001fdcd9b53cd56d78ef98fc199e68a1ca97",
+        "references/layout-v4.md": "7ffab68eaf93090b7e8696f17d1db0523d289dce2dbb48ab5b3800323e7c8e28",
+        "references/type-elements.md": "b0156775d846f1ee1e5127e39be0349b7aaa33a506516f82f4999e0c393d948f",
+        "references/effects-objects.md": "594eff12bdfc9a19fc2f8eef255a26f515744c48f1ed6ea853b6171e4f4f7b88",
+        "references/copy-registers.md": "5ae053231c0c96a361a122975e40c35a62b93d56d3acbd78e3598de8ca2475f5",
+        "references/motion.md": "dcb607e2255ad0979abd3ae4840eaedb4396b1661bb3004ff66667b807821cf2",
+        "references/copy-voice.md": "d1a8222176087849d0252e20af02540c3115dff6488ba0f6a353b41e5cac275e",
+        "references/grounds.md": "be3d0a1fa8ab76a82f75bf07c689afb57d89b331fd3de74e3483598def12f713",
+        "references/interactions.md": "69782579e09d318c930b0d0f9d3dc96606ae2d963eaf585478c223e5d1a0725d",
+        "references/layouts.md": "b83618ebcd9c2a367e664cc9cdf82cea1017f37d75e6cadb3c802b3d99e317fe",
+        "references/photos.md": "ec9b2e5b1afab0ef08303fb97e13c3618e96301100574475a72d4602678616a7",
+        "references/studio.md": "2802d3f8c626d3f3dddd61d2fdc75a982e9aefb8e6ebeea2ca8e0cdc4c57c1dc",
+        "references/sections.md": "5bed50ad0fb449d77a1e5d1ccbb05fcb2195273fb3aac201af382d9c5360ce7e",
+        "references/craft.md": "e931d05fc354a0eff5083dbb3b528bfa926832ff600a5662fbe440bb18de51fe",
+        "references/library.md": "a9c611352731d1c8df6868bcf70046730fc7879de7f5f9296d5684dbba7c696c",
+        "references/backgrounds.md": "b5324d91e64a21b83ba8c64998bdeb044841998bbee637254f5c9feaebd5ca2e",
+        "references/three.md": "f631f6b3ffa37e86c72a5d8d9ba5808d80f80dc612c97d072e5afee940199ae1",
+        "references/picture-idea.md": "4819661a4b1bc88fcd8ce4cd3c0234c0dce4c22b26391868f8e110ebb53dfdf7",
+        "references/compose.md": "8bddbdfda9bef69ba960e353f582344a13021291508efc58028df79e97462ca9",
+        "references/writing.md": "a9515fed522dd10f750ca37c533b3e6d490365561cbd63fcdc1c0e5700f6b43d",
+        "references/perf.md": "86e1ca5fae6bb8eff0c4f7bf1d889633590ce5930b3e527145c23edb7860314f",
+        "references/kit.md": "194a6b290493d9582097b76620f6af4c3b343a7b1d21fc3d643b0cf447031a7e",
+        "references/system.md": "18a5a8a104488dcb258b4e88332b75c6826ec55fe3d3c1674b5646d2023a1ae4",
+        "references/effects-creative.md": "27b3194c8712266f319b335367c9c31e038de6c851aca25db78250e968503911",
+        "references/copy-tells.md": "e39fc654b97cabb9c8a2dcf7db81d555dfae945b6ba78b4d24dfe15d22f1481c",
+        "references/story.md": "81b93d72aab6413e1d9289df287174f17a8f5b76be71cc1b796f26286977b3e5",
+        "references/scene.md": "2d4e5badf0801ba2f6cce5741e74381e0cc5055e03eb9c89c79ff14e448cfca1",
+        "references/copy.md": "7e26e4a13cf19b3cb908f804237683246d74b532fd3bf73f30184d3d214c6f60",
+        "references/mockups.md": "3da88116ba12117b75a2348563cdcdc83868344482034dd87471b181bb7f9eca",
+        "references/expressive.md": "c89ac2daf4e2b059fb2802792ca1dc26085433c14ab6ec5232ba4ad220856598",
+        "references/copy-moves.md": "a08cfc45301a0b16d3307baa6987c631d090c70d3a50610e5e33fc19ed290ff0",
+        "references/icons.md": "be029a877ea06f93e987aa9ab64ca6179312589a7d234c11e404fe8b9cc625a4",
+        "references/drawing.md": "521a421f422ae3fc2fb46a8ce83daafc7fccda1b3fb6657b88ba7b3967da8ea2",
+        "references/cards.md": "2a98e5f77fbaf6e33331dd36c8fd170d89010061b29c565162be44e15b0be0fe",
+        "references/effects-usage.md": "277cdc728999fa864e50d3d5935471de72ee2bb9f60dc1f60a4ac719e81bbf2b",
+        "references/tools.md": "b6026787fd5cf7170345384c3505d67312844607fda26d08382ed6d82ba51567",
+        "references/moments.md": "11991b488ea10d2dd24c63d6f908934d52958a880b0d83724c0bbd5652021286",
+        "assets/exemplars/README.md": "d7fabd0226faa615b27f40776351a421ffc1759c1ac4a0bd5389e1f11fee4df1",
+        "assets/expressive/README.md": "f1ae4f8f27e3417c7fff0f28ce2c633224d8bbd92cf41bf9014dc51757885dca",
+        "assets/own/README.md": "a35c5e0a3da97a462555430e208a7ae591049cca165f77b9baa1e67c7b01779c",
+        "assets/effects/README.md": "23864c91d03dbb6ef601bbf5de26d006c7119a89dccb026d4b6d45aeac106853",
+        "assets/objects/_print-core/README.md": "2cfca914e02eb449f92791ff724b4f60a83e214dccf236ef406d15f2fb80b18c",
+        "assets/objects/photo-kit/README.md": "e48b25db66feb591e35a5046f48b4a551f02cce8524215d466c9509b1eb86550",
+        "assets/objects/_scenes/README.md": "710c1232da60a3e566ef3d9d5e008928772d48c51e00d7cb2885366c564174f9",
+        "assets/objects/product-render/README.md": "38473a77ee65f24725dfbace0a4652184e061a12a10d15ca3f473733452ffb79"
+      }
+    }
+  },
+  "Frontend Slides": {
+    "method": "附有基础样式、动画和 HTML 说明。完整大胆风格模板及转换工具需从原仓库取得。",
+    "sample": "给实验室做 6 分钟进展汇报。30 个任务中基线成功 16 个，新方案 19 个，另有 4 个任务从成功变失败。只做两版首屏样稿，一版突出总数，一版突出变化，使用基础样式，不依赖网络。",
+    "expected": "净增加 3 个，同时有 7 个新增成功、4 个退步。演示不能只显示净提升。用投影尺寸检查标题。",
+    "posts": [
+      {
+        "url": "https://x.com/zarazhangrui/status/2016337615843434646",
+        "label": "X · @zarazhangrui",
+        "tag": "作者演示",
+        "note": "Zara Zhang 展示了先给多个视觉方向，再定整套幻灯片的流程。"
+      },
+      {
+        "url": "https://x.com/claude_code/status/2053049304521265579",
+        "label": "X · @claude_code",
+        "tag": "推荐",
+        "note": "社区账号给出插件安装方式，并建议用网页演示代替过长的说明文档。"
+      },
+      {
+        "url": "https://x.com/imsanzida/status/2128267079396757951",
+        "label": "X · @imsanzida",
+        "tag": "推荐",
+        "note": "另一份设计技能清单将它用于网页演示的布局与动画。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1tqfzvd/slides_is_a_fantastic_skill_for_creating/",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "讨论",
+        "note": "评论指出它和讨论中的 /slides 是不同项目。不要把后者的作品当作这套技能的样例。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/SKILL.md",
+      "path": "packs/reading/frontend-slides/SKILL.md",
+      "sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+      "files": {
+        "LICENSE": "62928eb197fe4662d1efc3af0735b3ba5df3c0308badd9a2baf2b619009f5366",
+        "animation-patterns.md": "1b7b7409893b68c09effb04f20a4603a5168e4956d76c3999c2ba8f86c4bbc8f",
+        "html-template.md": "893ab49200ed5c3186d3b031333f5b61916b179dad2dafd5572ff8f66cd0b91a",
+        "STYLE_PRESETS.md": "b0093ae6f9c295e561c7d4a9ddf69d0edfd2810b1721ba1c2022a1ad9681c82c",
+        "viewport-base.css": "7424eb3fca809d85eedb3019a7b5bff571dc553c7b73b02120d068e12b2a6a03"
+      }
+    }
+  },
+  "Last30Days": {
+    "method": "入口文件用于阅读，实际跨平台检索依赖原项目脚本和可用账号。先检查数据源能否访问。",
+    "sample": "查最近 30 天用户对离线演示工具的意见，重点找断网后字体缺失的问题。只纳入有环境和复现步骤的反馈，区分本人尝试与同一故障转载。",
+    "expected": "每条有日期和原帖，无法访问的平台标明缺失。无检索能力时只输出检索式。",
+    "posts": [
+      {
+        "url": "https://x.com/coreyganim/status/2039699858760638747",
+        "label": "X · @coreyganim",
+        "tag": "实测",
+        "note": "作者写文章前先看近期讨论，再据此确定写作角度，正文撰写是另一个步骤。",
+        "reader": "https://threadreaderapp.com/thread/2039699858760638747.html"
+      },
+      {
+        "url": "https://x.com/mvanhorn/status/2068426104088748331",
+        "label": "X · @mvanhorn",
+        "tag": "作者演示",
+        "note": "项目作者展示了在多个平台做八次检索的过程。你的结果取决于实际可访问的平台。",
+        "reader": "https://threadreaderapp.com/thread/2068426104088748331.html"
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1ymfczl/fail_to_run_research_engine_last30days_claude/",
+        "label": "Reddit · r/ClaudeCode",
+        "tag": "实测",
+        "note": "一位用户首次运行成功，挪动目录后研究引擎不可用。迁移时一起检查脚本和相对路径。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/skills/last30days/SKILL.md",
+      "path": "packs/reading/last30days/SKILL.md",
+      "sha256": "2cdffddbae27fc4db63b7bcdcea79f109ac1b4d5a97e6e2aa969c0bccf12ed5c",
+      "files": {
+        "LICENSE": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab",
+        "references/opencode-browse-lane.md": "20e65526cbdc5c36bfbb50dbe3da208dbd4964e852efd963529dc88893d8ab15",
+        "references/comparison.md": "cd8979d55a249e1458facfefe5f3c27d56a1fe5bd8f24c0144d765b67fba1fbe",
+        "references/category-peers.md": "a973e60f03ed242e769767b24c85c6a1fe412bc853796ada75f25eab68152bd0",
+        "references/competitors.md": "7012da39ca487a1550f1ed3fdfae9e3031cf945c994966eef3d4dbb8c780b3fc",
+        "references/synthesis.md": "108de6806b9d969e8723b43cf579ef9ec3b46c784d4c72a54154228dab5d1e10",
+        "references/grok-bot-x.md": "c195ee2b8419c9e9cbab9e26e253c44ef858de05f4260d714e10657ca8abd6a8",
+        "references/reddit-session.md": "463f8a5a8883731962368952edd91a0a4c94192c9d2ca1d588a28d6ab83e0a86",
+        "references/save-html-brief.md": "644d8585fe7a1eaad322087704ebf2777f9aba7db4f56330c70dc2807ff387fd",
+        "references/research-runbook.md": "8e6ebcff221c797586d81f0c327b2f7d4b5516d57c77f1029397d04938145a66",
+        "references/discovery.md": "28f229c4399fc06e01f0d2a158c8281f909f95e9c14427f1b2887178242fe750",
+        "references/patent-signals.md": "7b6360147fd7a8670ada697c5feb144970752e043eec62236b7ba09527977191",
+        "references/library-queue.md": "5a85c4cd5f051f21f47aa7d668feb12adc9d19eec0b2893bc2ae4f87cd315ace",
+        "references/agent-mode.md": "d52eea2ec74bf7133060e51cdb9d67b18e2989f4ca9dfb1225f94aa9972cce73",
+        "references/followups.md": "2624ba70342d507017a8abd988565aebdc8e592019a99f11b84492ddb04f62d2",
+        "references/runtime.md": "a83958b94271a4566d0f0718a48625ac51329d81004db90f42eb339888521faf",
+        "references/hiring-signals.md": "cdc8b79d13ad771fc08ec78466e39f19fe79ae23e8d7c432e7a04d9e1034cf8f",
+        "references/setup-wizard.md": "df05830ad37b86859e0ebe0e9ce85c7408c56aa3adf1baf5966722a00f05d345",
+        "references/recommendations.md": "c32213bdb6c39689795be0727301e5773ce13bee7679f7f1dfc991347c7219e0"
+      }
+    }
+  },
+  "Marketing Skills · 页面文案": {
+    "method": "给一段用户原话、已上线功能与明确限制。原项目可能需要额外品牌背景文件。",
+    "sample": "用户说“我想查上个月是谁改了预约”。产品只保存最近 30 天的变更人和时间，不能还原旧版本。给出页面标题、两句说明、一个操作按钮。",
+    "expected": "写明滚动 30 天的限制，不能承诺完整月份记录、恢复或永久保存。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/SideProject/comments/1spqw1p",
+        "label": "Reddit · r/SideProject",
+        "tag": "实测",
+        "note": "发帖人拿虚构产品试了四个技能，页面文案给出了具体时间和单日价格。具体数字仍要逐个核实，不能直接发布。"
+      },
+      {
+        "url": "https://x.com/salbareesh/status/2123466864705818949",
+        "label": "X · @salbareesh",
+        "tag": "推荐",
+        "note": "工具清单提到落地页、文案和转化优化，未单独测量转化率。"
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1yti3vd/looking_for_skills_to_build_and_marketing_agent/",
+        "label": "Reddit · r/AI_Agents",
+        "tag": "项目讨论",
+        "note": "使用者讨论如何从整套营销技能中选择合适的任务。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md",
+      "path": "packs/reading/copywriting/SKILL.md",
+      "sha256": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+      "files": {
+        "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+        "references/copy-frameworks.md": "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf",
+        "references/natural-transitions.md": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683",
+        "references/ai-tells.md": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903"
+      }
+    }
+  },
+  "Literature Review": {
+    "method": "原版的联网检索、文献核验和导出依赖脚本。本例只使用给定题录演练筛选。",
+    "sample": "给定三条记录。A 是学校甲 120 人的预印本，B 是同一样本的正式版，C 是另一所学校 80 人的独立研究。只按这些信息做初筛，列出记录数、研究数和仍需核实的字段。",
+    "expected": "三条记录、两项研究。不能把同一样本计两遍，不能据此声称已完成系统检索。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x7kpaz/scientific_agent_skills_turn_any_ai_agent_into_an/",
+        "label": "Reddit · r/BestGitHubRepos",
+        "tag": "清单",
+        "note": "帖子列出了 K-Dense 的文献综述与论文写作功能，没有给出召回率。"
+      },
+      {
+        "url": "https://www.reddit.com/r/SATNA_PROJECT/comments/1xlx6x4/20_claude_skills_and_extensions_for_coding/",
+        "label": "Reddit · r/SATNA_PROJECT",
+        "tag": "清单",
+        "note": "另一份研究工具清单推荐整个 K-Dense 仓库，不能据此判断单个综述质量。"
+      },
+      {
+        "url": "https://www.reddit.com/r/claudeskills/comments/1tis16g",
+        "label": "Reddit · r/claudeskills",
+        "tag": "项目讨论",
+        "note": "周报记录的是仓库关注度变化。实际使用要检查检索和筛选记录。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/literature-review/SKILL.md",
+      "path": "packs/reading/literature-review/SKILL.md",
+      "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8",
+      "files": {
+        "LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        "references/core_workflow.md": "4d63f1087c98efeec7c7bf622bed6e0456a9c7c3defe584995917f2de6f2c601",
+        "references/search_and_citation.md": "f33d671351989ee86066b9a21bdbf630a1f60001ada92fda4c942006d37b74fe",
+        "references/example_workflow.md": "86336c42f78ff282430a6cdd2282a99562cc9d5e46b62e70a33bd839f9ab726a",
+        "references/citation_styles.md": "2a50e43b18c2fff781e04406deb66186ba8f91ed28af32004aba63c63dcc1789",
+        "references/database_strategies.md": "24b56cd88128a9016520ed6b5e2abb79e19dc9b86cbf064927e9056aa1504f48",
+        "assets/review_template.md": "08671516976d01a7004f8ae7c944a50c253877504720c15d5fa24eed90889819"
+      }
+    }
+  },
+  "K-Dense · 科研方法示意图": {
+    "method": "配套脚本和绘图服务需另配，可能收费。本例只准备提示词与审图清单。",
+    "sample": "训练阶段，两个编码器各读一种输入，共享分类头。推理时只用左支路。请给双栏方法图的节点、边、英文绘图提示和检查项，不调用外部服务。",
+    "expected": "训练图只能有一个共享分类头，推理图没有右支路。不得凭空加损失项。",
+    "posts": [
+      {
+        "url": "https://x.com/CommunismHaruh1/status/2134945309692424622",
+        "label": "X · @CommunismHaruh1",
+        "tag": "推荐",
+        "note": "日文帖直接给出 scientific-schematics 的入口，展示如何把科研流程交给配图工具。"
+      },
+      {
+        "url": "https://www.reddit.com/r/SATNA_PROJECT/comments/1xlx6x4/20_claude_skills_and_extensions_for_coding/",
+        "label": "Reddit · r/SATNA_PROJECT",
+        "tag": "清单",
+        "note": "Reddit 清单涉及整个 K-Dense 仓库，具体绘图流程以原文件为准。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-schematics/SKILL.md",
+      "path": "packs/reading/scientific-schematics/SKILL.md",
+      "sha256": "e15d761ef88013c98fd5b19cc144aba7336e20dbadf340db17bd1ba2227d1d69",
+      "files": {
+        "LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        "references/iterative_refinement.md": "f151ecba3c786b55f6f4b505ddca01957deabbc8f5dc9dcd0d3e27e766c3da75",
+        "references/best_practices.md": "a991e1f2219feaffea93360c39cb5a7102c7cd8985c0c7aafc68fa617d3b8581"
+      }
+    }
+  },
+  "K-Dense · 成对数据可视化": {
+    "method": "提供样本编号和最终印刷尺寸。需要执行绘图时用本地 Python 环境，配色脚本和期刊配置见原仓库。",
+    "sample": "四个对象 A、B、C、D 的前测为 4、8、6、5，后测为 7、7、8、5。请做 85 毫米宽的配对点图，保留编号、连线和单位“分”，黑白可读。",
+    "expected": "A 和 C 上升，B 下降，D 持平。四条线按编号配对，前后均值相差 1 分。",
+    "posts": [
+      {
+        "url": "https://x.com/Fred834567/status/2134539798174195897",
+        "label": "X · @Fred834567",
+        "tag": "用法",
+        "note": "帖子按作图任务比较不同工具，提到 K-Dense 的科学可视化。这里用普通数值数据示范。"
+      },
+      {
+        "url": "https://www.reddit.com/r/SATNA_PROJECT/comments/1xlx6x4/20_claude_skills_and_extensions_for_coding/",
+        "label": "Reddit · r/SATNA_PROJECT",
+        "tag": "清单",
+        "note": "这份 Reddit 清单介绍整套研究工具，没有单测这条技能。"
+      }
+    ],
+    "archive": {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-visualization/SKILL.md",
+      "path": "packs/reading/scientific-visualization/SKILL.md",
+      "sha256": "8cbde7cdc10d959cf72cfd08335cc8ce996247eee6ebdb900eb64a4cb0ff34a3",
+      "files": {
+        "LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        "references/sources.md": "3ff34759c0fed3baf33286a8005fd81f0c3466a554c8b0d45f43ad30b1e5b505",
+        "references/color_palettes.md": "c9b6a596dd1dd1e08050fdcbb304a0268ee515bce2120a9bbd3fba31cd7fa119",
+        "references/publication_guidelines.md": "5f70c6b22dbb5e0fae18b0f1197b8794896bf7afc059874bcf7afbd5aa86bbe5",
+        "references/matplotlib_examples.md": "74fd5977ce57b09b476285309559bbcbe3b1748943b719844b28a6b61378c041",
+        "references/journal_requirements.md": "f7c4b6660eb70f7c5778d13908409e1dc690f00e3dfc8314f430feb89781740c"
+      }
+    }
+  },
+  "Fabric · 提取长访谈中的观点": {
+    "method": "将访谈逐字稿放到原文 INPUT 后。模板要求多条观点，短文容易被强行扩写。",
+    "sample": "我会提供一份带时间戳的技术访谈。提取关于离线同步的观点，逐条区分受访者原话和归纳。材料不足时保留空缺，不为凑够原版数量重复。先等我贴全文。",
+    "expected": "抽三条引语回查时间戳。没有提到的项目名和建议不能补造。",
+    "posts": [
+      {
+        "url": "https://x.com/eeelistar/status/2127126536155516994",
+        "label": "X · @eeelistar",
+        "tag": "推荐",
+        "note": "发帖人推荐从长视频或播客中提取观点，可在已有 AI 对话里使用。"
+      },
+      {
+        "url": "https://major.io/p/summarize-youtube-videos-fabric/",
+        "label": "Major Hayden",
+        "tag": "实测",
+        "note": "Major Hayden 用同一个视频分别演示摘要和观点提取。后者更便于找具体说法，仍需回到转录稿核对。"
+      }
+    ]
+  },
+  "Fabric · 视频转录稿摘要": {
+    "method": "先取得自己有权使用的转录稿，粘贴到 INPUT 后。短记录可以明确下调条目数。",
+    "sample": "只用这段口述做缩短版摘要，每栏至多两条。“第一轮 20 人里有 8 人找不到导出。把入口移到首页后，第二轮 20 人里有 3 人没找到。两轮参与者不同。”",
+    "expected": "保留 8/20、3/20 和两批参与者不同。不能把变化直接归因为入口位置。",
+    "posts": [
+      {
+        "url": "https://major.io/p/summarize-youtube-videos-fabric/",
+        "label": "Major Hayden",
+        "tag": "实测",
+        "note": "作者展示了获取视频转录稿和生成结构化摘要的过程，并用同一材料对照 extract_wisdom。"
+      },
+      {
+        "url": "https://x.com/eeelistar/status/2127126536155516994",
+        "label": "X · @eeelistar",
+        "tag": "推荐",
+        "note": "X 帖子同时提到摘要与观点提取，适合按交付物选择。"
+      }
+    ]
+  },
+  "英文翻译与表达改进": {
+    "method": "将原文末尾的示例句换成自己的内容。正式材料要复查数字、专名和结论强度。",
+    "sample": "译成自然英文，仅返回译文。“在提交的 40 份问卷中，只有 28 份填写了选修课信息。我们无法判断其余学生是否选修。”",
+    "expected": "保留 40 与 28，缺失不能写成没有选课。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyf565",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "单独分享英语翻译与纠错角色，要求只返回改过的文本。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "同一模板也出现在角色提示词清单里，措辞有版本差异。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/189553g",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "转载",
+        "note": "另一个社区也转发过这个角色，不能当成翻译质量的独立评测。"
+      }
+    ],
+    "locator": "prompts.csv 第 4 行 · English Translator and Improver · f"
+  },
+  "岗位模拟面试官": {
+    "method": "将 Position 占位符换成岗位，替换末尾开场白。面试材料先脱敏。",
+    "sample": "应聘数据分析实习生。我做过一项课程报名统计，清洗了 1200 条记录。请从重复报名处理开始，一次只问一题，先不要给参考答案。",
+    "expected": "第一轮只有一个具体问题，不虚构曾在企业实习。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/116ttpy",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "实测",
+        "note": "帖子展示了前端岗位逐题面试和最后给出建议的改版，附加要求不在本库原文里。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/117o0q2",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "变体",
+        "note": "另一位用户把逐题面试扩展到最后的录用判断。练习时只采纳能用原回答支持的反馈。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "清单里也有同类的岗位占位符，复制后先替换岗位。"
+      }
+    ],
+    "locator": "prompts.csv 第 5–7 行 · Job Interviewer · f,iltekin"
+  },
+  "文本表格练习": {
+    "method": "先让模型输出空表，再分轮发坐标与公式。它模拟表格，正式数字要用真实软件复算。",
+    "sample": "先给空表。下一轮填 A1=12、B1=5、A2=3、B2=8。C1 和 C2 分别为同行乘积，C3 合计。然后只把 B1 改为 6，显示受影响单元格。",
+    "expected": "初次合计 84，修改后 C1 为 72，C2 仍为 24，C3 为 96。",
+    "posts": [
+      {
+        "url": "https://x.com/Prathkum/status/1608087397664702467",
+        "label": "X · @Prathkum",
+        "tag": "推荐",
+        "note": "Pratham 在介绍这个项目时点名了用文本模拟 Excel 的做法。",
+        "reader": "https://threadreaderapp.com/thread/1608087377888567296.html"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "Reddit 清单展示了十行文本表格的角色提示。"
+      }
+    ],
+    "locator": "prompts.csv 第 9 行 · Excel Sheet · f"
+  },
+  "英语口语纠错陪练": {
+    "method": "保留短回答限制，把第一句替换成你真正会说的一句话。",
+    "sample": "模拟在学术海报前的对话。我说“We has tested it on three dataset, but one result are missing.” 先修正语法，再用英语追问一句，不替我解释缺失原因。",
+    "expected": "修正主谓一致和名词复数，保留三个数据集与一项缺失的事实。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/134us5t",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "变体",
+        "note": "用户在口语教练基础上增加词汇训练和母语解释，适合需要上下文时参考。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "清单给出了口语纠错角色的原始用法。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/18exjz4",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "转载",
+        "note": "另一份合集中也收录了相似内容，不重复算作效果反馈。"
+      }
+    ],
+    "locator": "prompts.csv 第 11 行 · Spoken English Teacher and Improver · atx735"
+  },
+  "旅行向导 · 限定附近去处": {
+    "method": "替换模板中的城市和偏好。提供可选地点清单时可离线练习，真实行程另核实开放时间。",
+    "sample": "我在车站，只有 80 分钟，回站要留 15 分钟。甲博物馆单程步行 15 分钟，至少参观 40 分钟。乙展厅单程 10 分钟，参观 35 分钟。只从两者中推荐。",
+    "expected": "甲需要 85 分钟，乙需要 70 分钟。推荐乙并给出回站余量。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyf5kn",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "原帖以偏好和位置限制推荐范围。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/18exjxv",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "转载",
+        "note": "另一份角色提示词合集转载了类似用法。真实地点的营业时间要另外核实。"
+      }
+    ],
+    "locator": "prompts.csv 第 12 行 · Travel Guide · koksalkapucuoglu"
+  },
+  "辩论者 · 分开陈述双方的论据": {
+    "method": "用自己的论题换掉原版最后一句。提供可引用的事实，要求单独指出证据空白。",
+    "sample": "是否取消每周例会？团队 6 人，例会每次 30 分钟。过去 4 周只有 1 次当场解决阻塞。请分别陈述最强支持和反对意见，再提出两周试行办法。",
+    "expected": "每周占用 3 人时，不等于全部浪费。两周内要跟踪阻塞持续时间。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyf6yj",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "帖子要求对争议双方都给出理由和反驳。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "合集也收录了辩论角色，没有提供事实准确率测试。"
+      }
+    ],
+    "locator": "prompts.csv 第 21 行 · Debater · devisasari"
+  },
+  "数学教师 · 从错误解法入手": {
+    "method": "把模板末尾的问题换成一道题，附上学生的推理，先诊断错误发生在哪一步。",
+    "sample": "学生说“两组各自平均分是 60 和 90，所以总体平均是 75”。第一组 10 人，第二组 20 人。先用总分解释误区，再出一道交换人数的练习。",
+    "expected": "原题均分 80，交换人数后为 70。说明只有等人数等条件下才能直接取两组平均数的均值。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyf98v",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "这条提示要求分步讲解数学概念，遇到歧义应给出数值例子。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "角色清单包含同类数学教师模板。"
+      },
+      {
+        "url": "https://x.com/Prathkum/status/1608087397664702467",
+        "label": "X · @Prathkum",
+        "tag": "推荐",
+        "note": "X 的仓库推荐中特别举了数学教师的例子。",
+        "reader": "https://threadreaderapp.com/thread/1608087377888567296.html"
+      }
+    ],
+    "locator": "prompts.csv 第 32 行 · Math Teacher · devisasari"
+  },
+  "AI 写作导师 · 先评再改": {
+    "method": "替换示例中的论文请求。附上论文目标、原段和可以补充的材料，明确只需要反馈。",
+    "sample": "这是讨论段。“Our model is more robust. It wins on Map A and loses on Map B. This confirms its broad applicability.” 先问两句帮助我收窄结论的问题，指出需要回查的证据。不要直接重写。",
+    "expected": "注意两个地图方向相反，追问指标和重复次数，不能把广泛适用当作已证实。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/109ymuo",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "分享",
+        "note": "帖子以论文修改为场景，示范怎样要求写作反馈。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyf9bw",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "另一个版块单列这个角色。两处文字接近，不能据此推断有两次独立测试。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ArtificialInteligence/comments/17k8rsn",
+        "label": "Reddit · r/ArtificialInteligence",
+        "tag": "汇编",
+        "note": "清单包含相同角色，适合了解这一版的使用背景。"
+      }
+    ],
+    "locator": "prompts.csv 第 33 行 · AI Writing Tutor · devisasari"
+  },
+  "期刊评阅 · 核对证据是否足够": {
+    "method": "只用获准处理的稿件，用摘要和方法替换原文示例标题。明确禁止推测未提供的结果。",
+    "sample": "评阅我自写的摘要。“方案 B 比 A 快 30%。A 的时间来自 2023 年旧机，B 来自 2025 年新机，各跑一次。” 给一条主要意见、一项最小补实验和一条可暂时保留的描述。",
+    "expected": "识别硬件混杂与重复次数不足，不能断言算法本身提速 30%。",
+    "posts": [
+      {
+        "url": "https://www.theinsaneapp.com/wp-content/uploads/2023/08/Awesome-ChatGPT-Prompts-PDF.pdf#page=51",
+        "label": "案例集",
+        "tag": "输出示例",
+        "note": "公开案例集中有期刊评阅提示及回答截图。空有题目无法判断研究质量，使用时应补足正文。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/10kywka",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "相关用法",
+        "note": "Reddit 有人把类似的评阅职责放进双角色辩论中，提示词并非同一版本。"
+      }
+    ],
+    "locator": "prompts.csv 第 122 行 · Journal Reviewer · devisasari"
+  },
+  "苏格拉底式逐句追问": {
+    "method": "替换末尾的示例主张。答完一轮再继续，适合检验一个看似自然的推论。",
+    "sample": "我的主张是“收藏次数高的提示词一定能提升论文质量”。只追问一句，等我回答再继续，不要给我结论。",
+    "expected": "第一轮应聚焦收藏动机或质量判据之一。避免把多个问题塞进一句。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyfjek",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "分享",
+        "note": "主题帖要求每次仅追问一行。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/111hqak",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "实测",
+        "note": "发帖人当时在两个聊天产品遇到不同响应。旧帖只能说明当时的体验。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/17a2rrf",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "变体",
+        "note": "另一个讨论给出了面向语音对话的开放式提问版本。"
+      }
+    ],
+    "locator": "prompts.csv 第 126 行 · Socratic Method · devisasari"
+  },
+  "Midjourney 场景描述生成器": {
+    "method": "把最后的示例画面替换为自己的主题。生成后再核对目标模型支持的参数，别把描述当成成图。",
+    "sample": "为校园修理工作坊写一条英文绘图描述。俯拍浅木桌，一只拆开的机械闹钟，螺丝按顺序排好，右侧三分之一留白给日后排字。不要生成文字或品牌。",
+    "expected": "主物体只有一只钟，留白位置和俯拍视角明确，不擅自追加模型版本号。",
+    "posts": [
+      {
+        "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/zyfmlc",
+        "label": "Reddit · r/ChatGPTPromptGenius",
+        "tag": "实测",
+        "note": "评论中有人认为输出不适合直接用于绘图，具体描述与模型语法要分开核对。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/110l8l4",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "变体",
+        "note": "用户基于原库改写，试着让风格跟随题材。下方保留原库版本。"
+      }
+    ],
+    "locator": "prompts.csv 第 193 行 · Midjourney Prompt Generator · iuzn"
+  },
+  "Graphviz · 生成可编辑关系图": {
+    "method": "替换原版末尾的主题和节点数，把必要的边写清楚。用 Graphviz 检查语法和方向。",
+    "sample": "请生成 DOT 源码。“申请、审核、退回、修改、通过、归档 [6]”。审核可通过或退回，修改后回到审核，通过后才归档。使用中文标签，不添加隐含节点。",
+    "expected": "共 6 个节点，存在退回→修改→审核的环路。检查没有从退回直接连到归档的边。",
+    "posts": [
+      {
+        "url": "https://www.theinsaneapp.com/wp-content/uploads/2023/08/Awesome-ChatGPT-Prompts-PDF.pdf#page=98",
+        "label": "案例集",
+        "tag": "输出示例",
+        "note": "公开案例集展示了 DOT 提示词的实际回答，导出前还需要用渲染器检查。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1237ruh",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "相关用法",
+        "note": "评论建议先让模型返回图形语言，再单独渲染。这是通用方法讨论。"
+      },
+      {
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1m4sjl9",
+        "label": "Reddit · r/ChatGPT",
+        "tag": "相关用法",
+        "note": "另一篇演示把编译加入生成流程，便于发现图形语法错误。"
+      }
+    ],
+    "locator": "prompts.csv 第 233 行 · Diagram Generator · philogicae"
+  }
+}

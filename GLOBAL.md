@@ -1,6 +1,6 @@
 # Reddit 与 X 上的 Skill 和提示词
 
-[在线浏览](https://labixiaoq.github.io/AI-tools/?via=world) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer)
+[本批案例](https://labixiaoq.github.io/AI-tools/?via=previous) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer)
 
 共 46 条案例，按 21 个领域整理。案例和验收要点由本库编写，社区 Prompt 可直接复制中文任务。按需 Skill 的文件和许可随库保存，外部 Skill 请先阅读原项目的依赖、许可与权限要求。
 
@@ -98,7 +98,7 @@ Mushtaq Bilal 建议只删空泛开头。把原稿和不得改动的句子一起
 
 ### Last30Days
 
-[X · @mvanhorn · 作者自荐](https://x.com/mvanhorn/status/2015551849710190697) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2015551849710190697.html) · [原项目或技能文件](https://github.com/mvanhorn/last30days-skill)
+[X · @mvanhorn · 作者自荐](https://x.com/mvanhorn/status/2015551849710190697) · [Thread Reader 展开页](https://threadreaderapp.com/thread/2015551849710190697.html) · [原项目或技能文件](https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/skills/last30days/SKILL.md)
 
 作者展示了跨平台找近期经验的方法。按原项目配置可访问的来源，写清时间、版本和要核实的现象。
 

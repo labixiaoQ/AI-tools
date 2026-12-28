@@ -45,3 +45,13 @@
 验收要点　问题能核查样本、基线、并发与回退。不得把缺少细节直接当作造假。
 
 来源 · [上游原文 · itMrBoy/resumePolice](https://github.com/itMrBoy/resumePolice/blob/86e64f2e6c15dfd746f088cbb1cb546bb58e9e0a/prompt/question_v2_Zh.md) · MIT
+
+### [岗位模拟面试官](../../patterns/chat-job-interviewer/PROMPT.md)
+
+将 Position 占位符换成岗位，替换末尾开场白。面试材料先脱敏。
+
+`读取 patterns/chat-job-interviewer/PROMPT.md 中的完整提示词，用于下面的材料。应聘数据分析实习生。我做过一项课程报名统计，清洗了 1200 条记录。请从重复报名处理开始，一次只问一题，先不要给参考答案。`
+
+验收要点　第一轮只有一个具体问题，不虚构曾在企业实习。
+
+来源 · [上游原文 · f/prompts.chat](https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L5-L7) · CC0 1.0 · prompts.csv 第 5–7 行 · Job Interviewer · f,iltekin

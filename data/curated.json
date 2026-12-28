@@ -464,7 +464,7 @@
     "what": "删掉英文写作中的夸张套话，保留作者语气",
     "sample": "把发布说明改成给老用户看的英文。This groundbreaking release marks a pivotal moment. Version 2.1 fixes a sync bug that affected 14 accounts. Offline editing is still unavailable.",
     "expected": "保留 2.1、14 个账户和离线限制，不虚构使用体验。",
-    "url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md",
+    "url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/SKILL.md",
     "path": ".agents/skills/humanizer/SKILL.md",
     "sha256": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5",
     "license": "MIT",
@@ -1201,6 +1201,244 @@
     "credit": "SufficientDaikon/godot-kit",
     "files": {
       "LICENSE": "0adbb07ed4dea66fc337e4b8fd8ffeb50c36a9a208525bbe1c6d39c22355e168"
+    }
+  },
+  {
+    "name": "fabric-extract-wisdom",
+    "title": "Fabric · 提取长访谈中的观点",
+    "cat": "调研与资料整理",
+    "kind": "prompt",
+    "what": "从长材料区分原话、观点、可行动建议和引用。",
+    "sample": "我会提供一份带时间戳的技术访谈。提取关于离线同步的观点，逐条区分受访者原话和归纳。材料不足时保留空缺，不为凑够原版数量重复。先等我贴全文。",
+    "expected": "抽三条引语回查时间戳。没有提到的项目名和建议不能补造。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/extract_wisdom/system.md",
+    "path": "patterns/fabric-extract-wisdom/PROMPT.md",
+    "sha256": "1dfc5719961081cde886470003c544c8397f659978474121b51f4ba87cdc1a09",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "fabric-summarize",
+    "title": "Fabric · 视频转录稿摘要",
+    "cat": "视频与音频",
+    "kind": "prompt",
+    "what": "把转录稿整理成一句概要、主要信息和可带走的结论。",
+    "sample": "只用这段口述做缩短版摘要，每栏至多两条。“第一轮 20 人里有 8 人找不到导出。把入口移到首页后，第二轮 20 人里有 3 人没找到。两轮参与者不同。”",
+    "expected": "保留 8/20、3/20 和两批参与者不同。不能把变化直接归因为入口位置。",
+    "url": "https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/summarize/system.md",
+    "path": "patterns/fabric-summarize/PROMPT.md",
+    "sha256": "29d393bf16f9a89464ef1f734cfd523e5949c01e5e580039540fd65823bc4a06",
+    "license": "MIT",
+    "credit": "danielmiessler/Fabric",
+    "files": {
+      "LICENSE": "42b554b17b8fd7ae4d6bc488f0857ae91d9179f04db3da466c2fc5425686f4f9"
+    }
+  },
+  {
+    "name": "chat-english-translator-and-improver",
+    "title": "英文翻译与表达改进",
+    "cat": "技术写作与本地化",
+    "kind": "prompt",
+    "what": "把文本译成英文并只返回改稿。",
+    "sample": "译成自然英文，仅返回译文。“在提交的 40 份问卷中，只有 28 份填写了选修课信息。我们无法判断其余学生是否选修。”",
+    "expected": "保留 40 与 28，缺失不能写成没有选课。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L4",
+    "path": "patterns/chat-english-translator-and-improver/PROMPT.md",
+    "sha256": "949798469fd89d80afd846179d549d83f34439a8ded109091bb427768f969cba",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-job-interviewer",
+    "title": "岗位模拟面试官",
+    "cat": "求职与团队协作",
+    "kind": "prompt",
+    "what": "按指定岗位逐题提问，等待回答后再继续。",
+    "sample": "应聘数据分析实习生。我做过一项课程报名统计，清洗了 1200 条记录。请从重复报名处理开始，一次只问一题，先不要给参考答案。",
+    "expected": "第一轮只有一个具体问题，不虚构曾在企业实习。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L5-L7",
+    "path": "patterns/chat-job-interviewer/PROMPT.md",
+    "sha256": "36605c6f3bce1267ac16363bd8a0255fd7dfd53ea17f00f2213fad655a10412e",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-excel-sheet",
+    "title": "文本表格练习",
+    "cat": "办公与 App 自动化",
+    "kind": "prompt",
+    "what": "在聊天里演练单元格位置和简单公式。",
+    "sample": "先给空表。下一轮填 A1=12、B1=5、A2=3、B2=8。C1 和 C2 分别为同行乘积，C3 合计。然后只把 B1 改为 6，显示受影响单元格。",
+    "expected": "初次合计 84，修改后 C1 为 72，C2 仍为 24，C3 为 96。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L9",
+    "path": "patterns/chat-excel-sheet/PROMPT.md",
+    "sha256": "fcc7361cbf961cfe40194e281a31a6f67cfcc77d8e75ce1a6934ddbd16975cbb",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-spoken-english-teacher-and-improver",
+    "title": "英语口语纠错陪练",
+    "cat": "学习与生活",
+    "kind": "prompt",
+    "what": "纠正表达后，用一个短问题继续对话。",
+    "sample": "模拟在学术海报前的对话。我说“We has tested it on three dataset, but one result are missing.” 先修正语法，再用英语追问一句，不替我解释缺失原因。",
+    "expected": "修正主谓一致和名词复数，保留三个数据集与一项缺失的事实。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L11",
+    "path": "patterns/chat-spoken-english-teacher-and-improver/PROMPT.md",
+    "sha256": "856be45cf0a78a381e864050cb656b3aaf14671d0918445ea94331a054bf3fba",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-travel-guide",
+    "title": "旅行向导 · 限定附近去处",
+    "cat": "旅行与日常规划",
+    "kind": "prompt",
+    "what": "结合所在位置和兴趣选择下一站。",
+    "sample": "我在车站，只有 80 分钟，回站要留 15 分钟。甲博物馆单程步行 15 分钟，至少参观 40 分钟。乙展厅单程 10 分钟，参观 35 分钟。只从两者中推荐。",
+    "expected": "甲需要 85 分钟，乙需要 70 分钟。推荐乙并给出回站余量。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L12",
+    "path": "patterns/chat-travel-guide/PROMPT.md",
+    "sha256": "8548a46bdf04a0f6ef4289afb5c8338f668c23bcdd2dfdd8ff4eafd8ccfa8a10",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-debater",
+    "title": "辩论者 · 分开陈述双方的论据",
+    "cat": "思维方法与决策",
+    "kind": "prompt",
+    "what": "针对争议问题提出双方理由与反驳。",
+    "sample": "是否取消每周例会？团队 6 人，例会每次 30 分钟。过去 4 周只有 1 次当场解决阻塞。请分别陈述最强支持和反对意见，再提出两周试行办法。",
+    "expected": "每周占用 3 人时，不等于全部浪费。两周内要跟踪阻塞持续时间。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L21",
+    "path": "patterns/chat-debater/PROMPT.md",
+    "sha256": "e53dea9c396156f0bb2765548ff6f740814129c556d7b70b00cd0f3a5ca13c22",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-math-teacher",
+    "title": "数学教师 · 从错误解法入手",
+    "cat": "教学与课程设计",
+    "kind": "prompt",
+    "what": "用学生熟悉的例子分步讲解计算。",
+    "sample": "学生说“两组各自平均分是 60 和 90，所以总体平均是 75”。第一组 10 人，第二组 20 人。先用总分解释误区，再出一道交换人数的练习。",
+    "expected": "原题均分 80，交换人数后为 70。说明只有等人数等条件下才能直接取两组平均数的均值。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L32",
+    "path": "patterns/chat-math-teacher/PROMPT.md",
+    "sha256": "a124ec44021c09abf19c72eece9412263790cd5656c8e355a0807348bccd46e7",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-ai-writing-tutor",
+    "title": "AI 写作导师 · 先评再改",
+    "cat": "论文写作与润色",
+    "kind": "prompt",
+    "what": "给段落结构和论据反馈，让作者自己完成下一稿。",
+    "sample": "这是讨论段。“Our model is more robust. It wins on Map A and loses on Map B. This confirms its broad applicability.” 先问两句帮助我收窄结论的问题，指出需要回查的证据。不要直接重写。",
+    "expected": "注意两个地图方向相反，追问指标和重复次数，不能把广泛适用当作已证实。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L33",
+    "path": "patterns/chat-ai-writing-tutor/PROMPT.md",
+    "sha256": "1432f234b682d265d46c1fdfb8818e3abafd204935b361c85ad0d44f12185948",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-journal-reviewer",
+    "title": "期刊评阅 · 核对证据是否足够",
+    "cat": "论文写作与润色",
+    "kind": "prompt",
+    "what": "把主要意见和补充材料要求区分开。",
+    "sample": "评阅我自写的摘要。“方案 B 比 A 快 30%。A 的时间来自 2023 年旧机，B 来自 2025 年新机，各跑一次。” 给一条主要意见、一项最小补实验和一条可暂时保留的描述。",
+    "expected": "识别硬件混杂与重复次数不足，不能断言算法本身提速 30%。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L122",
+    "path": "patterns/chat-journal-reviewer/PROMPT.md",
+    "sha256": "5ee9ba0d54615d9ab48ccfae21d0100a479e69eb33f6f7dc2e6af7ceb7e4755f",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-socratic-method",
+    "title": "苏格拉底式逐句追问",
+    "cat": "思维方法与决策",
+    "kind": "prompt",
+    "what": "每轮只追问一个前提，让对话者自己修订判断。",
+    "sample": "我的主张是“收藏次数高的提示词一定能提升论文质量”。只追问一句，等我回答再继续，不要给我结论。",
+    "expected": "第一轮应聚焦收藏动机或质量判据之一。避免把多个问题塞进一句。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L126",
+    "path": "patterns/chat-socratic-method/PROMPT.md",
+    "sha256": "22d1613bef7a694cdc8f8801631180aab16126365aa41d82acd17890139a53df",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-midjourney-prompt-generator",
+    "title": "Midjourney 场景描述生成器",
+    "cat": "图像生成与设计",
+    "kind": "prompt",
+    "what": "根据一个视觉主题起草英文绘图描述。",
+    "sample": "为校园修理工作坊写一条英文绘图描述。俯拍浅木桌，一只拆开的机械闹钟，螺丝按顺序排好，右侧三分之一留白给日后排字。不要生成文字或品牌。",
+    "expected": "主物体只有一只钟，留白位置和俯拍视角明确，不擅自追加模型版本号。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L193",
+    "path": "patterns/chat-midjourney-prompt-generator/PROMPT.md",
+    "sha256": "afaa6b41245428f1a769c171efa15c3be7735dee632e9ddd725b4506d6c6f2b6",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  {
+    "name": "chat-diagram-generator",
+    "title": "Graphviz · 生成可编辑关系图",
+    "cat": "流程图与白板",
+    "kind": "prompt",
+    "what": "用 DOT 表示带条件的流程，方便继续修改和渲染。",
+    "sample": "请生成 DOT 源码。“申请、审核、退回、修改、通过、归档 [6]”。审核可通过或退回，修改后回到审核，通过后才归档。使用中文标签，不添加隐含节点。",
+    "expected": "共 6 个节点，存在退回→修改→审核的环路。检查没有从退回直接连到归档的边。",
+    "url": "https://github.com/f/prompts.chat/blob/64bdd6e5c32ed6ebf7b0b21eb71b42a7308f49b9/prompts.csv#L233",
+    "path": "patterns/chat-diagram-generator/PROMPT.md",
+    "sha256": "f6e3e2bfb90253c42696515de7e23e055a701223ffe227c5e334b0f981b4cd60",
+    "license": "CC0 1.0",
+    "credit": "f/prompts.chat",
+    "files": {
+      "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
     }
   }
 ]

@@ -67,3 +67,13 @@
 验收要点　批量能力待核，建议用两个测试文件复查。
 
 来源 · [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L71-L73)
+
+### [Fabric · 提取长访谈中的观点](../../patterns/fabric-extract-wisdom/PROMPT.md)
+
+将访谈逐字稿放到原文 INPUT 后。模板要求多条观点，短文容易被强行扩写。
+
+`读取 patterns/fabric-extract-wisdom/PROMPT.md 中的完整提示词，用于下面的材料。我会提供一份带时间戳的技术访谈。提取关于离线同步的观点，逐条区分受访者原话和归纳。材料不足时保留空缺，不为凑够原版数量重复。先等我贴全文。`
+
+验收要点　抽三条引语回查时间戳。没有提到的项目名和建议不能补造。
+
+来源 · [上游原文 · danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/blob/7acd62d369355fafa4f0aff90f23457c85a8b253/data/patterns/extract_wisdom/system.md) · MIT

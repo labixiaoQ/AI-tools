@@ -1,6 +1,7 @@
 """Create Codex adapters, per-task guides and an offline index. Never run upstream code."""
 import csv
 import hashlib
+import fieldnotes
 import json
 import re
 from pathlib import Path
@@ -83,7 +84,7 @@ def social_links(item):
 def social_guide(items, cats):
     selected = [i for i in items if i.get('social')]
     lines = ['# Reddit 与 X 上的 Skill 和提示词', '',
-             '[在线浏览](https://labixiaoq.github.io/AI-tools/?via=world) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer)', '',
+             '[本批案例](https://labixiaoq.github.io/AI-tools/?via=previous) · [Reddit](https://labixiaoq.github.io/AI-tools/?via=reddit) · [X](https://labixiaoq.github.io/AI-tools/?via=x) · [用户推荐与试用](https://labixiaoq.github.io/AI-tools/?via=peer)', '',
              f"共 {len(selected)} 条案例，按 {len(cats)} 个领域整理。案例和验收要点由本库编写，社区 Prompt 可直接复制中文任务。按需 Skill 的文件和许可随库保存，外部 Skill 请先阅读原项目的依赖、许可与权限要求。", '',
              '## 如何判断出处', '',
              '从英文任务名和具体困难出发，在 Reddit 检索使用经验、求助帖中的回复和作者发布帖，在 Thread Reader 查阅 X 公开串文，按单条帖子的账号和 ID 回链。GitHub 技能另查原始文件。中文案例增加了示例数据和检查条件，属于本库的应用示例。', '',
@@ -129,6 +130,8 @@ def provenance(local, tools):
                 source+=f" · [作者原帖]({i['authorUrl']})"
             if i.get('social'):
                 source = (source+' · ' if i['sourceUrl']!=i['social']['post'] else '')+social_links(i)
+            if i.get('posts'):
+                source += ' · [本地原文]('+i.get('entryFile', i['url'])+') · '+fieldnotes.links(i)
             refs=' · '.join(f'[{kind} · {label}]({url})' for kind,label,url in i.get('refs',[])) or '—'
             lines.append(f"| {i['title']} | {i['kind']} | {source} | {refs} |")
     return '\n'.join(lines)+'\n'
@@ -382,8 +385,9 @@ def build_library(tools,cats,base_only=False):
                 item['tip'] = a['sample']
         require(item.get('call') or item.get('tip'), title)
     require(not social, '未匹配的海外社区条目 '+str(list(social)))
+    fieldnotes.attach(local+tools)
     lines=['# 本地技能和提示词实用手册','',
-           '[首页](../README.md) · [逐项来源](../SOURCES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
+           '[首页](../README.md) · [逐项来源](../SOURCES.md) · [多帖讨论](../FIELDNOTES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
            '在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。','',
            '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。放在 packs 中的技能按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
     for n,cat in enumerate(cats,1):
