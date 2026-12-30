@@ -2,11 +2,11 @@
 
 [在线浏览](https://labixiaoq.github.io/AI-tools/?view=tools) · [精选手册](CATALOG.md) · [工具导航](TOOLS.md) · [历史来源与许可](THIRD_PARTY.md)
 
-共 155 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
+共 173 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
 
 <a id="group-1"></a>
 
-## 论文写作与润色（8）
+## 论文写作与润色（13）
 
 ### [AI Research Writing](https://labixiaoq.github.io/AI-tools/?view=tools&q=AI%20Research%20Writing)
 
@@ -40,9 +40,43 @@
 
 - [AIscientists Prompts](https://github.com/HughYau/AIscientists_prompts)　按研究和写作任务查找 AI Scientist 系列中的提示词。
 
+### [MIT CommKit · 批注论文](https://labixiaoq.github.io/AI-tools/?view=tools&q=MIT%20CommKit%20%C2%B7%20%E6%89%B9%E6%B3%A8%E8%AE%BA%E6%96%87)
+
+- [MIT CommKit · 批注论文](https://mitcommlab.mit.edu/broad/commkit/journal-article-introduction/)　对照批注原稿拆解引言和结果段
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=MIT%20CommKit%20%C2%B7%20%E6%89%B9%E6%B3%A8%E8%AE%BA%E6%96%87)　保留“多完成 8 项”的单位。缺分母时不换算百分比，不替原文指定基线。
+  - [带批注的引言 PDF](https://mitcommlab.mit.edu/broad/wp-content/uploads/sites/5/2016/09/Broad_CommKit_Journal-Intro-AAE2.pdf)
+  - [结果段写作说明](https://mitcommlab.mit.edu/be/commkit/journal-article-results/)
+  - [带批注的结果段 PDF](https://mitcommlab.mit.edu/be/wp-content/uploads/sites/2/2016/08/BE-CommLab-journal-results-aae1.pdf)
+  - [下载论点与证据核对表](reports/examples/claim-check.md)
+
+### [Nature · 摘要逐句批注](https://labixiaoq.github.io/AI-tools/?view=tools&q=Nature%20%C2%B7%20%E6%91%98%E8%A6%81%E9%80%90%E5%8F%A5%E6%89%B9%E6%B3%A8)
+
+- [Nature · 摘要逐句批注](https://www.nature.com/documents/nature-summary-paragraph.pdf)　看一页真实论文摘要怎样安排背景、问题和发现
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Nature%20%C2%B7%20%E6%91%98%E8%A6%81%E9%80%90%E5%8F%A5%E6%89%B9%E6%B3%A8)　重复操作次数不等于发生问题的用户数。没有真实用户数据，摘要只讨论测试流程。
+  - [下载论点与证据核对表](reports/examples/claim-check.md)
+
+### [Stanford CS224N · 项目报告库](https://labixiaoq.github.io/AI-tools/?view=tools&q=Stanford%20CS224N%20%C2%B7%20%E9%A1%B9%E7%9B%AE%E6%8A%A5%E5%91%8A%E5%BA%93)
+
+- [Stanford CS224N · 项目报告库](https://web.stanford.edu/class/cs224n/project.html)　对照同领域课程报告怎样界定研究问题
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Stanford%20CS224N%20%C2%B7%20%E9%A1%B9%E7%9B%AE%E6%8A%A5%E5%91%8A%E5%BA%93)　课程报告不能直接当同行评议结论。个别外链可能需要访问权限，保留原项目页方便回查。
+
+### [ACL 官方 LaTeX 样稿](https://labixiaoq.github.io/AI-tools/?view=tools&q=ACL%20%E5%AE%98%E6%96%B9%20LaTeX%20%E6%A0%B7%E7%A8%BF)
+
+- [ACL 官方 LaTeX 样稿](https://github.com/acl-org/acl-style-files/blob/d5adc823ff0f80f98c80405ca0ab66c68e684409/acl_latex.tex)　在完整论文样稿里定位匿名开关和参考文献
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=ACL%20%E5%AE%98%E6%96%B9%20LaTeX%20%E6%A0%B7%E7%A8%BF)　匿名选项不能覆盖附录中的自由文本。保留参考文献可追溯性，记录模板版本和实际编译结果。
+  - [官方格式说明](https://acl-org.github.io/ACLPUB/formatting.html)
+  - [模板文件与使用说明](https://github.com/acl-org/acl-style-files/blob/d5adc823ff0f80f98c80405ca0ab66c68e684409/README.md)
+
+### [ThuThesis · 中文学位论文样稿](https://labixiaoq.github.io/AI-tools/?view=tools&q=ThuThesis%20%C2%B7%20%E4%B8%AD%E6%96%87%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E6%A0%B7%E7%A8%BF)
+
+- [ThuThesis · 中文学位论文样稿](https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/thuthesis-example.tex)　按主文件和章节样例排查中文学位论文结构
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=ThuThesis%20%C2%B7%20%E4%B8%AD%E6%96%87%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E6%A0%B7%E7%A8%BF)　模板能编译不代表院系验收通过。核对中英文摘要、封面字段、字体和参考文献要求。
+  - [第一章示例](https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/data/chap01.tex)
+  - [使用说明](https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/README.md)
+
 <a id="group-2"></a>
 
-## 文献检索与综述（11）
+## 文献检索与综述（13）
 
 ### [Elicit](https://labixiaoq.github.io/AI-tools/?view=tools&q=Elicit)
 
@@ -90,9 +124,25 @@
 
 - [AcademicForge](https://github.com/HughYau/AcademicForge)　求是作者维护的学术技能选配工具，可按研究环节寻找技能。
 
+### [PRISMA · 筛选流程图与检索清单](https://labixiaoq.github.io/AI-tools/?view=tools&q=PRISMA%20%C2%B7%20%E7%AD%9B%E9%80%89%E6%B5%81%E7%A8%8B%E5%9B%BE%E4%B8%8E%E6%A3%80%E7%B4%A2%E6%B8%85%E5%8D%95)
+
+- [PRISMA · 筛选流程图与检索清单](https://www.prisma-statement.org/prisma-2020-flow-diagram)　下载综述筛选流程图并核对各阶段数字
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=PRISMA%20%C2%B7%20%E7%AD%9B%E9%80%89%E6%B5%81%E7%A8%8B%E5%9B%BE%E4%B8%8E%E6%A3%80%E7%B4%A2%E6%B8%85%E5%8D%95)　150 = 115 + 35，35 = 4 + 31，31 = 16 + 15。流程图不代替检索式、平台和检索日期记录。
+  - [新综述 · 数据库与注册库 Word](https://www.prisma-statement.org/s/PRISMA_2020_flow_diagram_new_SRs_v1-lml8.docx)
+  - [新综述 · 含其他来源 Word](https://www.prisma-statement.org/s/PRISMA_2020_flow_diagram_new_SRs_v2-t3jp.docx)
+  - [PRISMA-S 检索报告清单](https://www.prisma-statement.org/prisma-search)
+  - [下载文献筛选练习表](reports/examples/screening.tsv)
+
+### [Cochrane Handbook · 资料提取字段](https://labixiaoq.github.io/AI-tools/?view=tools&q=Cochrane%20Handbook%20%C2%B7%20%E8%B5%84%E6%96%99%E6%8F%90%E5%8F%96%E5%AD%97%E6%AE%B5)
+
+- [Cochrane Handbook · 资料提取字段](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05)　用表 5.3.a 设计双人复核的数据提取表
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Cochrane%20Handbook%20%C2%B7%20%E8%B5%84%E6%96%99%E6%8F%90%E5%8F%96%E5%AD%97%E6%AE%B5)　120−114 恰好为 6 只能形成假设。两人对齐任务 ID 或作者说明后再更新裁决列。
+  - [表 5.3.a · 提取项](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05#table-5-3-a)
+  - [表 5.2.a · 资料来源对照](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05#table-5-2-a)
+
 <a id="group-3"></a>
 
-## 调研与资料整理（11）
+## 调研与资料整理（14）
 
 ### [Deep Research](https://labixiaoq.github.io/AI-tools/?view=tools&q=Deep%20Research)
 
@@ -139,9 +189,27 @@
 
 - [Hacker News 社区跟踪 · hackernews](https://clawhub.ai/gchapim/skills/hackernews)　读取公开讨论。保留评论链接和发表时间。
 
+### [Pew Research Center · 问卷措辞案例](https://labixiaoq.github.io/AI-tools/?view=tools&q=Pew%20Research%20Center%20%C2%B7%20%E9%97%AE%E5%8D%B7%E6%8E%AA%E8%BE%9E%E6%A1%88%E4%BE%8B)
+
+- [Pew Research Center · 问卷措辞案例](https://www.pewresearch.org/writing-survey-questions/)　比较题序、选项和措辞怎样改变回答
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Pew%20Research%20Center%20%C2%B7%20%E9%97%AE%E5%8D%B7%E6%8E%AA%E8%BE%9E%E6%A1%88%E4%BE%8B)　问题不预设工具准确。跳题与回答“0 篇”分别编码。若要比较往年结果，应记录问题和选项变动。
+  - [延伸实例 · 样本加权方法](https://www.pewresearch.org/methods/2018/01/26/how-different-weighting-methods-work/)
+
+### [GOV.UK · 用户访谈与分析](https://labixiaoq.github.io/AI-tools/?view=tools&q=GOV.UK%20%C2%B7%20%E7%94%A8%E6%88%B7%E8%AE%BF%E8%B0%88%E4%B8%8E%E5%88%86%E6%9E%90)
+
+- [GOV.UK · 用户访谈与分析](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)　从讨论提纲到现场访谈和观察归类
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=GOV.UK%20%C2%B7%20%E7%94%A8%E6%88%B7%E8%AE%BF%E8%B0%88%E4%B8%8E%E5%88%86%E6%9E%90)　不能把自述写成亲眼观察，也不能从一人经历推断普遍失败率。
+  - [真实项目 · 在线客服访谈](https://userresearch.blog.gov.uk/2016/12/20/researching-with-webchat-advisers-and-managers/)
+  - [访谈后的分析步骤](https://www.gov.uk/service-manual/user-research/analyse-a-research-session)
+
+### [NN/g · 用户研究方法地图](https://labixiaoq.github.io/AI-tools/?view=tools&q=NN/g%20%C2%B7%20%E7%94%A8%E6%88%B7%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E5%9C%B0%E5%9B%BE)
+
+- [NN/g · 用户研究方法地图](https://www.nngroup.com/articles/which-ux-research-methods/)　按问题类型选择研究方法和验证顺序
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=NN/g%20%C2%B7%20%E7%94%A8%E6%88%B7%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E5%9C%B0%E5%9B%BE)　两项数据的分母可能不同。观察能暴露原因线索，不能据几次访谈估算全体比例。
+
 <a id="group-4"></a>
 
-## 科研绘图与数据（11）
+## 科研绘图与数据（12）
 
 ### [Matplotlib](https://labixiaoq.github.io/AI-tools/?view=tools&q=Matplotlib)
 
@@ -194,6 +262,12 @@
   - [查看案例](https://labixiaoq.github.io/AI-tools/?q=From%20Data%20to%20Viz)　确认两幅图使用同一批数据。没有逐次样本时不补画分布或置信区间。
   - [对比两种画法 · 导出 SVG 和 CSV](reports/examples/compare.html)
 
+### [Datawrapper · 两点范围图](https://labixiaoq.github.io/AI-tools/?view=tools&q=Datawrapper%20%C2%B7%20%E4%B8%A4%E7%82%B9%E8%8C%83%E5%9B%B4%E5%9B%BE)
+
+- [Datawrapper · 两点范围图](https://www.datawrapper.de/docs/how-to-create-a-range-plot)　把成对数值整理成可导入的范围图数据
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Datawrapper%20%C2%B7%20%E4%B8%A4%E7%82%B9%E8%8C%83%E5%9B%B4%E5%9B%BE)　不能按数值大小重新排列两列。图注注明单位为分钟、越低越好。
+  - [在线比较两种成对图形](reports/examples/compare.html)
+
 <a id="group-5"></a>
 
 ## 流程图与白板（7）
@@ -228,7 +302,7 @@
 
 <a id="group-6"></a>
 
-## 演示与 PPT（7）
+## 演示与 PPT（10）
 
 ### [Gamma](https://labixiaoq.github.io/AI-tools/?view=tools&q=Gamma)
 
@@ -259,6 +333,30 @@
 
 - [把 HTML 看板放到演示设备 · canvas](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/canvas/SKILL.md)　需要已配对且支持 Canvas 的 OpenClaw 节点。
 
+### [Quarto · 源码与 PowerPoint 成品](https://labixiaoq.github.io/AI-tools/?view=tools&q=Quarto%20%C2%B7%20%E6%BA%90%E7%A0%81%E4%B8%8E%20PowerPoint%20%E6%88%90%E5%93%81)
+
+- [Quarto · 源码与 PowerPoint 成品](https://quarto.org/docs/presentations/powerpoint.html)　对照 QMD 源码和 PPTX，复用可版本管理的幻灯片
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Quarto%20%C2%B7%20%E6%BA%90%E7%A0%81%E4%B8%8E%20PowerPoint%20%E6%88%90%E5%93%81)　核对讲者备注不出现在正文中。本站小样提供源码，未用本机 PowerPoint 验证版式。
+  - [官方成品画廊](https://quarto.org/docs/gallery/)
+  - [同一演示的 QMD](https://github.com/quarto-dev/quarto-gallery/blob/main/presentations/powerpoint/powerpoint.qmd)
+  - [同一演示的 PPTX](https://quarto-dev.github.io/quarto-gallery/presentations/powerpoint/powerpoint.pptx)
+  - [下载组会模板源码](reports/examples/lab-meeting.qmd)
+
+### [THU Beamer Theme · 中文报告](https://labixiaoq.github.io/AI-tools/?view=tools&q=THU%20Beamer%20Theme%20%C2%B7%20%E4%B8%AD%E6%96%87%E6%8A%A5%E5%91%8A)
+
+- [THU Beamer Theme · 中文报告](https://www.overleaf.com/latex/templates/thu-beamer-theme/vwnqmzndvwyb)　从可预览的中文 Beamer 模板制作带公式的报告
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=THU%20Beamer%20Theme%20%C2%B7%20%E4%B8%AD%E6%96%87%E6%8A%A5%E5%91%8A)　检查中文字体、公式是否越界以及页脚署名。清除不适用于本次汇报的校徽或单位信息。
+  - [直接预览原版 PDF](https://www.overleaf.com/latex/templates/thu-beamer-theme/vwnqmzndvwyb.pdf)
+  - [中文模板介绍](https://www.latexstudio.net/index/details/index/mid/215.html)
+
+### [Storytelling with Data · 改稿对照](https://labixiaoq.github.io/AI-tools/?view=tools&q=Storytelling%20with%20Data%20%C2%B7%20%E6%94%B9%E7%A8%BF%E5%AF%B9%E7%85%A7)
+
+- [Storytelling with Data · 改稿对照](https://www.storytellingwithdata.com/makeovers)　从前后对照案例学习怎样删掉一页里的干扰信息
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Storytelling%20with%20Data%20%C2%B7%20%E6%94%B9%E7%A8%BF%E5%AF%B9%E7%85%A7)　对比相差 17 个百分点。没有分步日志前，不把原因归给某个组件。
+  - [演示改稿全过程](https://www.storytellingwithdata.com/blog/a-quick-presentation-makeover)
+  - [热力图重做案例](https://www.storytellingwithdata.com/blog/2020/10/15/a-heatmap-makeover)
+  - [下载组会模板源码](reports/examples/lab-meeting.qmd)
+
 <a id="group-7"></a>
 
 ## 图像生成与设计（5）
@@ -286,7 +384,7 @@
 
 <a id="group-8"></a>
 
-## 视频与音频（7）
+## 视频与音频（8）
 
 ### [可灵 Kling AI](https://labixiaoq.github.io/AI-tools/?view=tools&q=%E5%8F%AF%E7%81%B5%20Kling%20AI)
 
@@ -316,6 +414,12 @@
 
 - [离线朗读学习卡片 · sherpa-onnx-tts](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sherpa-onnx-tts/SKILL.md)　准备本地 sherpa-onnx 运行时和支持目标语言的语音模型。
 - [为短视频准备旁白试听 · sag](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sag/SKILL.md)　sag 使用 ElevenLabs 服务。先用原创文字核对分句。
+
+### [ReadWriteThink · 从文本到分镜](https://labixiaoq.github.io/AI-tools/?view=tools&q=ReadWriteThink%20%C2%B7%20%E4%BB%8E%E6%96%87%E6%9C%AC%E5%88%B0%E5%88%86%E9%95%9C)
+
+- [ReadWriteThink · 从文本到分镜](https://www.readwritethink.org/classroom-resources/lesson-plans/storyboarding-transformation-jekyll)　把文本证据转换为镜头、声音和动作
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=ReadWriteThink%20%C2%B7%20%E4%BB%8E%E6%96%87%E6%9C%AC%E5%88%B0%E5%88%86%E9%95%9C)　原句没有交代目的地和人物关系。停顿和空位属于导演选择，不能当成原文事实。
+  - [原教案的阅读记录表](https://www.readwritethink.org/files/resources/lesson-docs/JekyllNoteGuide.pdf)
 
 <a id="group-9"></a>
 
@@ -434,7 +538,7 @@
 
 <a id="group-11"></a>
 
-## Codex 与 Agent（31）
+## Codex 与 Agent（32）
 
 ### [Codex Skills](https://labixiaoq.github.io/AI-tools/?view=tools&q=Codex%20Skills)
 
@@ -560,6 +664,11 @@
 
 - [查看后台作业进度 · tmux](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/tmux/SKILL.md)　只读指定 tmux 窗格的输出，先核对会话名。
 
+### [Thinking in React · 可筛选列表](https://labixiaoq.github.io/AI-tools/?view=tools&q=Thinking%20in%20React%20%C2%B7%20%E5%8F%AF%E7%AD%9B%E9%80%89%E5%88%97%E8%A1%A8)
+
+- [Thinking in React · 可筛选列表](https://react.dev/learn/thinking-in-react)　从官方交互案例推导组件、状态与验收用例
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Thinking%20in%20React%20%C2%B7%20%E5%8F%AF%E7%AD%9B%E9%80%89%E5%88%97%E8%A1%A8)　筛选结果由源列表和输入计算。重置两项控件后应恢复三行，源数据次序不变。
+
 <a id="group-12"></a>
 
 ## 产品与用户研究（4）
@@ -602,7 +711,7 @@
 
 <a id="group-15"></a>
 
-## 求职与团队协作（8）
+## 求职与团队协作（9）
 
 ### [Onboarding](https://labixiaoq.github.io/AI-tools/?view=tools&q=Onboarding)
 
@@ -635,6 +744,22 @@
 ### [按日期回查 WhatsApp 对话 · wacli](https://labixiaoq.github.io/AI-tools/?view=tools&q=%E6%8C%89%E6%97%A5%E6%9C%9F%E5%9B%9E%E6%9F%A5%20WhatsApp%20%E5%AF%B9%E8%AF%9D%20%C2%B7%20wacli)
 
 - [按日期回查 WhatsApp 对话 · wacli](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/wacli/SKILL.md)　wacli 需要已授权的账户。可先用导出的单个群聊。
+
+### [Atlassian · 项目预演工作坊](https://labixiaoq.github.io/AI-tools/?view=tools&q=Atlassian%20%C2%B7%20%E9%A1%B9%E7%9B%AE%E9%A2%84%E6%BC%94%E5%B7%A5%E4%BD%9C%E5%9D%8A)
+
+- [Atlassian · 项目预演工作坊](https://www.atlassian.com/team-playbook/plays/pre-mortem)　给项目启动会安排风险讨论和行动跟踪
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Atlassian%20%C2%B7%20%E9%A1%B9%E7%9B%AE%E9%A2%84%E6%BC%94%E5%B7%A5%E4%BD%9C%E5%9D%8A)　这是压缩版会程。明确谁验证、何时决定、用什么证据恢复，不把“加强沟通”当成行动。
+  - [可复制的 Confluence 模板](https://www.atlassian.com/software/confluence/templates/premortem)
+
+<a id="group-16"></a>
+
+## 教学与课程设计（1）
+
+### [ReadWriteThink · 同伴互评教案](https://labixiaoq.github.io/AI-tools/?view=tools&q=ReadWriteThink%20%C2%B7%20%E5%90%8C%E4%BC%B4%E4%BA%92%E8%AF%84%E6%95%99%E6%A1%88)
+
+- [ReadWriteThink · 同伴互评教案](https://www.readwritethink.org/classroom-resources/lesson-plans/peer-edit-perfection)　用现成教案练习具体、可行动的反馈
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=ReadWriteThink%20%C2%B7%20%E5%90%8C%E4%BC%B4%E4%BA%92%E8%AF%84%E6%95%99%E6%A1%88)　把语法纠错和写作偏好分开，不替学生编出树种。
+  - [同伴评阅策略指南](https://www.readwritethink.org/professional-development/strategy-guides/peer-review)
 
 <a id="group-17"></a>
 

@@ -2,11 +2,11 @@
 
 [在线浏览](https://labixiaoq.github.io/AI-tools/) · [精选手册](CATALOG.md) · [工具导航](TOOLS.md) · [历史来源与许可](THIRD_PARTY.md)
 
-共 313 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
+共 320 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
 
 <a id="group-1"></a>
 
-## 论文写作与润色（21）
+## 论文写作与润色（24）
 
 ### [论文保真编辑与结论核对](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E4%BF%9D%E7%9C%9F%E7%BC%96%E8%BE%91%E4%B8%8E%E7%BB%93%E8%AE%BA%E6%A0%B8%E5%AF%B9)
 
@@ -24,6 +24,33 @@
 ### [Humanizer 中文版](https://labixiaoq.github.io/AI-tools/?view=main&q=Humanizer%20%E4%B8%AD%E6%96%87%E7%89%88)
 
 - [Humanizer 中文版](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md)　清理模板化表达，同时保留结论强度。
+
+### [Research Paper Writing · 引言结构](https://labixiaoq.github.io/AI-tools/?view=main&q=Research%20Paper%20Writing%20%C2%B7%20%E5%BC%95%E8%A8%80%E7%BB%93%E6%9E%84)
+
+- [Research Paper Writing · 引言结构](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/SKILL.md)　用反向提纲查引言中缺失的论证
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Research%20Paper%20Writing%20%C2%B7%20%E5%BC%95%E8%A8%80%E7%BB%93%E6%9E%84)　把“出现过旧规则”和“旧规则导致失败”分开。42 到 46 是多完成 4 项，不能全归给时间戳。
+  - [章节范例索引](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/examples/index.md)
+  - [引言模板对照](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/examples/introduction-examples.md)
+  - [原版写作步骤](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/introduction.md)
+  - [下载论点与证据核对表](reports/examples/claim-check.md)
+
+### [Nature Paper Skills · 结果段修订](https://labixiaoq.github.io/AI-tools/?view=main&q=Nature%20Paper%20Skills%20%C2%B7%20%E7%BB%93%E6%9E%9C%E6%AE%B5%E4%BF%AE%E8%AE%A2)
+
+- [Nature Paper Skills · 结果段修订](https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/skills/core/results-section-revision/SKILL.md)　从按图报数改成围绕问题组织结果
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Nature%20Paper%20Skills%20%C2%B7%20%E7%BB%93%E6%9E%9C%E6%AE%B5%E4%BF%AE%E8%AE%A2)　成功率差 7 个百分点，中位延迟差 1.7 秒。保持两处统计量的定义，不写整体优于或显著。
+  - [作者交互改稿示例](https://boom5426.github.io/Nature-Paper-Skills/examples/first-revision/)
+  - [论点与证据映射](https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/examples/claim-evidence-map-example.md)
+  - [示例材料说明](https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/examples/first-run/README.md)
+  - [下载论点与证据核对表](reports/examples/claim-check.md)
+
+### [AI Research Writing · 实验记录到论文](https://labixiaoq.github.io/AI-tools/?view=main&q=AI%20Research%20Writing%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95%E5%88%B0%E8%AE%BA%E6%96%87)
+
+- [AI Research Writing · 实验记录到论文](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/SKILL.md)　对照 LaTeX 成稿与构建记录查证实验来源
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=AI%20Research%20Writing%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95%E5%88%B0%E8%AE%BA%E6%96%87)　兼容环境数与实际覆盖环境数分开。检查记录能证明某一步通过，不能证明实验结论成立。
+  - [示例论文 LaTeX 源码](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/paper/main.tex)
+  - [同一篇论文 PDF](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/paper/main.pdf)
+  - [构建检查记录](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/build_check.md)
+  - [下载论点与证据核对表](reports/examples/claim-check.md)
 
 ### [从实验记录写摘要](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%BB%8E%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95%E5%86%99%E6%91%98%E8%A6%81)
 
@@ -127,9 +154,15 @@
 
 - [综述筛选分歧仲裁](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L53-L55)　用【纳入条件】【排除条件】【摘要】【两名筛选者的理由】做复核。按条件给出证据位置、满足或不满足、信息不足。正文缺失时不要直接判为不满足。输出分歧来源、建议标签和需要从全文查的一句话。
 
-### [Literature Review](https://labixiaoq.github.io/AI-tools/?view=main&q=Literature%20Review)
+### [Literature Review · 综述与检索记录](https://labixiaoq.github.io/AI-tools/?view=main&q=Literature%20Review%20%C2%B7%20%E7%BB%BC%E8%BF%B0%E4%B8%8E%E6%A3%80%E7%B4%A2%E8%AE%B0%E5%BD%95)
 
 - [Literature Review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/literature-review/SKILL.md)　查看综述检索、筛选与综合步骤
+- [Literature Review · 检索日志与综述样稿](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/SKILL.md)　从检索日志逐步追到综述成稿
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Literature%20Review%20%C2%B7%20%E6%A3%80%E7%B4%A2%E6%97%A5%E5%BF%97%E4%B8%8E%E7%BB%BC%E8%BF%B0%E6%A0%B7%E7%A8%BF)　同一论文的重复索引和同一研究的不同报告是两种情况。不要把 2 份报告写成 2 项独立研究。
+  - [作者分轮检索日志](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/examples/wildfire-streamflow/sources/search_log.md)
+  - [空白综述模板](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/assets/review_template.md)
+  - [对应的综述 PDF](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/examples/wildfire-streamflow/wildfire_streamflow_review.pdf)
+  - [下载文献筛选练习表](reports/examples/screening.tsv)
 
 ### [Claude Scholar](https://labixiaoq.github.io/AI-tools/?view=main&q=Claude%20Scholar)
 
@@ -165,7 +198,7 @@
 
 <a id="group-3"></a>
 
-## 调研与资料整理（19）
+## 调研与资料整理（20）
 
 ### [多来源证据对比](https://labixiaoq.github.io/AI-tools/?view=main&q=%E5%A4%9A%E6%9D%A5%E6%BA%90%E8%AF%81%E6%8D%AE%E5%AF%B9%E6%AF%94)
 
@@ -246,6 +279,12 @@
 ### [把公开网页整理成可读资料 · jina-reader](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%8A%8A%E5%85%AC%E5%BC%80%E7%BD%91%E9%A1%B5%E6%95%B4%E7%90%86%E6%88%90%E5%8F%AF%E8%AF%BB%E8%B5%84%E6%96%99%20%C2%B7%20jina-reader)
 
 - [把公开网页整理成可读资料 · jina-reader](https://clawhub.ai/ericsantos/skills/jina-reader)　Jina Reader 会把网址提交到外部服务。只用于公开、允许读取的页面。
+
+### [GitHub Research · 开源项目选型](https://labixiaoq.github.io/AI-tools/?view=main&q=GitHub%20Research%20%C2%B7%20%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E9%80%89%E5%9E%8B)
+
+- [GitHub Research · 开源项目选型](https://github.com/lingzhi227/agent-research-skills/blob/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/github-research/SKILL.md)　用分阶段报告比较仓库的真实可复现性
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=GitHub%20Research%20%C2%B7%20%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E9%80%89%E5%9E%8B)　评估表分列版本、数据来源、许可、离线依赖、运行结果和待证事项。优先试验与最终推荐分开。
+  - [工作流与报告脚本目录](https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/github-research)
 
 <a id="group-4"></a>
 
@@ -427,11 +466,26 @@
 
 <a id="group-6"></a>
 
-## 演示与 PPT（23）
+## 演示与 PPT（26）
 
 ### [论文图表转演示](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8%E8%BD%AC%E6%BC%94%E7%A4%BA)
 
 - [论文图表转演示](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md)　将论文图表或实验记录转成组会、答辩、技术分享的逐页讲稿或可编辑演示，重点核对图表来源和讲解时长。
+
+### [Slide Maker · 可编辑组会报告](https://labixiaoq.github.io/AI-tools/?view=main&q=Slide%20Maker%20%C2%B7%20%E5%8F%AF%E7%BC%96%E8%BE%91%E7%BB%84%E4%BC%9A%E6%8A%A5%E5%91%8A)
+
+- [Slide Maker · 可编辑组会报告](https://github.com/addsumtech/slides_maker/blob/5372845e6132e7d32515538a047585d0ca741739/skills/slide-maker/SKILL.md)　拆解真实 15 页论文报告的表格、图表与讲述顺序
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Slide%20Maker%20%C2%B7%20%E5%8F%AF%E7%BC%96%E8%BE%91%E7%BB%84%E4%BC%9A%E6%8A%A5%E5%91%8A)　检查两组分母、延迟单位和未做的实验。示例 PPTX 里存在原生对象，不保证每个视觉元素均可编辑。
+  - [作者 15 页组会 PPTX](https://slides.addsumtech.com/templates/decks/en/transformer-talk/template.pptx)
+  - [原版模板画廊](https://slides.addsumtech.com/?lang=zh)
+  - [下载组会模板源码](reports/examples/lab-meeting.qmd)
+
+### [BrandDocs · 沿用现有 PPT 母版](https://labixiaoq.github.io/AI-tools/?view=main&q=BrandDocs%20%C2%B7%20%E6%B2%BF%E7%94%A8%E7%8E%B0%E6%9C%89%20PPT%20%E6%AF%8D%E7%89%88)
+
+- [BrandDocs · 沿用现有 PPT 母版](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md)　对照原生季报样例学习保留品牌布局
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=BrandDocs%20%C2%B7%20%E6%B2%BF%E7%94%A8%E7%8E%B0%E6%9C%89%20PPT%20%E6%AF%8D%E7%89%88)　不要只修改图上标签。检查源数据、坐标轴、单位与备注是否同步，另存后确认仍可编辑。
+  - [13 页 PPTX 模板](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/examples/templates/branddocs_template.pptx)
+  - [模板说明与构建入口](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/examples/README.md)
 
 ### [论文变组会 PPT](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AE%BA%E6%96%87%E5%8F%98%E7%BB%84%E4%BC%9A%20PPT)
 
@@ -522,6 +576,13 @@
 ### [核对 PPT 模板与可编辑图表 · powerpoint-pptx](https://labixiaoq.github.io/AI-tools/?view=main&q=%E6%A0%B8%E5%AF%B9%20PPT%20%E6%A8%A1%E6%9D%BF%E4%B8%8E%E5%8F%AF%E7%BC%96%E8%BE%91%E5%9B%BE%E8%A1%A8%20%C2%B7%20powerpoint-pptx)
 
 - [核对 PPT 模板与可编辑图表 · powerpoint-pptx](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx)　先列出母版、占位符、图表数据、备注，再分别检查内容和版面。
+
+### [Gorden PPT · 中文开题模板](https://labixiaoq.github.io/AI-tools/?view=main&q=Gorden%20PPT%20%C2%B7%20%E4%B8%AD%E6%96%87%E5%BC%80%E9%A2%98%E6%A8%A1%E6%9D%BF)
+
+- [Gorden PPT · 中文开题模板](https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/SKILL.md)　从中文模板目录挑选适合开题的页面
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Gorden%20PPT%20%C2%B7%20%E4%B8%AD%E6%96%87%E5%BC%80%E9%A2%98%E6%A8%A1%E6%9D%BF)　原样本为 39 页备选版式，不能直接当连续报告。只保留自己能讲清的页，给预期结果标注“待验证”。
+  - [中文模板索引](https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/templates/INDEX.md)
+  - [开题报告 PPTX 源文件](https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/templates/thesis-formula/template.pptx)
 
 <a id="group-7"></a>
 

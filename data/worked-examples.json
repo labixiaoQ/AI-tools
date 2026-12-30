@@ -299,5 +299,352 @@
     },
     "links": {},
     "topic": "figures"
+  },
+  "Research Paper Writing · 引言结构": {
+    "topic": "paper",
+    "label": "用反向提纲查引言中缺失的论证",
+    "how": "先看项目的分节模板和引言范例索引。给每段写一句功能说明，再检查从痛点到方法是否缺了一步。本站仅保存入口，分节资料见原仓库。",
+    "task": "下面是引言提纲。① 多轮智能体要跨会话工作。② 我们给经历添加时间戳。③ 在 80 个任务上，设置过期时间后完成数从 42 升到 46。已知 9 次失败中出现过旧规则。请写一版反向提纲、补两句过渡，并标出还缺哪种对照。不要补造引用。",
+    "result": "缺口在①和②之间。可补为“跨会话保留的指令可能在需求变化后失效。我们在 9 次失败中观察到旧规则仍被引用，因此考察能否用时间信息限制旧规则的使用。”需要区分仅加时间戳与实际启用过期策略的效果。",
+    "check": "把“出现过旧规则”和“旧规则导致失败”分开。42 到 46 是多完成 4 项，不能全归给时间戳。",
+    "links": {
+      "https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/examples/index.md": "章节范例索引",
+      "https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/examples/introduction-examples.md": "引言模板对照",
+      "https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/references/introduction.md": "原版写作步骤"
+    },
+    "files": {
+      "reports/examples/claim-check.md": "下载论点与证据核对表"
+    }
+  },
+  "Nature Paper Skills · 结果段修订": {
+    "topic": "paper",
+    "label": "从按图报数改成围绕问题组织结果",
+    "how": "对照项目的交互改稿示例和证据表。先锁定图号、数据与限制，再改段落。项目为社区作品，示例是模拟稿。",
+    "task": "原文“Fig. 2 shows that B scored 71%. Fig. 3 shows the latency.” 图 2 中 A=64%、B=71%，各 100 次。图 3 的中位延迟分别为 2.1 秒、3.8 秒。请改成两句英文结果，先回答成功率，再交代代价，保留图号。未做显著性检验。",
+    "result": "B completed 71 of 100 tasks, compared with 64 for A (Fig. 2). Median latency increased from 2.1 s for A to 3.8 s for B (Fig. 3).",
+    "check": "成功率差 7 个百分点，中位延迟差 1.7 秒。保持两处统计量的定义，不写整体优于或显著。",
+    "links": {
+      "https://boom5426.github.io/Nature-Paper-Skills/examples/first-revision/": "作者交互改稿示例",
+      "https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/examples/claim-evidence-map-example.md": "论点与证据映射",
+      "https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/examples/first-run/README.md": "示例材料说明"
+    },
+    "files": {
+      "reports/examples/claim-check.md": "下载论点与证据核对表"
+    }
+  },
+  "AI Research Writing · 实验记录到论文": {
+    "topic": "paper",
+    "label": "对照 LaTeX 成稿与构建记录查证实验来源",
+    "how": "同一套范例提供论文源码、编译成品和检查记录。先划分项目描述、实测结果和未运行的设想，再决定哪些能进正文。",
+    "task": "现有文件清单如下。run.csv 有 24 次已完成记录，plan.md 承诺 30 次，README 说支持三种环境，日志只出现两种。请按“证据文件、可写入正文的话、还需核实”输出短表，再写英文实验设置。不要编写缺失的六次数据。",
+    "result": "run.csv 支持 24 次完成记录和两种已观察环境。计划中的另外六次状态未知。README 描述兼容性。可写作 “The available logs contain 24 completed runs across two environments.”",
+    "check": "兼容环境数与实际覆盖环境数分开。检查记录能证明某一步通过，不能证明实验结论成立。",
+    "links": {
+      "https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/paper/main.tex": "示例论文 LaTeX 源码",
+      "https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/paper/main.pdf": "同一篇论文 PDF",
+      "https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/examples/paper-about-ai-research-writing-skill/build_check.md": "构建检查记录"
+    },
+    "files": {
+      "reports/examples/claim-check.md": "下载论点与证据核对表"
+    }
+  },
+  "MIT CommKit · 批注论文": {
+    "topic": "paper",
+    "label": "对照批注原稿拆解引言和结果段",
+    "how": "从引言批注稿读出每段作用，切到结果示例看作者如何交代实验理由。把自己的段落带进去逐句标注。",
+    "task": "“长任务会中断。我们测了三种恢复方法。表 2 给出结果。保存检查点多完成了 8 项。”请标注每句功能，指出读者无法复核的部分，并给出要回查表 2 的字段清单。",
+    "result": "首句交代问题，第二句给出比较对象的数量，第三句仅定位表格，末句有结果但缺对照。回查基线名、总任务数、完成判定、中断位置和重试预算，再把表号移到具体发现后。",
+    "check": "保留“多完成 8 项”的单位。缺分母时不换算百分比，不替原文指定基线。",
+    "links": {
+      "https://mitcommlab.mit.edu/broad/wp-content/uploads/sites/5/2016/09/Broad_CommKit_Journal-Intro-AAE2.pdf": "带批注的引言 PDF",
+      "https://mitcommlab.mit.edu/be/commkit/journal-article-results/": "结果段写作说明",
+      "https://mitcommlab.mit.edu/be/wp-content/uploads/sites/2/2016/08/BE-CommLab-journal-results-aae1.pdf": "带批注的结果段 PDF"
+    },
+    "files": {
+      "reports/examples/claim-check.md": "下载论点与证据核对表"
+    }
+  },
+  "Nature · 摘要逐句批注": {
+    "topic": "paper",
+    "label": "看一页真实论文摘要怎样安排背景、问题和发现",
+    "how": "从 Nature 的带批注示例中辨认句子作用。只借用结构，具体字数和格式按目标期刊核对。",
+    "task": "把材料压缩成给跨学科读者看的三句英文摘要。背景是助手在中断后可能重复操作。方法是记录最后一次确认。相同的 60 个测试流程中，基线重复操作 12 次，新方法 5 次。没测真实用户。不要添加显著性结论。",
+    "result": "Assistants can repeat actions when resuming interrupted tasks. We stored the last confirmed action before resumption. Across the same 60 test workflows, we recorded five repeated actions with this approach and twelve with the baseline.",
+    "check": "重复操作次数不等于发生问题的用户数。没有真实用户数据，摘要只讨论测试流程。",
+    "links": {},
+    "files": {
+      "reports/examples/claim-check.md": "下载论点与证据核对表"
+    }
+  },
+  "Stanford CS224N · 项目报告库": {
+    "topic": "paper",
+    "label": "对照同领域课程报告怎样界定研究问题",
+    "how": "从课程项目页选两份主题相近的报告。比如搜索 Context Under Pressure，再按任务或方法补一个对照。将可访问的 PDF 或摘录交给助手。",
+    "task": "我要写一篇关于上下文长度的课程论文。请从我附上的两篇报告各找一句研究问题和一处评测定义，记下页码、上下文单位、任务、对照和失败判据。没有正文就只给待填表，不能据标题推测实验结果。",
+    "result": "表头可用“标题／页码／长度单位／任务／比较对象／失败判据”。如果一篇按 token、另一篇按对话轮数，先并列报告，缺少换算依据时不合并排名。",
+    "check": "课程报告不能直接当同行评议结论。个别外链可能需要访问权限，保留原项目页方便回查。",
+    "links": {},
+    "files": {}
+  },
+  "ACL 官方 LaTeX 样稿": {
+    "topic": "paper",
+    "label": "在完整论文样稿里定位匿名开关和参考文献",
+    "how": "从 ACL 官方样式仓库取得完整文件。先阅读示例 tex 的投稿配置，再对照会议当届说明，在副本中验证匿名版本。",
+    "task": "我有一份 ACL 风格稿件。主文件沿用终稿配置，附录写了实验室名称，致谢含项目号，正文还引用了自有数据集。请按官方样稿列出匿名检查顺序，标出必须人工核对的地方，不改原稿。",
+    "result": "先核对当届规则和样式选项。在副本启用审稿配置，再查致谢、附录、链接和补充文件，最后打开生成的 PDF 核对可见作者信息及文件属性。自引逐条检查，不能一律删除。",
+    "check": "匿名选项不能覆盖附录中的自由文本。保留参考文献可追溯性，记录模板版本和实际编译结果。",
+    "links": {
+      "https://acl-org.github.io/ACLPUB/formatting.html": "官方格式说明",
+      "https://github.com/acl-org/acl-style-files/blob/d5adc823ff0f80f98c80405ca0ab66c68e684409/README.md": "模板文件与使用说明"
+    },
+    "files": {}
+  },
+  "ThuThesis · 中文学位论文样稿": {
+    "topic": "paper",
+    "label": "按主文件和章节样例排查中文学位论文结构",
+    "how": "查看示例主文件及第一章，按上游说明安装完整模板。适用范围按学校和院系要求自行核对。",
+    "task": "我准备迁移现有学位论文。当前有 main.tex、第一章、图目录和 refs.bib，正文手写“见第 3 图”，图文件路径不统一。请参考 ThuThesis 先列一个单章迁移方案，避免直接改整篇。",
+    "result": "先在副本编译空白示例，随后只接入第一章、一张图和一条文献。图注后设置标签，正文使用交叉引用。检查目录、图号、页码和引用后再迁移后续章节。",
+    "check": "模板能编译不代表院系验收通过。核对中英文摘要、封面字段、字体和参考文献要求。",
+    "links": {
+      "https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/data/chap01.tex": "第一章示例",
+      "https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/README.md": "使用说明"
+    },
+    "files": {}
+  },
+  "Literature Review · 检索日志与综述样稿": {
+    "topic": "research",
+    "label": "从检索日志逐步追到综述成稿",
+    "how": "先看野火与径流综述的多轮检索记录，再对照 Markdown 模板和成稿。此版本与站内 K-Dense 入口同源，保留为案例分支。完整运行还需检索服务与配套脚本。",
+    "task": "练习表里有 7 条模拟记录。纳入有真实中断测试且报告恢复表现的研究。先按记录去重，再按研究归并。请列出每步的记录数、报告数和研究数，无法取得全文的单列。只处理给定表，不外查。",
+    "result": "7 条记录去掉 1 条重复，余 6 条。题摘排除 2 条，寻求全文 4 份，1 份未取得，评估 3 份，排除 1 份，余 2 份报告指向同一项研究。",
+    "check": "同一论文的重复索引和同一研究的不同报告是两种情况。不要把 2 份报告写成 2 项独立研究。",
+    "links": {
+      "https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/examples/wildfire-streamflow/sources/search_log.md": "作者分轮检索日志",
+      "https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/assets/review_template.md": "空白综述模板",
+      "https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/examples/wildfire-streamflow/wildfire_streamflow_review.pdf": "对应的综述 PDF"
+    },
+    "files": {
+      "reports/examples/screening.tsv": "下载文献筛选练习表"
+    }
+  },
+  "PRISMA · 筛选流程图与检索清单": {
+    "topic": "research",
+    "label": "下载综述筛选流程图并核对各阶段数字",
+    "how": "先按新综述或更新综述、是否有其他来源选择相应 Word 模板。下面是新综述，只从数据库检索。检索策略另用 PRISMA-S 检查。",
+    "task": "数据库检出 180 条记录，查重删 30 条。题摘排除 115 条，未取得全文 4 份。全文排除原因互斥，分别是设计不符 9 份和任务不符 7 份。纳入报告中有两对各自属于同一研究，其余均独立。请填流程图各节点并复算。",
+    "result": "筛查 150 条，寻求 35 份全文，实际评估 31 份，全文排除 16 份，纳入 15 份报告。两对各少计 1 项，最终是 13 项研究。",
+    "check": "150 = 115 + 35，35 = 4 + 31，31 = 16 + 15。流程图不代替检索式、平台和检索日期记录。",
+    "links": {
+      "https://www.prisma-statement.org/s/PRISMA_2020_flow_diagram_new_SRs_v1-lml8.docx": "新综述 · 数据库与注册库 Word",
+      "https://www.prisma-statement.org/s/PRISMA_2020_flow_diagram_new_SRs_v2-t3jp.docx": "新综述 · 含其他来源 Word",
+      "https://www.prisma-statement.org/prisma-search": "PRISMA-S 检索报告清单"
+    },
+    "files": {
+      "reports/examples/screening.tsv": "下载文献筛选练习表"
+    }
+  },
+  "Cochrane Handbook · 资料提取字段": {
+    "topic": "research",
+    "label": "用表 5.3.a 设计双人复核的数据提取表",
+    "how": "从第 5 章查看数据来源与提取表设计，借用字段结构。下面迁移到软件评测，明确记录每个数字的出处。",
+    "task": "论文正文第 6 页写 120 个任务，附录 B 表 B2 写 114 个有效任务，代码说明写 6 个超时。请设计两名审阅者独立提取和处理冲突的表格。没有逐项日志。",
+    "result": "一行对应一个来源中的一个数字。记录研究 ID、报告版本、位置、原始表述、分母定义、提取人和裁决状态。先保留 120、114 和 6 三条记录，把“超时是否全部被排除”列为待查。",
+    "check": "120−114 恰好为 6 只能形成假设。两人对齐任务 ID 或作者说明后再更新裁决列。",
+    "links": {
+      "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05#table-5-3-a": "表 5.3.a · 提取项",
+      "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05#table-5-2-a": "表 5.2.a · 资料来源对照"
+    },
+    "files": {}
+  },
+  "Pew Research Center · 问卷措辞案例": {
+    "topic": "research",
+    "label": "比较题序、选项和措辞怎样改变回答",
+    "how": "阅读问卷写作指南中的题序与选项案例。先把问卷要测的行为拆开，再写问题和跳题条件。",
+    "task": "草稿问“你是否赞同继续使用高效又准确的 AI 检索？”我要调查研究生实际使用频率和核对习惯。请改成两道能直接试填的题，为没有用过的人设置跳题规则。",
+    "result": "第 1 题：过去 7 天中，有几天你使用 AI 检索论文？填 0–7，另设“记不清”。第 2 题：最近一次使用时，你打开了多少篇它推荐的原文？选 0、1、2–3、4 篇及以上、没有推荐、记不清。第 1 题选 0 则跳过第 2 题。",
+    "check": "问题不预设工具准确。跳题与回答“0 篇”分别编码。若要比较往年结果，应记录问题和选项变动。",
+    "links": {
+      "https://www.pewresearch.org/methods/2018/01/26/how-different-weighting-methods-work/": "延伸实例 · 样本加权方法"
+    },
+    "files": {}
+  },
+  "GOV.UK · 用户访谈与分析": {
+    "topic": "research",
+    "label": "从讨论提纲到现场访谈和观察归类",
+    "how": "先看政府服务团队访谈在线客服人员的真实案例，再用分析指南把观察、解释和建议分列。",
+    "task": "研究用户导出报告时的阻塞。受访者说“我点了三次，最后还是找同事拿的文件”。请写三个非诱导追问，并把当前线索整理成观察、可能原因、下一步验证。不要索取账号或文件内容。",
+    "result": "可追问“上次需要这份报告时，你先做了什么？”“每次点击后看到了什么？”“什么时候决定请同事帮忙？”已知是用户自述点击三次。权限、等待时间和提示不清都是待验证解释。下一轮用演示账号复现。",
+    "check": "不能把自述写成亲眼观察，也不能从一人经历推断普遍失败率。",
+    "links": {
+      "https://userresearch.blog.gov.uk/2016/12/20/researching-with-webchat-advisers-and-managers/": "真实项目 · 在线客服访谈",
+      "https://www.gov.uk/service-manual/user-research/analyse-a-research-session": "访谈后的分析步骤"
+    },
+    "files": {}
+  },
+  "NN/g · 用户研究方法地图": {
+    "topic": "research",
+    "label": "按问题类型选择研究方法和验证顺序",
+    "how": "先在方法图上定位行为或态度、定性或定量，再选可执行的证据组合。",
+    "task": "导出功能上线后，用户满意度问卷均分为 4.6/5，但日志中只有 58% 的启动最终完成。请给出下一周的调查方案，说明哪些数据能回答哪里出错、哪些材料能解释原因。",
+    "result": "先核对启动与完成事件是否同口径，按设备和步骤拆漏斗。随后在不同设备上招募完成者与未完成者进行任务观察，结束后再追问体验。另查问卷是否只向完成者弹出。",
+    "check": "两项数据的分母可能不同。观察能暴露原因线索，不能据几次访谈估算全体比例。",
+    "links": {},
+    "files": {}
+  },
+  "GitHub Research · 开源项目选型": {
+    "topic": "research",
+    "label": "用分阶段报告比较仓库的真实可复现性",
+    "how": "上游给出检索、筛选、分析和报告的步骤及输出目录。先让助手用公开文档做静态比较。完整脚本按 Claude Code 目录设计。",
+    "task": "候选甲 9000 Star，有在线演示但没有样例数据。候选乙 600 Star，有固定版本、样例输入和预期结果，最近一次公开测试失败。团队要求一周内离线复现。请给候选矩阵、优先核对顺序和淘汰条件。只分析材料，不运行代码。",
+    "result": "乙先检查失败测试对应的版本和依赖，确认是否影响目标路径。甲先查示例输入能否获得、是否依赖远程服务。两者均缺少离线通过证据，暂时不写“已复现”。",
+    "check": "评估表分列版本、数据来源、许可、离线依赖、运行结果和待证事项。优先试验与最终推荐分开。",
+    "links": {
+      "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/github-research": "工作流与报告脚本目录"
+    },
+    "files": {}
+  },
+  "Slide Maker · 可编辑组会报告": {
+    "topic": "slides",
+    "label": "拆解真实 15 页论文报告的表格、图表与讲述顺序",
+    "how": "先下载作者提供的 Inside the Transformer。在副本里打开第 4 页表格、第 7 和 11 页图表。本站检查了 PPTX 内部对象，未运行上游生成流程。实际生成还需原项目工具链。",
+    "task": "借用论文组会的讲述顺序，把实验材料规划成四页。基线成功 64/100、增加检索后 71/100，中位延迟 2.1 秒和 3.8 秒，未做等预算实验。逐页给结论式标题、原生对象和一句讲稿，不生成整页图片。",
+    "result": "① 检索能否改善完成率？用流程图交代唯一已知改动。② 多完成 7 项任务，用可编辑表格列完成数与分母。③ 中位延迟增加 1.7 秒，另画原生条形图。④ 先补等预算对照，再判断收益来自哪里。",
+    "check": "检查两组分母、延迟单位和未做的实验。示例 PPTX 里存在原生对象，不保证每个视觉元素均可编辑。",
+    "links": {
+      "https://slides.addsumtech.com/templates/decks/en/transformer-talk/template.pptx": "作者 15 页组会 PPTX",
+      "https://slides.addsumtech.com/?lang=zh": "原版模板画廊"
+    },
+    "files": {
+      "reports/examples/lab-meeting.qmd": "下载组会模板源码"
+    }
+  },
+  "BrandDocs · 沿用现有 PPT 母版": {
+    "topic": "slides",
+    "label": "对照原生季报样例学习保留品牌布局",
+    "how": "先用公开的 13 页合成季报练习。第 5 和 8 页有表格，第 6 页有图表。把样例换成自有模板前先清除客户数据及隐藏备注。",
+    "task": "请按这份季报的布局设计下一期。东区本季 120、上季 100，西区本季 80、上季 100，单位万元。列出哪些对象要改、哪些母版元素要保留，交付一份替换清单。不要把示例里的英文金额当我的数据。",
+    "result": "第 5 页表格可作为区域数据页，第 6 页图表更新内嵌数据。两期总额均为 200 万元，东区增加 20，西区减少 20。保留页脚位置和层级，核对币种、单位和季度名称。",
+    "check": "不要只修改图上标签。检查源数据、坐标轴、单位与备注是否同步，另存后确认仍可编辑。",
+    "links": {
+      "https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/examples/templates/branddocs_template.pptx": "13 页 PPTX 模板",
+      "https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/examples/README.md": "模板说明与构建入口"
+    },
+    "files": {}
+  },
+  "Gorden PPT · 中文开题模板": {
+    "topic": "slides",
+    "label": "从中文模板目录挑选适合开题的页面",
+    "how": "先对照模板索引，再打开 thesis-formula。上游声明仅供个人学习与研究，禁止商用。本站只提供来源和练习，不分发模板。",
+    "task": "我要做 8 分钟的开题报告，题目是“中断后的智能体任务恢复”。材料只有 12 条失败日志、一个拟议方案和两种待实现基线。请从开题模板的背景、意义、现状和方法几个部分选取所需页面，安排时间，不虚构实验结果。",
+    "result": "背景和问题 1 分钟，展示两条失败轨迹 1 分钟，现状与缺口 1 分钟，方法示意 2 分钟，基线与评价指标 2 分钟，风险与计划 1 分钟。删除所有模板自带的研究数据。",
+    "check": "原样本为 39 页备选版式，不能直接当连续报告。只保留自己能讲清的页，给预期结果标注“待验证”。",
+    "links": {
+      "https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/templates/INDEX.md": "中文模板索引",
+      "https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/templates/thesis-formula/template.pptx": "开题报告 PPTX 源文件"
+    },
+    "files": {}
+  },
+  "Quarto · 源码与 PowerPoint 成品": {
+    "topic": "slides",
+    "label": "对照 QMD 源码和 PPTX，复用可版本管理的幻灯片",
+    "how": "先看官方画廊的同一份源码与 31 页成品。下载本站小样后，在装有 Quarto 的目录运行 quarto render lab-meeting.qmd --to pptx。需要指定母版时再配置 reference-doc。",
+    "task": "把本周进展做成一份 QMD。第一张内容页写新增检索后成功 71/100，基线 64/100。第二页说明延迟从 2.1 秒增至 3.8 秒。第三页列下一步等预算补测。每页带一条演讲备注。",
+    "result": "标题页后依次为结果表、延迟说明、待做实验。备注单独放在 notes 区块。材料变化时修改 QMD 后重新生成演示。",
+    "check": "核对讲者备注不出现在正文中。本站小样提供源码，未用本机 PowerPoint 验证版式。",
+    "links": {
+      "https://quarto.org/docs/gallery/": "官方成品画廊",
+      "https://github.com/quarto-dev/quarto-gallery/blob/main/presentations/powerpoint/powerpoint.qmd": "同一演示的 QMD",
+      "https://quarto-dev.github.io/quarto-gallery/presentations/powerpoint/powerpoint.pptx": "同一演示的 PPTX"
+    },
+    "files": {
+      "reports/examples/lab-meeting.qmd": "下载组会模板源码"
+    }
+  },
+  "THU Beamer Theme · 中文报告": {
+    "topic": "slides",
+    "label": "从可预览的中文 Beamer 模板制作带公式的报告",
+    "how": "先看 Overleaf 预览 PDF，再通过 Open as Template 复制项目。LaTeX 工作流适合频繁更新的公式和引用，交付物通常是 PDF。此为社区主题。",
+    "task": "用同一主题设计两页方法说明。均值只在有观测的任务上算，总任务 20 项，仅 16 项有得分。第 1 页解释符号，第 2 页说明缺失造成的解释限制。不要擅自补齐缺失值。",
+    "result": "第一页把分母写成 16，标明这是已观测任务的均值。第二页单列覆盖率 16/20 和四个缺失原因待查。若要展示全部任务得分，先补充缺失处理协议。",
+    "check": "检查中文字体、公式是否越界以及页脚署名。清除不适用于本次汇报的校徽或单位信息。",
+    "links": {
+      "https://www.overleaf.com/latex/templates/thu-beamer-theme/vwnqmzndvwyb.pdf": "直接预览原版 PDF",
+      "https://www.latexstudio.net/index/details/index/mid/215.html": "中文模板介绍"
+    },
+    "files": {}
+  },
+  "Storytelling with Data · 改稿对照": {
+    "topic": "slides",
+    "label": "从前后对照案例学习怎样删掉一页里的干扰信息",
+    "how": "先选一个改稿案例，分别遮住标题和图例，判断观众能否看出重点。下方给出汇报和热力图两种原始案例。",
+    "task": "一页周报同时塞了七天折线、设备占比饼图和五段文字。负责人只想决定先修哪里。移动端导出失败 24/120，桌面端 6/200。请写改稿后的标题、唯一主图和一句需要批准的行动。",
+    "result": "标题“移动端导出失败率为 20%，桌面端为 3%”。主图用同一起点的两条横条并标注分母。请批准先复查移动端失败最多的步骤。七天趋势移至备份页。",
+    "check": "对比相差 17 个百分点。没有分步日志前，不把原因归给某个组件。",
+    "links": {
+      "https://www.storytellingwithdata.com/blog/a-quick-presentation-makeover": "演示改稿全过程",
+      "https://www.storytellingwithdata.com/blog/2020/10/15/a-heatmap-makeover": "热力图重做案例"
+    },
+    "files": {
+      "reports/examples/lab-meeting.qmd": "下载组会模板源码"
+    }
+  },
+  "ReadWriteThink · 同伴互评教案": {
+    "topic": "practice",
+    "label": "用现成教案练习具体、可行动的反馈",
+    "how": "阅读 Peer Edit with Perfection! 的课堂安排。把同伴反馈拆成指出亮点、提出建议、核对错误三个动作。用下方示例先示范一轮。",
+    "task": "给小学高年级上 15 分钟互评课。学生句子是“校园里有两颗树，它们很漂亮。”请按先说亮点、再提建议、最后纠错的顺序设计示范和一张出门条，保留作者决定权。",
+    "result": "先肯定写清了地点和数量。追问“哪一处颜色或形状让你觉得漂亮？”最后提示量词可改为“两棵树”。出门条请写下一条采纳的建议和原因。",
+    "check": "把语法纠错和写作偏好分开，不替学生编出树种。",
+    "links": {
+      "https://www.readwritethink.org/professional-development/strategy-guides/peer-review": "同伴评阅策略指南"
+    },
+    "files": {}
+  },
+  "ReadWriteThink · 从文本到分镜": {
+    "topic": "practice",
+    "label": "把文本证据转换为镜头、声音和动作",
+    "how": "原教案演示如何把对文本的解释变成故事板。练习用原创短句写两种拍摄方案，逐项标记哪些细节来自原句。",
+    "task": "原句“门开了，她把车票塞进口袋，留在原地。”请分别按犹豫与等待两种解读各列 3 镜，镜头总长各 9 秒。列出景别、动作和现场音，不加对白。",
+    "result": "犹豫版：0–3 秒门开，3–6 秒车票在指间停顿，6–9 秒收入袋中，双脚未动。等待版：0–3 秒门开，3–6 秒收票，6–9 秒固定远景保留空位。两版都可留门轴声。",
+    "check": "原句没有交代目的地和人物关系。停顿和空位属于导演选择，不能当成原文事实。",
+    "links": {
+      "https://www.readwritethink.org/files/resources/lesson-docs/JekyllNoteGuide.pdf": "原教案的阅读记录表"
+    },
+    "files": {}
+  },
+  "Atlassian · 项目预演工作坊": {
+    "topic": "practice",
+    "label": "给项目启动会安排风险讨论和行动跟踪",
+    "how": "用 Team Playbook 的分步流程主持会议，再按需复制配套 Confluence 模板。也可在普通文档中记录，演练不需要连接账号。",
+    "task": "六个人准备在周五切换知识库。风险是旧链接、授权遗漏和索引延迟。请拟 30 分钟会程，并为最高风险写责任人角色、触发信号和回退条件。只写草稿。",
+    "result": "独立写失败原因 5 分钟，归类 7 分钟，排序 5 分钟，安排核对 10 分钟，复述责任 3 分钟。若只读测试账号看到受限页面，由权限负责人暂停切换并恢复旧入口。",
+    "check": "这是压缩版会程。明确谁验证、何时决定、用什么证据恢复，不把“加强沟通”当成行动。",
+    "links": {
+      "https://www.atlassian.com/software/confluence/templates/premortem": "可复制的 Confluence 模板"
+    },
+    "files": {}
+  },
+  "Datawrapper · 两点范围图": {
+    "topic": "practice",
+    "label": "把成对数值整理成可导入的范围图数据",
+    "how": "按教程准备一列对象名和两列数值。先核对左右端点代表哪组，再决定是否需要额外的差值标签。",
+    "task": "三地改版前后平均等待时间分别为甲 9→5、乙 4→7、丙 6→6 分钟。请输出可直接粘贴的 TSV 和图例建议，指出哪一个对象变差。",
+    "result": "地区\t改版前\t改版后\n甲\t9\t5\n乙\t4\t7\n丙\t6\t6\n乙多等 3 分钟。图例按前后分组，丙用文字标注持平。",
+    "check": "不能按数值大小重新排列两列。图注注明单位为分钟、越低越好。",
+    "links": {},
+    "files": {
+      "reports/examples/compare.html": "在线比较两种成对图形"
+    }
+  },
+  "Thinking in React · 可筛选列表": {
+    "topic": "practice",
+    "label": "从官方交互案例推导组件、状态与验收用例",
+    "how": "按官方商品表实例先拆出静态组件，再决定搜索词、勾选项和结果分别放在哪里。应用到一个新的列表页面。",
+    "task": "把示例改成论文阅读清单，数据是 A 记忆压缩 已读、B 检索增强 未读、C 记忆检索 未读。支持搜索标题和只看未读。先列最小状态和 3 个验收操作，不写后端。",
+    "result": "列表父组件只需保存搜索词和是否只看未读。搜索“记忆”得到 A、C。勾选未读后剩 C。保持勾选并清空关键词后得到 B、C。",
+    "check": "筛选结果由源列表和输入计算。重置两项控件后应恢复三行，源数据次序不变。",
+    "links": {},
+    "files": {}
   }
 }

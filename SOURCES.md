@@ -2,7 +2,7 @@
 
 [在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)
 
-共 578 条历史来源记录，包含归组和已撤下的资料。当前条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
+共 604 条历史来源记录，包含归组和已撤下的资料。当前条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
 
 推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。
 
@@ -38,6 +38,9 @@
 | 英文论文写作与编辑 | 本地 Skill | [上游原文 · YuanZHAO321/Scientific-Writing](https://github.com/YuanZHAO321/Scientific-Writing/blob/44b95b225866b463b8148dc612638b27bf60ec90/SKILL.md) | — |
 | 说人话 · 按原稿修订 | 按需 Skill | [上游原文 · MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua/blob/74358ec363d0b7272aa3372a42d6ef4a0fe6ebb0/skills/shuorenhua/SKILL.md) | [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L111) · [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.zh-CN.md?plain=1#L140) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L130) |
 | Humanizer 中文版 | 按需 Skill | [上游原文 · op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md) | [作者推荐 · 程序员阿Kai · 自媒体技能试用](https://www.cnblogs.com/AKaii/articles/24010565) · [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L740) · [清单收录 · BigPengSays/awesome-creator-skills](https://github.com/BigPengSays/awesome-creator-skills/blob/c9ce965cbfc23fc4742a70d975bf4f780cd3a326/README.md?plain=1#L112) · [清单收录 · sanhuang520-ship-it/awesome-chinese-ai-tools](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/blob/55226c44d639516f49cde677f065829f71ea0d15/SKILLS.md?plain=1#L116) |
+| Research Paper Writing · 引言结构 | 按需 Skill | [上游原文 · Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/SKILL.md) | — |
+| Nature Paper Skills · 结果段修订 | 按需 Skill | [上游原文 · Boom5426/Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/skills/core/results-section-revision/SKILL.md) | — |
+| AI Research Writing · 实验记录到论文 | 按需 Skill | [上游原文 · jin-s13/ai-research-writing-skill](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/SKILL.md) | — |
 | 从实验记录写摘要 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L7-L11) | — |
 | 英文润色与 LaTeX 保真 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L13-L17) | — |
 | 审稿回复与补实验 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L19-L23) | — |
@@ -68,6 +71,11 @@
 | LaTeX 交叉引用排错 | Skill | [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill/blob/d7a7dec0d3d2e4fd642192b1168b23d9400ad72c/SKILL.md) · [Reddit · r/ClaudeAI · 用户推荐](https://www.reddit.com/r/ClaudeAI/comments/1n2j4e2) | — |
 | 删掉论文开头的空话 | 社区 Prompt | [X · @MushtaqBilalPhD · 提示词分享](https://x.com/MushtaqBilalPhD/status/1654776674100326409) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1654776633189085185.html) | — |
 | 核对英文论文中的结论与引用 · academic-writing | Skill | [ClawHub · @teamolab](https://clawhub.ai/teamolab/skills/academic-writing) | — |
+| MIT CommKit · 批注论文 | 配套 | [mitcommlab.mit.edu](https://mitcommlab.mit.edu/broad/commkit/journal-article-introduction/) | — |
+| Nature · 摘要逐句批注 | 配套 | [nature.com](https://www.nature.com/documents/nature-summary-paragraph.pdf) | — |
+| Stanford CS224N · 项目报告库 | 配套 | [web.stanford.edu](https://web.stanford.edu/class/cs224n/project.html) | — |
+| ACL 官方 LaTeX 样稿 | 配套 | [acl-org/acl-style-files](https://github.com/acl-org/acl-style-files/blob/d5adc823ff0f80f98c80405ca0ab66c68e684409/acl_latex.tex) | — |
+| ThuThesis · 中文学位论文样稿 | 配套 | [tuna/thuthesis](https://github.com/tuna/thuthesis/blob/fd3be474b1e66be85bcf286ea4be524b26c7e512/thuthesis-example.tex) | — |
 
 <a id="src-2"></a>
 
@@ -77,6 +85,7 @@
 |---|---|---|---|
 | 核验论文引用 | 本地 Skill | [上游原文 · Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar/blob/edc023c5a072be702ec743a79f5e32ce64fa8c6c/skills/citation-verification/SKILL.md) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L54) |
 | 批判性整合综述 | 按需 Skill | [上游原文 · ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md) | [清单收录 · neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills/blob/093e2e1303cd38df1eef61b098bb2afe1c2da673/README.zh-CN.md?plain=1#L65) |
+| Literature Review · 检索日志与综述样稿 | 按需 Skill | [上游原文 · pinshuai/literature-review-skill](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/SKILL.md) | — |
 | 扩大检索与排除噪声 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L35-L39) | — |
 | 相关工作证据矩阵 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L41-L45) | — |
 | 查引用是否真的支持论点 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L47-L51) | — |
@@ -104,6 +113,8 @@
 | Lit Fetch Ladder · 文献归档 | Skill | [ShoRoy/lit-fetch-ladder](https://github.com/ShoRoy/lit-fetch-ladder/blob/442c3edfde85d8b97c635b15cb43f95ebe074eda/skills/fetch/SKILL.md) · [Reddit · r/zotero · 作者自荐](https://www.reddit.com/r/zotero/comments/1yiif1h/litfetchladder_fetch_the_papers_for_a_literature/) | — |
 | 读摘要 · 从类比回到术语 | 社区 Prompt | [X · @MushtaqBilalPhD · 提示词分享](https://x.com/MushtaqBilalPhD/status/1654776635839901703) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1654776633189085185.html) | — |
 | arXiv 论文追踪 · arxiv-watcher | Skill | [ClawHub · @rubenfb23](https://clawhub.ai/rubenfb23/skills/arxiv-watcher) | — |
+| PRISMA · 筛选流程图与检索清单 | 配套 | [prisma-statement.org](https://www.prisma-statement.org/prisma-2020-flow-diagram) | — |
+| Cochrane Handbook · 资料提取字段 | 配套 | [cochrane.org](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05) | — |
 
 <a id="src-3"></a>
 
@@ -150,6 +161,10 @@
 | 在多个搜索服务间分配查询 · web-search-plus | Skill | [ClawHub · @robbyczgw-cla](https://clawhub.ai/robbyczgw-cla/skills/web-search-plus) | — |
 | 把公开网页整理成可读资料 · jina-reader | Skill | [ClawHub · @ericsantos](https://clawhub.ai/ericsantos/skills/jina-reader) | — |
 | 把异构资料转成 Markdown · markdown-converter | Skill | [ClawHub · @steipete](https://clawhub.ai/steipete/skills/markdown-converter) | — |
+| Pew Research Center · 问卷措辞案例 | 配套 | [pewresearch.org](https://www.pewresearch.org/writing-survey-questions/) | — |
+| GOV.UK · 用户访谈与分析 | 配套 | [gov.uk](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) | — |
+| NN/g · 用户研究方法地图 | 配套 | [nngroup.com](https://www.nngroup.com/articles/which-ux-research-methods/) | — |
+| GitHub Research · 开源项目选型 | Skill | [lingzhi227/agent-research-skills](https://github.com/lingzhi227/agent-research-skills/blob/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/github-research/SKILL.md) | — |
 
 <a id="src-4"></a>
 
@@ -191,6 +206,7 @@
 | Python Graph Gallery | 代码 | [python-graph-gallery.com](https://python-graph-gallery.com/) | — |
 | R Graph Gallery | 代码 | [r-graph-gallery.com](https://r-graph-gallery.com/) | — |
 | From Data to Viz | 指南 | [data-to-viz.com](https://www.data-to-viz.com/) | — |
+| Datawrapper · 两点范围图 | 配套 | [datawrapper.de](https://www.datawrapper.de/docs/how-to-create-a-range-plot) | — |
 
 <a id="src-5"></a>
 
@@ -233,6 +249,8 @@
 | 条目 | 类型 | 原始来源 | 仓库推荐与收录 |
 |---|---|---|---|
 | 论文图表转演示 | 本地 Skill | [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md) | — |
+| Slide Maker · 可编辑组会报告 | 按需 Skill | [上游原文 · addsumtech/slides_maker](https://github.com/addsumtech/slides_maker/blob/5372845e6132e7d32515538a047585d0ca741739/skills/slide-maker/SKILL.md) | — |
+| BrandDocs · 沿用现有 PPT 母版 | 按需 Skill | [上游原文 · ferdinandobons/brand-docs](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md) | — |
 | 论文变组会 PPT | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L113-L117) | — |
 | 汇报材料删减与答辩 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L119-L123) | — |
 | 讲稿压缩与备用页 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L125-L127) | — |
@@ -265,6 +283,10 @@
 | 把 HTML 看板放到演示设备 · canvas | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/canvas/SKILL.md) | — |
 | 核对 PPT 模板与可编辑图表 · powerpoint-pptx | Skill | [ClawHub · @ivangdavila](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | — |
 | 从 JSON 生成可编辑 PPT · pptx-generator | Skill | [ClawHub · @tobewin](https://clawhub.ai/tobewin/skills/pptx-generator) | — |
+| Gorden PPT · 中文开题模板 | Skill | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/SKILL.md) | — |
+| Quarto · 源码与 PowerPoint 成品 | 配套 | [quarto.org](https://quarto.org/docs/presentations/powerpoint.html) | — |
+| THU Beamer Theme · 中文报告 | 配套 | [overleaf.com](https://www.overleaf.com/latex/templates/thu-beamer-theme/vwnqmzndvwyb) | — |
+| Storytelling with Data · 改稿对照 | 配套 | [storytellingwithdata.com](https://www.storytellingwithdata.com/makeovers) | — |
 
 <a id="src-7"></a>
 
@@ -341,6 +363,7 @@
 | 为短视频准备旁白试听 · sag | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sag/SKILL.md) | — |
 | 离线朗读学习卡片 · sherpa-onnx-tts | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/sherpa-onnx-tts/SKILL.md) | — |
 | 核对 Remotion 动画时间线 · remotion-best-practices | Skill | [ClawHub · @am-will](https://clawhub.ai/am-will/skills/remotion-best-practices) | — |
+| ReadWriteThink · 从文本到分镜 | 配套 | [readwritethink.org](https://www.readwritethink.org/classroom-resources/lesson-plans/storyboarding-transformation-jekyll) | — |
 
 <a id="src-9"></a>
 
@@ -508,6 +531,7 @@
 | 查看后台作业进度 · tmux | Skill | [OpenClaw 内置 · 2026-02-10](https://github.com/openclaw/openclaw/blob/424d2dddf580b075be05c17fd4e58be9b92cb8b7/skills/tmux/SKILL.md) | — |
 | 跨会话继续复杂任务 · planning-with-files | Skill | [ClawHub · @othmanadi](https://clawhub.ai/othmanadi/skills/planning-with-files) | — |
 | 检查网页在小屏幕上的交互 · frontend-design-pro | Skill | [ClawHub · @antonia-sz](https://clawhub.ai/antonia-sz/skills/frontend-design-pro) | — |
+| Thinking in React · 可筛选列表 | 配套 | [react.dev](https://react.dev/learn/thinking-in-react) | — |
 
 <a id="src-12"></a>
 
@@ -608,6 +632,7 @@
 | 把开发记录写成周报 · smart-weekly-report | Skill | [ClawHub · @wscats](https://clawhub.ai/wscats/skills/smart-weekly-report) | — |
 | 逐题模拟岗位面试 · interview-simulator | Skill | [ClawHub · @wscats](https://clawhub.ai/wscats/skills/interview-simulator) | — |
 | 用岗位要求核对简历 · resume-assistant | Skill | [ClawHub · @wscats](https://clawhub.ai/wscats/skills/resume-assistant) | — |
+| Atlassian · 项目预演工作坊 | 配套 | [atlassian.com](https://www.atlassian.com/team-playbook/plays/pre-mortem) | — |
 
 <a id="src-16"></a>
 
@@ -630,6 +655,7 @@
 | 数学课堂即时检查 | Skill | [anthropics/k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills/blob/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding/SKILL.md) | [清单收录 · yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh/blob/6a2fb3d73872d133c99129bc518b78810ea31205/README.md?plain=1#L414) |
 | 低成本体验课 · 材料受限时备课 | 社区 Prompt | [Reddit · r/Teachers · 实用经验](https://www.reddit.com/r/Teachers/comments/15je2um) | — |
 | 同一概念设计三层解释 | 社区 Prompt | [X · @eyishazyer · 提示词分享](https://x.com/eyishazyer/status/1981314836178096328) · [Thread Reader 展开页](https://threadreaderapp.com/thread/1981314824455016821.html) | — |
+| ReadWriteThink · 同伴互评教案 | 配套 | [readwritethink.org](https://www.readwritethink.org/classroom-resources/lesson-plans/peer-edit-perfection) | — |
 
 <a id="src-17"></a>
 

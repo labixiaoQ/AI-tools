@@ -70,6 +70,36 @@
 
 来源 · [上游原文 · op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md) · MIT
 
+### [Research Paper Writing · 引言结构](../packs/community/skills/research-paper-writing/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/research-paper-writing/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。下面是引言提纲。① 多轮智能体要跨会话工作。② 我们给经历添加时间戳。③ 在 80 个任务上，设置过期时间后完成数从 42 升到 46。已知 9 次失败中出现过旧规则。请写一版反向提纲、补两句过渡，并标出还缺哪种对照。不要补造引用。`
+
+验收要点　把“出现过旧规则”和“旧规则导致失败”分开。42 到 46 是多完成 4 项，不能全归给时间戳。
+
+来源 · [上游原文 · Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/SKILL.md) · MIT
+
+### [Nature Paper Skills · 结果段修订](../packs/community/skills/results-section-revision/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/results-section-revision/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。原文“Fig. 2 shows that B scored 71%. Fig. 3 shows the latency.” 图 2 中 A=64%、B=71%，各 100 次。图 3 的中位延迟分别为 2.1 秒、3.8 秒。请改成两句英文结果，先回答成功率，再交代代价，保留图号。未做显著性检验。`
+
+验收要点　成功率差 7 个百分点，中位延迟差 1.7 秒。保持两处统计量的定义，不写整体优于或显著。
+
+来源 · [上游原文 · Boom5426/Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/skills/core/results-section-revision/SKILL.md) · MIT
+
+### [AI Research Writing · 实验记录到论文](../packs/community/skills/ai-research-writing-skill/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/ai-research-writing-skill/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。现有文件清单如下。run.csv 有 24 次已完成记录，plan.md 承诺 30 次，README 说支持三种环境，日志只出现两种。请按“证据文件、可写入正文的话、还需核实”输出短表，再写英文实验设置。不要编写缺失的六次数据。`
+
+验收要点　兼容环境数与实际覆盖环境数分开。检查记录能证明某一步通过，不能证明实验结论成立。
+
+来源 · [上游原文 · jin-s13/ai-research-writing-skill](https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/SKILL.md) · MIT
+
 ### [从实验记录写摘要](../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。
@@ -208,6 +238,16 @@
 验收要点　测量时间和研究对象分列，避免把不同结局当矛盾，也不要声称全面覆盖。
 
 来源 · [上游原文 · ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md) · MIT
+
+### [Literature Review · 检索日志与综述样稿](../packs/community/skills/literature-review/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/literature-review/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。练习表里有 7 条模拟记录。纳入有真实中断测试且报告恢复表现的研究。先按记录去重，再按研究归并。请列出每步的记录数、报告数和研究数，无法取得全文的单列。只处理给定表，不外查。`
+
+验收要点　同一论文的重复索引和同一研究的不同报告是两种情况。不要把 2 份报告写成 2 项独立研究。
+
+来源 · [上游原文 · pinshuai/literature-review-skill](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/SKILL.md) · MIT
 
 ### [扩大检索与排除噪声](../PROMPTS.md)
 
@@ -510,6 +550,26 @@
 验收要点　总180秒，避免宣称超越其他方法。
 
 来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md)
+
+### [Slide Maker · 可编辑组会报告](../packs/community/skills/slide-maker/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/slide-maker/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。借用论文组会的讲述顺序，把实验材料规划成四页。基线成功 64/100、增加检索后 71/100，中位延迟 2.1 秒和 3.8 秒，未做等预算实验。逐页给结论式标题、原生对象和一句讲稿，不生成整页图片。`
+
+验收要点　检查两组分母、延迟单位和未做的实验。示例 PPTX 里存在原生对象，不保证每个视觉元素均可编辑。
+
+来源 · [上游原文 · addsumtech/slides_maker](https://github.com/addsumtech/slides_maker/blob/5372845e6132e7d32515538a047585d0ca741739/skills/slide-maker/SKILL.md) · MIT
+
+### [BrandDocs · 沿用现有 PPT 母版](../packs/community/skills/brand-pptx/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/brand-pptx/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。请按这份季报的布局设计下一期。东区本季 120、上季 100，西区本季 80、上季 100，单位万元。列出哪些对象要改、哪些母版元素要保留，交付一份替换清单。不要把示例里的英文金额当我的数据。`
+
+验收要点　不要只修改图上标签。检查源数据、坐标轴、单位与备注是否同步，另存后确认仍可编辑。
+
+来源 · [上游原文 · ferdinandobons/brand-docs](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md) · MIT
 
 ### [论文变组会 PPT](../PROMPTS.md)
 

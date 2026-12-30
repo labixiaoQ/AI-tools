@@ -22,6 +22,16 @@
 
 来源 · [上游原文 · ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill/blob/0751e26affe862cbfcace5afa60f74acccc41198/write-critical-literature-review/SKILL.md) · MIT
 
+### [Literature Review · 检索日志与综述样稿](../../packs/community/skills/literature-review/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/literature-review/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。练习表里有 7 条模拟记录。纳入有真实中断测试且报告恢复表现的研究。先按记录去重，再按研究归并。请列出每步的记录数、报告数和研究数，无法取得全文的单列。只处理给定表，不外查。`
+
+验收要点　同一论文的重复索引和同一研究的不同报告是两种情况。不要把 2 份报告写成 2 项独立研究。
+
+来源 · [上游原文 · pinshuai/literature-review-skill](https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/SKILL.md) · MIT
+
 ### [扩大检索与排除噪声](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

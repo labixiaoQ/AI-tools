@@ -1457,5 +1457,113 @@
     "files": {
       "LICENSE": "85f5a4a15b2903d8c98fc2f9e2c5595b31b3a23c22f8d5e70d24ebe646781ce3"
     }
+  },
+  {
+    "name": "research-paper-writing",
+    "title": "Research Paper Writing · 引言结构",
+    "cat": "论文写作与润色",
+    "kind": "optional",
+    "what": "用反向提纲查引言中缺失的论证",
+    "sample": "下面是引言提纲。① 多轮智能体要跨会话工作。② 我们给经历添加时间戳。③ 在 80 个任务上，设置过期时间后完成数从 42 升到 46。已知 9 次失败中出现过旧规则。请写一版反向提纲、补两句过渡，并标出还缺哪种对照。不要补造引用。",
+    "expected": "把“出现过旧规则”和“旧规则导致失败”分开。42 到 46 是多完成 4 项，不能全归给时间戳。",
+    "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills/blob/77e7c2c1ba06f7d71844873147665437a03aac1b/research-paper-writing/SKILL.md",
+    "path": "packs/community/skills/research-paper-writing/SKILL.md",
+    "sha256": "62ef11c06f2796c74e55ab24908ed31bafebfa0f1b736499d1615ac374cf7f6d",
+    "license": "MIT",
+    "credit": "Master-cai/Research-Paper-Writing-Skills",
+    "files": {
+      "LICENSE": "35c09859b7c68b287e3943850006eea0f792a7ecb144c672146c5bbae0e6c09e"
+    },
+    "entryOnly": true
+  },
+  {
+    "name": "results-section-revision",
+    "title": "Nature Paper Skills · 结果段修订",
+    "cat": "论文写作与润色",
+    "kind": "optional",
+    "what": "从按图报数改成围绕问题组织结果",
+    "sample": "原文“Fig. 2 shows that B scored 71%. Fig. 3 shows the latency.” 图 2 中 A=64%、B=71%，各 100 次。图 3 的中位延迟分别为 2.1 秒、3.8 秒。请改成两句英文结果，先回答成功率，再交代代价，保留图号。未做显著性检验。",
+    "expected": "成功率差 7 个百分点，中位延迟差 1.7 秒。保持两处统计量的定义，不写整体优于或显著。",
+    "url": "https://github.com/Boom5426/Nature-Paper-Skills/blob/59e5050bf8eb6158740959ed3073e71298d8eaba/skills/core/results-section-revision/SKILL.md",
+    "path": "packs/community/skills/results-section-revision/SKILL.md",
+    "sha256": "a7f62bb67eaea61ef905d64035ca1f28747547f90df9f16cba9026510db9968b",
+    "license": "MIT",
+    "credit": "Boom5426/Nature-Paper-Skills",
+    "files": {
+      "LICENSE": "90ba27dfdbe2a75cfcbf0aeb148b48e521216910c92cba66a5e0c39133f56a86"
+    },
+    "entryOnly": true
+  },
+  {
+    "name": "ai-research-writing-skill",
+    "title": "AI Research Writing · 实验记录到论文",
+    "cat": "论文写作与润色",
+    "kind": "optional",
+    "what": "对照 LaTeX 成稿与构建记录查证实验来源",
+    "sample": "现有文件清单如下。run.csv 有 24 次已完成记录，plan.md 承诺 30 次，README 说支持三种环境，日志只出现两种。请按“证据文件、可写入正文的话、还需核实”输出短表，再写英文实验设置。不要编写缺失的六次数据。",
+    "expected": "兼容环境数与实际覆盖环境数分开。检查记录能证明某一步通过，不能证明实验结论成立。",
+    "url": "https://github.com/jin-s13/ai-research-writing-skill/blob/e8b5de964737350757b5b17d8a658a22943c9595/SKILL.md",
+    "path": "packs/community/skills/ai-research-writing-skill/SKILL.md",
+    "sha256": "cb14e84819ea92aef3d26b4fcada11e03730020b83771af5af04740ce03477bd",
+    "license": "MIT",
+    "credit": "jin-s13/ai-research-writing-skill",
+    "files": {
+      "LICENSE": "9ddc35a5206d8d3bb84da5abac355c051dbaa01371bf6d2756c94adc99c38633"
+    },
+    "entryOnly": true
+  },
+  {
+    "name": "literature-review",
+    "title": "Literature Review · 检索日志与综述样稿",
+    "cat": "文献检索与综述",
+    "kind": "optional",
+    "what": "从检索日志逐步追到综述成稿",
+    "sample": "练习表里有 7 条模拟记录。纳入有真实中断测试且报告恢复表现的研究。先按记录去重，再按研究归并。请列出每步的记录数、报告数和研究数，无法取得全文的单列。只处理给定表，不外查。",
+    "expected": "同一论文的重复索引和同一研究的不同报告是两种情况。不要把 2 份报告写成 2 项独立研究。",
+    "url": "https://github.com/pinshuai/literature-review-skill/blob/ed62a2899202707b58e87e4cd6ae45792772fe58/SKILL.md",
+    "path": "packs/community/skills/literature-review/SKILL.md",
+    "sha256": "2f704bb9126debc2331f4a26ed620a91ffb797798adb6f30e9feaa69836a305a",
+    "license": "MIT",
+    "credit": "pinshuai/literature-review-skill",
+    "files": {
+      "LICENSE": "25570ffad9eb936db5530dcc3903b2e7ba90bfdce22f5ecbe8241040e4972233"
+    },
+    "entryOnly": true
+  },
+  {
+    "name": "slide-maker",
+    "title": "Slide Maker · 可编辑组会报告",
+    "cat": "演示与 PPT",
+    "kind": "optional",
+    "what": "拆解真实 15 页论文报告的表格、图表与讲述顺序",
+    "sample": "借用论文组会的讲述顺序，把实验材料规划成四页。基线成功 64/100、增加检索后 71/100，中位延迟 2.1 秒和 3.8 秒，未做等预算实验。逐页给结论式标题、原生对象和一句讲稿，不生成整页图片。",
+    "expected": "检查两组分母、延迟单位和未做的实验。示例 PPTX 里存在原生对象，不保证每个视觉元素均可编辑。",
+    "url": "https://github.com/addsumtech/slides_maker/blob/5372845e6132e7d32515538a047585d0ca741739/skills/slide-maker/SKILL.md",
+    "path": "packs/community/skills/slide-maker/SKILL.md",
+    "sha256": "283082a1be8bd98788cfa35973bed1b148f3b149a959d8610fe22e39eeb1e5af",
+    "license": "MIT",
+    "credit": "addsumtech/slides_maker",
+    "files": {
+      "LICENSE": "2698344d6fe4981a44ef44d26294990ddd049eaec1ec6838864bd9e6c78b0cd7"
+    },
+    "entryOnly": true
+  },
+  {
+    "name": "brand-pptx",
+    "title": "BrandDocs · 沿用现有 PPT 母版",
+    "cat": "演示与 PPT",
+    "kind": "optional",
+    "what": "对照原生季报样例学习保留品牌布局",
+    "sample": "请按这份季报的布局设计下一期。东区本季 120、上季 100，西区本季 80、上季 100，单位万元。列出哪些对象要改、哪些母版元素要保留，交付一份替换清单。不要把示例里的英文金额当我的数据。",
+    "expected": "不要只修改图上标签。检查源数据、坐标轴、单位与备注是否同步，另存后确认仍可编辑。",
+    "url": "https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md",
+    "path": "packs/community/skills/brand-pptx/SKILL.md",
+    "sha256": "f6a3de2a282e6fd48db33ff6da366a0d967e08e2353a9687661d5b502d733344",
+    "license": "MIT",
+    "credit": "ferdinandobons/brand-docs",
+    "files": {
+      "LICENSE": "8fa7dc21601d4f071a7872efc6ed4e92c7acd53fd560fa22a56d4fb51b886974"
+    },
+    "entryOnly": true
   }
 ]

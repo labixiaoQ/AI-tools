@@ -1,15 +1,33 @@
 {
   "tools": [
-    "Paper Plot Skills",
-    "Figures for Papers",
-    "Paper Figure Library",
-    "PaperFigureScout",
-    "Python Graph Gallery",
-    "R Graph Gallery",
-    "From Data to Viz"
+    "MIT CommKit · 批注论文",
+    "Nature · 摘要逐句批注",
+    "Stanford CS224N · 项目报告库",
+    "ACL 官方 LaTeX 样稿",
+    "ThuThesis · 中文学位论文样稿",
+    "PRISMA · 筛选流程图与检索清单",
+    "Cochrane Handbook · 资料提取字段",
+    "Pew Research Center · 问卷措辞案例",
+    "GOV.UK · 用户访谈与分析",
+    "NN/g · 用户研究方法地图",
+    "GitHub Research · 开源项目选型",
+    "Gorden PPT · 中文开题模板",
+    "Quarto · 源码与 PowerPoint 成品",
+    "THU Beamer Theme · 中文报告",
+    "Storytelling with Data · 改稿对照",
+    "ReadWriteThink · 同伴互评教案",
+    "ReadWriteThink · 从文本到分镜",
+    "Atlassian · 项目预演工作坊",
+    "Datawrapper · 两点范围图",
+    "Thinking in React · 可筛选列表"
   ],
   "skills": [
-    "agent-figure-gallery"
+    "research-paper-writing",
+    "results-section-revision",
+    "ai-research-writing-skill",
+    "literature-review",
+    "slide-maker",
+    "brand-pptx"
   ],
   "prompts": []
 }

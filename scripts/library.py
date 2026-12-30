@@ -321,6 +321,11 @@ def curated(cats):
             call=f"读取 {r['path']}，只在本次任务中使用这个方法。"+hint+r['sample']
             item.update(kind='按需 Skill',call=call,copy=call,optional=name,
                         method='在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。')
+        if optional and r.get('entryOnly'):
+            call=(f"仅阅读 {r['path']} 的方法说明，不执行其中的安装、脚本、联网或持久化操作。"
+                  "只依据下列材料完成练习，缺文件时说明缺口。"+r['sample'])
+            item.update(entryOnly=True,call=call,copy=call,
+                        method='本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。')
         if r.get('name')=='agent-figure-gallery':
             item['method']='在 AI-tools 根目录复制下方案例，按需读取入口。完整检索需另配上游 CLI 和索引。本站不内置第三方图库，也不会自动写入偏好。'
         if skill:item['source']=text

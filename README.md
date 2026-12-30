@@ -2,7 +2,7 @@
 
 从一段论文、一份客户反馈或一张数据表开始，找到能用的 Skill、提示词和工具。每个本地条目都有中文用法、可替换的案例和检查结果的方法。
 
-**[精选手册](https://labixiaoq.github.io/AI-tools/)** 按 21 个领域提供 313 个任务入口。**[工具导航](https://labixiaoq.github.io/AI-tools/?view=tools)** 单列 155 个应用、工具库、服务和配套资源。切换目录时可保留搜索条件。
+**[精选手册](https://labixiaoq.github.io/AI-tools/)** 按 21 个领域提供 320 个任务入口。**[工具导航](https://labixiaoq.github.io/AI-tools/?view=tools)** 单列 173 个应用、工具库、服务和配套资源。切换目录时可保留搜索条件。
 
 [精选目录](CATALOG.md) · [工具目录](TOOLS.md) · [10 个完整案例](WORKFLOWS.md) · [本地用法](library/README.md) · [来源档案](SOURCES.md) · [第三方许可](THIRD_PARTY.md) · [下载 ZIP](https://github.com/labixiaoQ/AI-tools/archive/refs/heads/main.zip)
 
@@ -75,6 +75,14 @@ $shot-continuity 蓝色小球由左向右过桥，滚入纸盒。拆成12秒竖�
 $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致和漏跑的样本。
 ```
 
+## 案例与模板
+
+[在线检索](https://labixiaoq.github.io/AI-tools/?view=examples) · [本轮筛选记录与来源](reports/reference-library.md)
+
+[论文写作 8 项](https://labixiaoq.github.io/AI-tools/?view=examples&via=paper) · [调研 7 项](https://labixiaoq.github.io/AI-tools/?view=examples&via=research) · [PPT 6 项](https://labixiaoq.github.io/AI-tools/?view=examples&via=slides) · [其他领域 5 项](https://labixiaoq.github.io/AI-tools/?view=examples&via=practice)
+
+打开「用法与案例」查看输入、参考结果和检查方法。附带的练习文件包括[论文证据表](reports/examples/claim-check.md)、[综述筛选表](reports/examples/screening.tsv)和[组会演示源码](reports/examples/lab-meeting.qmd)。修改前先复制一份，替换模拟数据。
+
 ## 科研图例与绘图
 
 [3 个绘图 Skill](https://labixiaoq.github.io/AI-tools/?via=figures) · [5 个找图与代码工具](https://labixiaoq.github.io/AI-tools/?view=tools&via=figures) · [试画同一组评测数据](https://labixiaoq.github.io/AI-tools/reports/examples/compare.html)
@@ -85,7 +93,7 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 
 ## 重点专题
 
-[上轮复核的 23 个案例](https://labixiaoq.github.io/AI-tools/?via=review40) · [40 项收录复核及来源](reports/review40.md)。可直接试用[留存看板](https://labixiaoq.github.io/AI-tools/reports/examples/cohort.html)和[返修排期](https://labixiaoq.github.io/AI-tools/reports/examples/schedule.html)。
+[复核的 23 个案例](https://labixiaoq.github.io/AI-tools/?via=review40) · [40 项收录复核及来源](reports/review40.md)。可直接试用[留存看板](https://labixiaoq.github.io/AI-tools/reports/examples/cohort.html)和[返修排期](https://labixiaoq.github.io/AI-tools/reports/examples/schedule.html)。
 
 - [ClawHub 优先试用](https://labixiaoq.github.io/AI-tools/?via=hubpick) · [工具导航中的相关条目](https://labixiaoq.github.io/AI-tools/?view=tools&via=hubpick) · [案例检查记录](https://labixiaoq.github.io/AI-tools/?via=hubtests)。在工具库根目录输入 `$clawhub-guide` 加技能名和任务。
 - [OpenClaw 工作流](https://labixiaoq.github.io/AI-tools/?via=openclaw) · [OpenClaw 配套工具](https://labixiaoq.github.io/AI-tools/?view=tools&via=openclaw) · [早期清单检索](https://labixiaoq.github.io/AI-tools/openclaw.html)。历史清单单独索引，未逐项验证。
@@ -130,7 +138,7 @@ $paired-run-audit 用自带 demo.csv 对比 A、B 两组，列出预算不一致
 - [科研图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=4)、[流程图](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=5) 和 [PPT](https://labixiaoq.github.io/AI-tools/?via=roundcn&group=6) 分开选，先看交付物需要改字、改数据还是仅用于投影。
 - [求是的 11 份用法](https://labixiaoq.github.io/AI-tools/?group=21&q=qiushi-skill) 可在同一张卡中切换。所有按需 Skill 都在 `packs/` 下，复制网页案例即可从项目根目录读取。
 
-归档中的 43 个 Skill 中有 6 个原创工作流，104 条提示词中有 57 条中文原创模板。其余 84 份第三方原文按 MIT 或 CC0 收录，另有 85 个外部技能附原版入口文件，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
+归档中的 49 个 Skill 中有 6 个原创工作流，104 条提示词中有 57 条中文原创模板。其余 90 份第三方原文按 MIT 或 CC0 收录，另有 85 个外部技能附原版入口文件，中文案例单独维护。[来源和许可](THIRD_PARTY.md) 可核对具体版本。其他材料请从[原始出处](UPSTREAM.md)访问。本轮只整理用法，不对效果排名。
 
 ## 用示例数据核对配对结果
 

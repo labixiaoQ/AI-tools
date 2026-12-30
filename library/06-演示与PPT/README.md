@@ -12,6 +12,26 @@
 
 来源 · [本库原创 · SKILL.md](https://github.com/labixiaoQ/AI-tools/blob/main/.agents/skills/figure-to-slides/SKILL.md)
 
+### [Slide Maker · 可编辑组会报告](../../packs/community/skills/slide-maker/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/slide-maker/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。借用论文组会的讲述顺序，把实验材料规划成四页。基线成功 64/100、增加检索后 71/100，中位延迟 2.1 秒和 3.8 秒，未做等预算实验。逐页给结论式标题、原生对象和一句讲稿，不生成整页图片。`
+
+验收要点　检查两组分母、延迟单位和未做的实验。示例 PPTX 里存在原生对象，不保证每个视觉元素均可编辑。
+
+来源 · [上游原文 · addsumtech/slides_maker](https://github.com/addsumtech/slides_maker/blob/5372845e6132e7d32515538a047585d0ca741739/skills/slide-maker/SKILL.md) · MIT
+
+### [BrandDocs · 沿用现有 PPT 母版](../../packs/community/skills/brand-pptx/SKILL.md)
+
+本库保留上游入口原文与许可。下方 Codex 示例只读说明，完整运行另需原项目的脚本、模板或服务。
+
+`仅阅读 packs/community/skills/brand-pptx/SKILL.md 的方法说明，不执行其中的安装、脚本、联网或持久化操作。只依据下列材料完成练习，缺文件时说明缺口。请按这份季报的布局设计下一期。东区本季 120、上季 100，西区本季 80、上季 100，单位万元。列出哪些对象要改、哪些母版元素要保留，交付一份替换清单。不要把示例里的英文金额当我的数据。`
+
+验收要点　不要只修改图上标签。检查源数据、坐标轴、单位与备注是否同步，另存后确认仍可编辑。
+
+来源 · [上游原文 · ferdinandobons/brand-docs](https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md) · MIT
+
 ### [论文变组会 PPT](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

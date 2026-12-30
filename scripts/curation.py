@@ -18,6 +18,8 @@ def examples():
 def example_files():
     seen = set()
     for item in examples().values():
+        if item.get('topic') not in (None,'figures','paper','research','slides','practice'):
+            raise ValueError('案例专题未登记 '+str(item.get('topic')))
         if any(not url.startswith('https://') for url in item.get('links', {})):
             raise ValueError('案例外部链接需使用 HTTPS')
         for path in item['files']:
@@ -118,6 +120,10 @@ def directory(cards, section, cats):
 
 def publish(cards, cats, template):
     data = json.dumps(cards,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    return {'index.html': template.replace('__ITEMS__',data),
+    # Inline only small text templates so that downloads also work on file:// pages.
+    templates = {path: (ROOT / path).read_text(encoding='utf-8') for path in example_files()
+                 if Path(path).suffix in {'.tsv', '.md', '.qmd'}}
+    html = template.replace('__TEMPLATES__',json.dumps(templates,ensure_ascii=False).replace('<',r'\u003c'))
+    return {'index.html': html.replace('__ITEMS__',data),
             'CATALOG.md': directory(cards,'main',cats),
             'TOOLS.md': directory(cards,'tools',cats)}
