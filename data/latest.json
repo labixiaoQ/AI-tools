@@ -1,29 +1,15 @@
 {
   "tools": [
-    "Codex 中文论文写作",
-    "ML Paper Writing",
-    "Academic Diagram Skill",
-    "UI UX Pro Max",
-    "Seedance Prompt",
-    "Anthropic DOCX",
-    "Anthropic XLSX",
-    "Anthropic PDF",
-    "K-Dense Citation Management",
-    "K-Dense Peer Review",
-    "Anthropic Explore Data",
-    "Anthropic Validate Data",
-    "Anthropic Build Dashboard",
-    "OpenAI Gantt Visualization",
-    "Baoyu Diagram",
-    "Baoyu Infographic",
-    "Baoyu Slide Deck",
-    "QC Video",
-    "飞书站会工作流",
-    "GWS Gmail Triage",
-    "GWS Meeting Prep",
-    "Call Prep",
-    "中文通知与会议材料校对 · chinese-official-writing"
+    "Paper Plot Skills",
+    "Figures for Papers",
+    "Paper Figure Library",
+    "PaperFigureScout",
+    "Python Graph Gallery",
+    "R Graph Gallery",
+    "From Data to Viz"
   ],
-  "skills": [],
+  "skills": [
+    "agent-figure-gallery"
+  ],
   "prompts": []
 }

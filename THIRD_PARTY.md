@@ -4,6 +4,7 @@
 
 | 本地文件 | 项目与版本 | 许可 |
 |---|---|---|
+| [AgentFigureGallery](packs/community/skills/agent-figure-gallery/SKILL.md) | [Dsadd4/AgentFigureGallery · 53fbfa2c56](https://github.com/Dsadd4/AgentFigureGallery/blob/53fbfa2c566bcf577fc7944184709a0f8b798e71/skills/agent-figure-gallery/SKILL.md) | [MIT](packs/community/skills/agent-figure-gallery/LICENSE) |
 | [analyze-feature-requests](.agents/skills/analyze-feature-requests/SKILL.md) | [phuryn/pm-skills · 9af7bfd0bc](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md) | [MIT](.agents/skills/analyze-feature-requests/LICENSE) |
 | [prioritize-features](.agents/skills/prioritize-features/SKILL.md) | [phuryn/pm-skills · 9af7bfd0bc](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | [MIT](.agents/skills/prioritize-features/LICENSE) |
 | [prioritize-assumptions](.agents/skills/prioritize-assumptions/SKILL.md) | [phuryn/pm-skills · 9af7bfd0bc](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) | [MIT](.agents/skills/prioritize-assumptions/LICENSE) |

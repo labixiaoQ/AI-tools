@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一组评测，怎么画？ · AI Tools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173936;background:#f2f5ef;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:820px;margin:auto;padding:4vw 18px 50px}
+a{color:#156455;text-underline-offset:4px}h1{font-size:clamp(25px,4vw,36px);margin:20px 0 6px}p{margin:6px 0 18px}
+.box{padding:clamp(12px,3vw,26px);border-radius:16px;background:#fff;border:1px solid #dce5dc}
+.controls{display:flex;flex-wrap:wrap;gap:9px}button{font:inherit;font-size:15px;cursor:pointer;background:#f1f5f2;padding:9px 12px;border:1px solid #c7d7d2;border-radius:9px;color:inherit}
+button[aria-pressed=true]{background:#164d45;color:white}button:focus-visible{outline:3px solid #dc9014;outline-offset:2px}
+#chart svg{display:block;width:100%;height:auto}#note{font-size:15px;background:#f2f6f2;padding:12px;border-radius:8px}
+summary{cursor:pointer;margin-top:18px;font-weight:600}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{padding:7px 0;border-bottom:1px solid #d4ded8;text-align:right}th:first-child{text-align:left}input{width:66px;font:inherit;text-align:right;color:inherit;padding:6px;border-radius:5px;border:1px solid #9ab5a8}small{display:block;color:#47625e;margin-top:16px}
+#instructions{white-space:pre-wrap;font-family:inherit;font-size:15px;overflow-wrap:anywhere}#status{font-size:14px;color:#9b3d18}
+</style>
+<main>
+<a href="../../index.html?via=figures">← 科研图例与绘图 Skill</a>
+<h1>同一组评测，怎么画？</h1>
+<p>每项任务各测 100 次。先看两种方案各自的成功率，再看哪些任务有改善、哪些有退步。</p>
+<section class="box">
+<div class="controls"><button id="levels" aria-pressed="true">比较成功率</button><button id="delta" aria-pressed="false">看变化量</button></div>
+<div id="chart"></div><p id="note" aria-live="polite"></p>
+<div class="controls"><button id="svg">下载 SVG</button><button id="csv">下载 CSV</button><button id="copy">复制绘图任务</button></div>
+<div id="status" role="status"></div>
+<details open><summary>修改数据 · 每 100 次中的成功次数</summary>
+<table><thead><tr><th>任务</th><th>基线</th><th>新方案</th><th>差值</th></tr></thead><tbody></tbody></table>
+<button id="reset">恢复示例</button></details>
+<details id="prompt"><summary>查看给 Codex 的任务</summary><p id="instructions"></p></details>
+</section>
+<small>本站制作的模拟案例，数据只留在当前页面。没有运行上游模型或上传文件。可用 <a href="https://dsadd4.github.io/AgentFigureGallery/">AgentFigureGallery</a> 查找其他布局参考。</small>
+</main>
+<script>
+const $=id=>document.getElementById(id),src=[['检索',64,71],['导航',73,70],['规划',55,55]];
+const plot=$('chart'),table=document.querySelector('tbody');
+let delta=false,rows;
+const sign=n=>n>0?'+'+n:String(n);
+function reset(){
+ table.innerHTML=src.map(([label,b,a])=>'<tr><th>'+label+'</th>'+[b,a].map((x,i)=>'<td><input aria-label="'+label+(i?'新方案':'基线')+'" type="number" required min="0" max="100" value="'+x+'"></td>').join('')+'<td></td></tr>').join('');
+ render()
+}
+function render(){
+ const valid=[...table.querySelectorAll('input')].every(el=>el.validity.valid);
+ $('status').textContent=valid?'':'请输入 0 到 100 之间的整数。';
+ for(const id of ['svg','csv','copy'])$(id).disabled=!valid;
+ if(!valid){plot.replaceChildren();$('note').textContent=$('instructions').textContent='';for(const r of table.rows)r.cells[3].textContent='—';return}
+ rows=src.map(([label],i)=>{const [b,a]=[...table.rows[i].querySelectorAll('input')].map(el=>el.valueAsNumber);table.rows[i].cells[3].textContent=sign(a-b);return [label,b,a,a-b]});
+ $('levels').setAttribute('aria-pressed',!delta);$('delta').setAttribute('aria-pressed',delta);
+ const title=delta?'成功率变化（百分点）':'任务成功率（%）';
+ const body=[],ink='#193b37',blue='#245a92',green='#127867',rust='#b74522';
+ function text(x,y,t,col=ink,anchor='middle',size=16){body.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+col+'" text-anchor="'+anchor+'">'+t+'</text>')}
+ function line(x,y,X,Y,c,w=1){body.push('<path d="M'+x+' '+y+'L'+X+' '+Y+'" stroke="'+c+'" stroke-width="'+w+'"/>')}
+ function dot(x,y,c){body.push('<circle cx="'+x+'" cy="'+y+'" r="5" fill="'+c+'"/>')}
+ text(14,31,title,ink,'start',18)
+ if(!delta){dot(302,25,blue);text(332,31,'基线',blue);dot(389,25,green);text(428,31,'新方案',green)}
+ const extent=Math.max(2,Math.ceil(Math.max(...rows.map(r=>Math.abs(r[3])))/2)*2);
+ const scale=v=>delta?246+151*v/extent:95+302*v/100;
+ for(const v of (delta?[-extent,-extent/2,0,extent/2,extent]:[0,25,50,75,100])){
+ const x=scale(v);line(x,74,x,294,delta&&!v?'#618781':'#d6e2de');text(x,64,delta?sign(v):v,'#4a6462')
+ }
+ rows.forEach(([label,b,a,d],i)=>{
+ const y=112+i*72;text(14,y+6,label,ink,'start',18);
+ if(delta){const c=d<0?rust:d>0?green:ink;line(scale(0),y,scale(d),y,c,12);if(!d)dot(scale(0),y,c);text(461,y+6,sign(d),c,'end',18)}
+ else{line(scale(b),y-12,scale(a),y+12,'#9caca8',2);for(const [v,h,c] of [[b,y-12,blue],[a,y+12,green]]){dot(scale(v),h,c);text(scale(v)+11,h+5,v+'%',c,'start')}}
+ })
+ text(14,326,'模拟数据 · 每组每项 100 次 · 未检验显著性','#526d6a','start',15)
+ plot.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="480" height="346" viewBox="0 0 480 346" font-family="system-ui, sans-serif" role="img"><title>'+title+'</title><rect width="480" height="346" fill="white"/>'+body.join('')+'</svg>'
+ $('note').textContent=delta?rows.map(([label,b,a,d])=>label+(d?' '+sign(d)+' 个百分点':'持平')).join('，')+'。差值按新方案减基线计算。':'每个任务的上点为基线，下点为新方案。两点的水平位置相同表示成功率相同。';
+ $('instructions').textContent='用下面的模拟计数画'+(delta?'以零为中心的横向差值图，标明新方案减基线的百分点差，正负轴对称，保留零值。':'两组成功率的配对点图，横轴从 0% 到 100%，分别标出基线与新方案的值。')+'按原顺序展示，不做显著性推断。请交付绘图代码、SVG 和图注。\n'+csv();
+}
+function csv(){return '任务,基线成功数,新方案成功数,每组次数\n'+rows.map(([t,b,a])=>[t,b,a,100].join(',')).join('\n')+'\n'}
+function save(ext,type,body){const url=URL.createObjectURL(new Blob([body],{type})),link=document.createElement('a');link.download='tasks-'+(delta?'change':'rates')+'.'+ext;link.href=url;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('levels').onclick=()=>{delta=false;render()};$('delta').onclick=()=>{delta=true;render()};
+$('svg').onclick=()=>save('svg','image/svg+xml',plot.firstChild.outerHTML);
+$('csv').onclick=()=>save('csv','text/csv','\ufeff'+csv());
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('instructions').textContent);$('status').textContent='已复制当前图形的任务和数据。'}catch{$('prompt').open=true;$('status').textContent='请在下方手动复制。'}};
+$('reset').onclick=reset;table.oninput=render;reset();
+</script></html>

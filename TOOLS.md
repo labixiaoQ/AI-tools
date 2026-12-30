@@ -2,7 +2,7 @@
 
 [在线浏览](https://labixiaoq.github.io/AI-tools/?view=tools) · [精选手册](CATALOG.md) · [工具导航](TOOLS.md) · [历史来源与许可](THIRD_PARTY.md)
 
-共 150 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
+共 155 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
 
 <a id="group-1"></a>
 
@@ -141,7 +141,7 @@
 
 <a id="group-4"></a>
 
-## 科研绘图与数据（6）
+## 科研绘图与数据（11）
 
 ### [Matplotlib](https://labixiaoq.github.io/AI-tools/?view=tools&q=Matplotlib)
 
@@ -166,6 +166,33 @@
 ### [BioRender](https://labixiaoq.github.io/AI-tools/?view=tools&q=BioRender)
 
 - [BioRender](https://www.biorender.com/)　用科学图标组织研究示意图
+
+### [Paper Figure Library](https://labixiaoq.github.io/AI-tools/?view=tools&q=Paper%20Figure%20Library)
+
+- [Paper Figure Library](https://paperfigure.net/zh/)　从图注、会议和论文编号反查方法图
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Paper%20Figure%20Library)　对照原文验证两条图注，区分论文版本和转载。只借鉴布局，不直接搬用论文图片。
+
+### [PaperFigureScout](https://labixiaoq.github.io/AI-tools/?view=tools&q=PaperFigureScout)
+
+- [PaperFigureScout](https://github.com/Clay-HHK/PaperFigureScout/blob/d2bd96eeff6b3b051b21634305cae148739b3829/README.md)　给论文配图建立可回查的图注与正文证据
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=PaperFigureScout)　保留页码、图号和原文位置。示例说明判断标准，未假定本地后端已启动或上传过文献。
+
+### [Python Graph Gallery](https://labixiaoq.github.io/AI-tools/?view=tools&q=Python%20Graph%20Gallery)
+
+- [Python Graph Gallery](https://python-graph-gallery.com/)　按图形类型找 Python 代码和可改示例
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Python%20Graph%20Gallery)　检查三条连线、六个标记和六个数值。下方演示为本站独立实现，方便对照数据。
+  - [对比两种画法 · 导出 SVG 和 CSV](reports/examples/compare.html)
+
+### [R Graph Gallery](https://labixiaoq.github.io/AI-tools/?view=tools&q=R%20Graph%20Gallery)
+
+- [R Graph Gallery](https://r-graph-gallery.com/)　用 ggplot2 示例处理分面图与图例
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=R%20Graph%20Gallery)　两面板使用同一尺度，不拟合趋势。图内只能有六个观测点。
+
+### [From Data to Viz](https://labixiaoq.github.io/AI-tools/?view=tools&q=From%20Data%20to%20Viz)
+
+- [From Data to Viz](https://www.data-to-viz.com/)　按数据结构和读者问题选择图形
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=From%20Data%20to%20Viz)　确认两幅图使用同一批数据。没有逐次样本时不补画分布或置信区间。
+  - [对比两种画法 · 导出 SVG 和 CSV](reports/examples/compare.html)
 
 <a id="group-5"></a>
 

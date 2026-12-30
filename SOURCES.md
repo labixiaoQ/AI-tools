@@ -2,7 +2,7 @@
 
 [在线手册](https://labixiaoq.github.io/AI-tools/) · [使用案例](library/README.md) · [第三方许可](THIRD_PARTY.md) · [按仓库查推荐](POPULAR.md)
 
-共 570 条历史来源记录，包含归组和已撤下的资料。当前条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
+共 578 条历史来源记录，包含归组和已撤下的资料。当前条目见 [精选手册](CATALOG.md) 和 [工具导航](TOOLS.md)。中文试用任务、用法和验收要点由本库编写。原创材料链接到本库源文件，第三方原文尽量链接到收录版本。
 
 推荐、周刊投稿和清单收录描述的是对应仓库。点击仓库中的具体文件可核对内容，点击推荐出处可查原作者的说法。
 
@@ -157,6 +157,7 @@
 
 | 条目 | 类型 | 原始来源 | 仓库推荐与收录 |
 |---|---|---|---|
+| AgentFigureGallery | 按需 Skill | [上游原文 · Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/blob/53fbfa2c566bcf577fc7944184709a0f8b798e71/skills/agent-figure-gallery/SKILL.md) | — |
 | 从 CSV 画论文结果图 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L77-L81) | — |
 | 方法图与图注 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L83-L87) | — |
 | 实验日志失败归因 | 提示词 | [本库原创 · PROMPTS.md](https://github.com/labixiaoQ/AI-tools/blob/main/PROMPTS.md?plain=1#L89-L91) | — |
@@ -183,6 +184,13 @@
 | K-Dense · 科研方法示意图 | Skill | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-schematics/SKILL.md) · [本地原文](packs/reading/scientific-schematics/SKILL.md) · [X · @CommunismHaruh1 · 推荐](https://x.com/CommunismHaruh1/status/2134945309692424622) · [Reddit · r/SATNA_PROJECT · 清单](https://www.reddit.com/r/SATNA_PROJECT/comments/1xlx6x4/20_claude_skills_and_extensions_for_coding/) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L37) · [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L57) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L220) |
 | K-Dense · 成对数据可视化 | Skill | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/scientific-visualization/SKILL.md) · [本地原文](packs/reading/scientific-visualization/SKILL.md) · [X · @Fred834567 · 用法](https://x.com/Fred834567/status/2134539798174195897) · [Reddit · r/SATNA_PROJECT · 清单](https://www.reddit.com/r/SATNA_PROJECT/comments/1xlx6x4/20_claude_skills_and_extensions_for_coding/) | [清单收录 · Jason-Mar1/awesome-academic-research-skills](https://github.com/Jason-Mar1/awesome-academic-research-skills/blob/c02149950bb4a561d80dd2ec5b37bc1f88648953/README.md?plain=1#L37) · [清单收录 · yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science/blob/673a2889ceaf23cd136306217b7a5085365b96c9/README.md?plain=1#L57) · [清单收录 · hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/blob/20a32ca6a55ebaa6ec9b2dd4e2b0c22e1af6ec1b/README.md?plain=1#L220) |
 | 识别汇总数据里的反转 · data-analysis | Skill | [ClawHub · @ivangdavila](https://clawhub.ai/ivangdavila/skills/data-analysis) | — |
+| Paper Plot Skills | Skill | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills/blob/cde5e8486b3511d7819d54cc569df5d5636aa91a/plot-from-data/SKILL.md) | — |
+| Figures for Papers | Skill | [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers/blob/daa2833f03878454cb9b6ad3f9ecb68acad36ade/scientific-figure-making/SKILL.md) | — |
+| Paper Figure Library | 配套 | [paperfigure.net](https://paperfigure.net/zh/) | — |
+| PaperFigureScout | 应用 | [Clay-HHK/PaperFigureScout](https://github.com/Clay-HHK/PaperFigureScout/blob/d2bd96eeff6b3b051b21634305cae148739b3829/README.md) | — |
+| Python Graph Gallery | 代码 | [python-graph-gallery.com](https://python-graph-gallery.com/) | — |
+| R Graph Gallery | 代码 | [r-graph-gallery.com](https://r-graph-gallery.com/) | — |
+| From Data to Viz | 指南 | [data-to-viz.com](https://www.data-to-viz.com/) | — |
 
 <a id="src-5"></a>
 

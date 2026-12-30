@@ -321,6 +321,8 @@ def curated(cats):
             call=f"读取 {r['path']}，只在本次任务中使用这个方法。"+hint+r['sample']
             item.update(kind='按需 Skill',call=call,copy=call,optional=name,
                         method='在 AI-tools 根目录把下方示例交给 Codex，按需替换材料。也可展开复制入口原文。本库未自动启用该方法。')
+        if r.get('name')=='agent-figure-gallery':
+            item['method']='在 AI-tools 根目录复制下方案例，按需读取入口。完整检索需另配上游 CLI 和索引。本站不内置第三方图库，也不会自动写入偏好。'
         if skill:item['source']=text
         yield item
 
@@ -425,7 +427,7 @@ def build_library(tools,cats,base_only=False):
     lines=['# 本地技能和提示词实用手册','',
            '[首页](../README.md) · [逐项来源](../SOURCES.md) · [多帖讨论](../FIELDNOTES.md) · [中文社区补查](../COMMUNITY.md) · [完整案例](../WORKFLOWS.md) · [第三方许可](../THIRD_PARTY.md)','',
            '在工具库根目录打开 Codex，复制下方示例。将示例中的数据替换为自己的材料。示例为教学输入，验收项是预期结果。','',
-           '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。放在 packs 中的技能按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮新增」可筛出最新补充。','']
+           '网页可以按类型筛选并复制原文。已启用的技能可通过 `$` 选择。放在 packs 中的技能按需加载，复制对应的文件读取示例即可。如客户端尚未发现技能，可让它读取对应的入口文件。网页版点「本轮案例」可筛出最新补充。','']
     for n,cat in enumerate(cats,1):
         groups[cat]=f"{n:02}-{cat.replace(' ','')}"
         lines.append(f"- [{cat}]({groups[cat]}/README.md)")

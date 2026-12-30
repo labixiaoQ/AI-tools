@@ -147,12 +147,12 @@ article .alias{color:var(--green);font-size:12px;margin:8px 0 0}
 <select id="kind" aria-label="类型"><option value="">全部类型</option></select>
 <button id="latest" aria-pressed="false">本轮案例</button>
 <select id="stars" aria-label="GitHub 星标下限"><option value="0">不限 Star</option><option value="10000">★ 1 万以上</option><option value="50000">★ 5 万以上</option><option value="100000">★ 10 万以上</option></select>
-<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="focus">ClawHub · 专题</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有检查记录</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
+<select id="via" aria-label="推荐出处"><option value="">不限来源</option><option value="figures">科研图例与绘图</option><option value="review40">复核案例</option><option value="focus">ClawHub · 专题</option><option value="hubpick">ClawHub · 优先试用</option><option value="hubdirect">ClawHub · Codex 直接读原文</option><option value="voices">ClawHub · 有社区讨论</option><option value="hubtests">ClawHub · 有检查记录</option><option value="early">OpenClaw · 早期清单</option><option value="earlyhub">早期 ClawHub 社区</option><option value="earlycopy">早期可复制原文</option><option value="openclaw">OpenClaw 专题</option><option value="clawcopy">OpenClaw 可复制原文</option><option value="bundled">OpenClaw 早期内置</option><option value="hub">ClawHub 社区</option><option value="field">多帖讨论 · 可复制原文</option><option value="repeat">多处推荐或试用</option><option value="results">含用户试用结果</option><option value="world">Reddit 和 X 全部</option><option value="previous">首轮海外讨论</option><option value="reddit">Reddit</option><option value="x">X（Twitter）</option><option value="peer">海外用户推荐与实测</option><option value="self">海外作者自荐</option><option value="roundcn">中文社区补查全部</option><option value="cn">中文社区推荐与收录</option><option value="any">有社区出处或收录</option><option value="author">作者推荐</option><option value="weekly">周刊投稿</option><option value="list">清单收录</option></select>
 <button id="rank" aria-pressed="false">按 Star 排序 ↓</button>
 </div>
 <details id="topics"><summary>专题入口与来源说明</summary>
-<a href="?via=field">多帖讨论与原文</a><a href="?via=hubpick">ClawHub 优先试用</a><a href="?via=openclaw">OpenClaw</a><a href="?via=hubtests">案例检查记录</a><a href="openclaw.html">早期历史索引</a>
-<p id="legend">仓库 Star 更新于 <span id="asof"></span>，同库条目共用星标。选择「多帖讨论」可复制原文、查看用户反馈。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
+<a href="?via=figures">科研图例与绘图</a><a href="?view=tools&via=figures">找图与代码</a><a href="reports/examples/compare.html">在线试画</a><a href="?via=review40">复核案例</a><a href="?via=field">多帖讨论与原文</a><a href="?via=hubpick">ClawHub 优先试用</a><a href="?via=openclaw">OpenClaw</a><a href="?via=hubtests">案例检查记录</a><a href="openclaw.html">早期历史索引</a>
+<p id="legend">仓库 Star 快照  <span id="asof"></span>，同库条目共用星标。选择「多帖讨论」可复制原文、查看用户反馈。<a href="https://github.com/labixiaoQ/AI-tools/blob/main/POPULAR.md" target="_blank" rel="noopener noreferrer">按仓库去重查看 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">逐项来源索引 ↗</a><a href="https://github.com/labixiaoQ/AI-tools/blob/main/COMMUNITY.md" target="_blank" rel="noopener noreferrer">中文社区案例 ↗</a></p>
 </details>
 <div class="row"><h2 id="heading" aria-live="polite"></h2><a id="jump" hidden></a><button id="reset">清除筛选</button></div>
 <div id="grid"></div><div id="empty" hidden>当前目录没有匹配项。试试切换目录或清除筛选。</div></section></main>
@@ -224,6 +224,8 @@ function discussion(i,full=false){
 function accepts(i,via){
   switch(via){
     case '':return true;
+    case 'figures':return i.worked?.topic==='figures';
+    case 'review40':return !!i.worked&&!i.worked.topic;
     case 'focus':return !!i.claw?.review;
     case 'hubpick':return !!i.claw?.review?.pick;
     case 'hubdirect':return !!i.claw?.review?.direct;
@@ -308,9 +310,10 @@ function fieldGuide(i){
 }
 function workedResult(body,caseData){
   body.append(el('h4','参考结果'),el('div',caseData.result,'answer'));
-  if(Object.keys(caseData.files).length){
+  const destinations={...caseData.links,...caseData.files};
+  if(Object.keys(destinations).length){
     const links=el('div','','examples');
-    for(const [path,label] of Object.entries(caseData.files)){
+    for(const [path,label] of Object.entries(destinations)){
       const a=el('a',label+' ↗');a.href=path;a.target='_blank';a.rel='noopener noreferrer';
       links.append(a);
     }
@@ -324,7 +327,7 @@ function workedGuide(i){
     el('h4','试用任务'),el('pre',i.tip));
   workedResult(body,sample);
   body.append(el('h4','如何核对'),el('p',sample.check),
-    el('small','本站用模拟材料编写。可直接复制任务试用，使用上游 Skill 需按来源说明配置。'));
+    el('small',i.section==='tools'?'本站使用模拟材料说明操作。外部工具需要另行访问或配置。':'本站用模拟材料编写。可直接复制任务试用，使用上游 Skill 需按来源说明配置。'));
 }
 function clawGuide(i){
   const c=i.claw;
@@ -386,7 +389,7 @@ function clawGuide(i){
 }
 function guide(i,previous=false){
   if(i.claw){clawGuide(i);return}
-  if(i.worked){workedGuide(i);return}
+  if(i.worked&&!i.source){workedGuide(i);return}
   if(i.posts&&!previous){fieldGuide(i);return}
   if(!i.copy){
     detail(i.title,'',i.tip,i.kind==='社区 Prompt'?'复制中文案例':'复制试用任务');
@@ -398,8 +401,13 @@ function guide(i,previous=false){
   const code=i.source?'查看入口 SKILL.md':'查看提示词原文';
   detail(i.title,'');
   const body=$('body'), raw=el('details','');raw.id='raw';
+  if(i.worked){
+    body.append(el('h4',i.worked.label),el('p',i.worked.how));
+    workedResult(body,i.worked);
+  }
   const copySample=button('复制 Codex 案例',()=>clip(i.call,copySample));copySample.id='try';
-  body.append(el('h4','使用方法'),el('div',i.method),el('h4','在本项目中试用'),el('pre',i.call),
+  if(!i.worked)body.append(el('h4','使用方法'),el('div',i.method));
+  body.append(el('h4','在本项目中试用'),el('pre',i.call),
               copySample,el('h4','验收要点'),el('div',i.expected),sourceLink(i));
   addEvidence(body,i);
   for(const c of i.moreCases||[]){
@@ -499,6 +507,13 @@ function card(i){
     }
     box.append(el('div',(i.clawText?'原文可复制':'仅中文案例')+(c.mode==='hub'?' · v'+c.version+(c.hasWarnings?' · 扫描有警告':''):' · '+c.license),c.hasWarnings?'risk':'fieldinfo'));
   }
+  if(i.source&&Object.keys(i.worked?.links||{}).length){
+    const [href,label]=Object.entries(i.worked.links)[0];
+    const link=el('a',label+' ↗','origin');link.href=href;link.target='_blank';link.rel='noopener noreferrer';box.append(link);
+    for(const [url,caption] of Object.entries(i.worked.files)){
+      const demo=el('a',caption+' ↗','origin');demo.href=url;demo.target='_blank';demo.rel='noopener noreferrer';box.append(demo);
+    }
+  }
   if(i.posts)box.append(el('div','原文可复制 · '+i.posts.length+' 处材料'+(i.observed?' · 含试用结果':''),'fieldinfo'));
   if(i.social)box.append(discussion(i));
   if(i.repo){
@@ -547,7 +562,8 @@ const aliases={
  '视频与音频':'视频生成 做视频',
  'Codex 与 Agent':'智能体 harness'
 };
-$('asof').textContent=all.find(i=>i.asof)?.asof||'—';
+const starDates=all.map(i=>i.asof).filter(Boolean).sort();
+$('asof').textContent=[...new Set([starDates[0],starDates.at(-1)])].join(' 至 ')||'—';
 const sources={author:'作者推荐',weekly:'周刊投稿',list:'清单收录'};
 let byStars=args.get('sort')==='stars'||(args.has('stars')&&!args.has('sort'));
 $('rank').onclick=()=>{byStars=!byStars;render()};
@@ -560,7 +576,7 @@ function wordIndex({audit,paired,entryText,clawText,variants,moreCases,section,c
     (i.social?' '+Object.values(i.social).join(' ')+' '+(i.social.platform==='X'?'Twitter ':''):'')+
     (i.community&&i.refs?.length?' 中文社区推荐 收录':'')+
     (i.repo==='HughYau/qiushi-skill'?' 求是skill qiushiskill 求是技能':'')+
-    (methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':''));
+    (i.worked?.topic==='figures'?' 科研图库 科研图例 论文配图 论文绘图 科研绘图 figure gallery ':'')+(methodTerms[i.optional]||'')+(aliases[i.cat]||'')+(i.copy?' prompt':''));
 }
 const index=new Map(all.map(i=>[i,wordIndex(i)]));
 function groupCard(root,active){

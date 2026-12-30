@@ -30,7 +30,7 @@ def attach(items):
                 t not in ('作者推荐','清单收录','周刊投稿') or not label or not link.startswith('https://')
                 for t,label,link in mentions):
             raise ValueError('星标或推荐来源异常 '+name)
-        item.update(repo=name, stars=stats['stars'], asof=when, archived=stats['archived'], refs=mentions)
+        item.update(repo=name, stars=stats['stars'], asof=stats.get("date",when), archived=stats['archived'], refs=mentions)
         grouped.setdefault(name, []).append(item)
     if set(repos) != set(grouped):
         raise ValueError('有未关联的仓库 '+str(set(repos)-set(grouped)))
@@ -42,8 +42,8 @@ def report(grouped):
     first = [grouped[k][0] for k in projects]
     lines = ['# GitHub 高星项目与推荐出处', '',
              '[在线浏览](https://labixiaoq.github.io/AI-tools/?stars=10000) · [作者推荐](https://labixiaoq.github.io/AI-tools/?via=author) · [完整目录](CATALOG.md) · [使用案例](library/README.md)', '',
-             f"截至 {first[0]['asof']}，按 GitHub 仓库去重，共 {len(first)} 个。其中 {sum(i['stars']>=10000 for i in first)} 个达到 1 万 Star，{sum(i['stars']>=50000 for i in first)} 个达到 5 万 Star。{sum(bool(i['refs']) for i in first)} 个有可查的外部提及。", '',
-             '数据取自 GitHub API 的 stargazerCount。点仓库名可看实时值。同一仓库的多个 Skill 共用仓库星标。热度不能代表单个工具在具体任务上的表现。这里仅统计本手册已关联的仓库。', '',
+             f"星标快照 {min(i['asof'] for i in first)} 至 {max(i['asof'] for i in first)}，按 GitHub 仓库去重，共 {len(first)} 个。其中 {sum(i['stars']>=10000 for i in first)} 个达到 1 万 Star，{sum(i['stars']>=50000 for i in first)} 个达到 5 万 Star。{sum(bool(i['refs']) for i in first)} 个有可查的外部提及。", '',
+             '数据取自 GitHub API 的仓库星标数。点仓库名可看实时值。同一仓库的多个 Skill 共用仓库星标。热度不能代表单个工具在具体任务上的表现。这里仅统计本手册已关联的仓库。', '',
              '“作者推荐”链接到署名文章。“周刊投稿”保留投稿人和自荐信息。“清单收录”只说明项目出现在对应目录。点击清单可核对收录时的版本。', '',
              '## 怎么挑第一项', '',
              '- 改论文时，想让 Codex 分阶段配合，试 [ARS Codex](https://github.com/Imbad0202/academic-research-skills-codex)。只想检查几条引用，先用 [citation-verification](.agents/skills/citation-verification/SKILL.md)。英文表达生硬可试 [Humanizer](.agents/skills/humanizer/SKILL.md)，改完再核对数字和限定条件。',

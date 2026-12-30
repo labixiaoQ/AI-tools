@@ -2,6 +2,16 @@
 
 ## 科研绘图与数据
 
+### [AgentFigureGallery](../../packs/community/skills/agent-figure-gallery/SKILL.md)
+
+在 AI-tools 根目录复制下方案例，按需读取入口。完整检索需另配上游 CLI 和索引。本站不内置第三方图库，也不会自动写入偏好。
+
+`读取 packs/community/skills/agent-figure-gallery/SKILL.md，只在本次任务中使用这个方法。我在比较两版 Agent。每版每项测 100 次，检索成功 64→71，导航 73→70，规划 55→55。请按原版的选图原则，先比较配对点图和差值图，说明正文该用哪张，再用我的数据写绘图脚本、导出 SVG。保留退步和持平项。仅在当前任务中用直接标注和浅网格，不写偏好，不下载图库。若未检索到参考图，明确说明。`
+
+验收要点　三项都要出现，零值需有标记。没有逐次结果，不能作配对显著性推断。不要声称已检索、学习偏好或运行上游软件。
+
+来源 · [上游原文 · Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/blob/53fbfa2c566bcf577fc7944184709a0f8b798e71/skills/agent-figure-gallery/SKILL.md) · MIT
+
 ### [从 CSV 画论文结果图](../../PROMPTS.md)
 
 替换【】后交给对应助手。也可以在本项目中复制下面的调用示例。

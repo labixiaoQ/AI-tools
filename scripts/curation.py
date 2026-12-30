@@ -18,6 +18,8 @@ def examples():
 def example_files():
     seen = set()
     for item in examples().values():
+        if any(not url.startswith('https://') for url in item.get('links', {})):
+            raise ValueError('案例外部链接需使用 HTTPS')
         for path in item['files']:
             if (Path(path).parent not in (Path('reports/examples'), Path('reports/clawhub'))
                     or not (ROOT/path).is_file() or (ROOT/path).is_symlink()):
@@ -38,7 +40,7 @@ def curate(items):
         raise ValueError(f'收录表指向不存在的资源 {sorted(missing)}')
     worked = examples()
     for name, case in worked.items():
-        if (name not in rules or rules[name]['处理'] not in ('精选', '归组')
+        if (name not in rules or rules[name]['处理'] not in ('精选', '归组', '导航')
                 or not all(case[k].strip() for k in ('label', 'how', 'task', 'result', 'check'))):
             raise ValueError('核对案例及收录状态 '+name)
     roots = {}
@@ -106,7 +108,7 @@ def directory(cards, section, cats):
                 if item.get('worked'):
                     case = item['worked']
                     lines.append(f"  - [查看案例]({HOME}?q={quote(item['title'])})　{case['check']}")
-                    for path, text in case['files'].items():
+                    for path, text in {**case.get('links', {}), **case['files']}.items():
                         lines.append(f'  - [{text}]({path})')
                 for case in item.get('moreCases',[]):
                     lines.append(f"  - {case['title']}　{case['tip']}")

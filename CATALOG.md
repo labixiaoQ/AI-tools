@@ -2,7 +2,7 @@
 
 [在线浏览](https://labixiaoq.github.io/AI-tools/) · [精选手册](CATALOG.md) · [工具导航](TOOLS.md) · [历史来源与许可](THIRD_PARTY.md)
 
-共 310 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
+共 313 个入口。同一任务的不同方法列在一起。点击标题打开网页，点击具体工具或方法查看原始出处。
 
 <a id="group-1"></a>
 
@@ -249,7 +249,16 @@
 
 <a id="group-4"></a>
 
-## 科研绘图与数据（19）
+## 科研绘图与数据（22）
+
+### [AgentFigureGallery](https://labixiaoq.github.io/AI-tools/?view=main&q=AgentFigureGallery)
+
+- [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/blob/53fbfa2c566bcf577fc7944184709a0f8b798e71/skills/agent-figure-gallery/SKILL.md)　科研图例检索、布局选择与作图反馈
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=AgentFigureGallery)　三项都要出现，零值需有标记。没有逐次结果，不能作配对显著性推断。不要声称已检索、学习偏好或运行上游软件。
+  - [作者在线画廊](https://dsadd4.github.io/AgentFigureGallery/)
+  - [中文说明与安装](https://github.com/Dsadd4/AgentFigureGallery/blob/53fbfa2c566bcf577fc7944184709a0f8b798e71/README.zh-CN.md)
+  - [上游参考数据集](https://huggingface.co/datasets/dsadd4/AgentFigureGallery)
+  - [对比两种画法 · 导出 SVG 和 CSV](reports/examples/compare.html)
 
 ### [从 CSV 画论文结果图](https://labixiaoq.github.io/AI-tools/?view=main&q=%E4%BB%8E%20CSV%20%E7%94%BB%E8%AE%BA%E6%96%87%E7%BB%93%E6%9E%9C%E5%9B%BE)
 
@@ -333,6 +342,18 @@
 ### [识别汇总数据里的反转 · data-analysis](https://labixiaoq.github.io/AI-tools/?view=main&q=%E8%AF%86%E5%88%AB%E6%B1%87%E6%80%BB%E6%95%B0%E6%8D%AE%E9%87%8C%E7%9A%84%E5%8F%8D%E8%BD%AC%20%C2%B7%20data-analysis)
 
 - [识别汇总数据里的反转 · data-analysis](https://clawhub.ai/ivangdavila/skills/data-analysis)　先写决策问题、分母与分组，再比较汇总率和相同权重下的结果。
+
+### [Paper Plot Skills](https://labixiaoq.github.io/AI-tools/?view=main&q=Paper%20Plot%20Skills)
+
+- [Paper Plot Skills](https://github.com/Trae1ounG/paper-plot-skills/blob/cde5e8486b3511d7819d54cc569df5d5636aa91a/plot-from-data/SKILL.md)　从论文图例选择 Matplotlib 预设
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Paper%20Plot%20Skills)　每根柱的高度应来自原始值，标注使用新方案减基线。检查灰度打印时两组仍能分辨。
+  - [预设图例与复现对照](https://github.com/Trae1ounG/paper-plot-skills/blob/cde5e8486b3511d7819d54cc569df5d5636aa91a/README.md)
+
+### [Figures for Papers](https://labixiaoq.github.io/AI-tools/?view=main&q=Figures%20for%20Papers)
+
+- [Figures for Papers](https://github.com/ChenLiu-1996/figures4papers/blob/daa2833f03878454cb9b6ad3f9ecb68acad36ade/scientific-figure-making/SKILL.md)　用同一套 Python 绘图代码生成论文版和汇报版
+  - [查看案例](https://labixiaoq.github.io/AI-tools/?q=Figures%20for%20Papers)　两版均能读出全部六个值。预算若作等距分类，明确标签。不要把不同单位画成一条曲线。
+  - [论文实例与脚本索引](https://github.com/ChenLiu-1996/figures4papers/blob/daa2833f03878454cb9b6ad3f9ecb68acad36ade/README.md)
 
 <a id="group-5"></a>
 

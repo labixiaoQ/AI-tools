@@ -1,6 +1,6 @@
 # 40 项待审资源复核
 
-2026 年 12 月 28 日 · [浏览本轮案例](https://labixiaoq.github.io/AI-tools/?recent=1) · [当前收录表](../data/curation.tsv)
+2026 年 12 月 28 日 · [浏览复核案例](https://labixiaoq.github.io/AI-tools/?via=review40) · [当前收录表](../data/curation.tsv)
 
 23 项保留，其中 18 项独立展示，5 项并入相近任务。数据探索和报表复核共用一个入口，筛选本轮案例可见 22 张卡。其余 17 项撤下，旧来源仅供追溯。
 
